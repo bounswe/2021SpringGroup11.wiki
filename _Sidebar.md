@@ -9,7 +9,7 @@
 - [Alper Canberk Balcı](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1)
 - [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
 - [Hatice Şule Erkul]()
-- [Selman Berk Özkurt]()
+- [Selman Berk Özkurt](https://github.com/bounswe/2021SpringGroup11/wiki/Selman's-Journal)
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
 - [Egemen Kaplan]()
 
