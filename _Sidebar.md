@@ -5,7 +5,7 @@
 ## Group Members
 - [Fikri Cem Yılmaz (Communicator)]()
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
-- [Bekir Tatar]()
+- [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar)
 - [Alper Canberk Balcı]()
 - [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
 - [Hatice Şule Erkul]()
