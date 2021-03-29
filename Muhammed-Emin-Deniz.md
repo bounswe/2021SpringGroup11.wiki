@@ -3,13 +3,56 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 
 ## Contact Me
 * [Github](https://github.com/emindeniz99)
-* [LinkedIn](https://www.linkedin.com/in/emindeniz99/)
+* [Linkedin](https://www.linkedin.com/in/emindeniz99/)
 * emindeniz99@gmail.com
 * [emindeniz99.com](https://emindeniz99.com)
 
 ## Weekly Personal Effort
-### Week #1
-* Designed personal wiki page style
-* I filtered repositories that I have already stared, selected good ones.
-* I search slack and doodle alternatives. Slack has some limitations like 10k message history etc. But the main disadvantage is the no-call feature on the free plan. We tried google meets and ms teams.
-* As a doodle alternative, I have created a google sheet that includes team members as a row and options as a column. Each person signs cells, so we can check the availability of group members to decide the meeting date.
+### Week 1 (23.03.2021 - 30.03.2021)
+##### Efforts
+> Task: Attending first group meeting\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: As a doodle alternative, I have created a google sheet that includes team members as a row and options as a column. Each person signs cells, so we can check the availability of group members to decide the meeting date via sheets formulas.\
+> Duration: 1 hour\
+> Type of work: Research and Development
+
+> Task: I searched slack alternatives. Slack has some limitations like 10k message history etc. But the main disadvantage is the no-call feature on the free plan. We tried google meets and ms teams.\
+> Duration: 30 minutes\
+> Type of work: Research
+
+> Task: review previous year repositories at bounswe\
+> Duration: 30 minutes\
+> Type of work: Research
+
+> Task: I filtered repositories that I have already stared, selected good ones\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+> Task: Designed and document personal wiki page\
+> Duration: 20 minutes\
+> Type of work: Documentation
+
+> Task: Launched a Slack workspace with Muhammed Emin Deniz\
+> Duration: 70 minutes\
+> Type of work: Meeting
+
+> Task: Attending review meeting to discuss progress on tasks\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+##### Research Links
+* https://github.com/stephenou/fruitionsite
+* https://github.com/transitive-bullshit/nextjs-notion-starter-kit
+* https://github.com/bitwarden
+* https://gsuitetips.com/tips/sheets/how-to-transpose-data-in-a-google-spreadsheet
+* https://kinsta.com/blog/microsoft-teams-vs-slack/
+* https://www.chanty.com/blog/slack-vs-microsoft-teams/
+
+##### Issues
+* [Launch a Slack workspace](https://github.com/bounswe/2021SpringGroup11/issues/8)
+* [Scheduling Meeting Platforms/Bots](https://github.com/bounswe/2021SpringGroup11/issues/7)
+* [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
+* [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
+* [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
