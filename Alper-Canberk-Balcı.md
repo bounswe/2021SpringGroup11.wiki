@@ -13,13 +13,17 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * Prepared an easy to use meeting notes templates to document our meetings with Hatice Şule Erkul - Documentation  
  
    ***Duration:*** 40 minutes  
+> [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)  
+
 * Attended meetings - Meeting   
 
    ***Duration:*** 3 hours
 * Researched repositories and added one of them to the research wiki - Research  
 
-   ***Duration:*** 20 minutes  
-* Created personal wiki page - Documentation  
+   ***Duration:*** 20 minutes
+> [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)  
+
+* Created [personal wiki page](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1) - Documentation  
 
    ***Duration:*** 15 minutes  
 
