@@ -62,9 +62,8 @@ We agreed on implementing lean engineering practices. For that, we are going to 
 - [ ] create time tracking wiki page for everyone
       To be done by everyone
 
-## Group Pic?
-It will be added by Fikri Cem
-
+## Group Pic
+![](https://i.imgur.com/ughSolU.png)
 
 ## Next Meeting Info
 
