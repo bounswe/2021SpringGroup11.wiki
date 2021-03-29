@@ -18,7 +18,7 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering. This personal 
 * Researched repositories and added one of them to the research wiki [bupazar](https://github.com/bounswe/bounswe2020group5)
 
     ***Duration:*** 30 minutes
-* Checked and fulfilled the tasks in issues
+* Checked and fulfilled the tasks in [issues}(https://github.com/bounswe/2021SpringGroup11/issues)
     
     ***Duration:*** 10 minutes
 * Attended meetings
