@@ -1,3 +1,15 @@
-### Research
+## Research
 
 [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repo-Research)
+
+## Group Members
+- [Fikri Cem Yılmaz (Communicator)]()
+- [Eren Altunoğlu]()
+- [Bekir Tatar]()
+- [Alper Canberk Balcı]()
+- [Mehmet Yasin Şeremet]()
+- [Hatice Şule Erkul]()
+- [Selman Berk Özkurt]()
+- [Muhammed Emin Deniz]()
+- [Egemen Kaplan]()
+
