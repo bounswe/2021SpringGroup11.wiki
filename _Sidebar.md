@@ -6,7 +6,7 @@
 - [Fikri Cem Yılmaz (Communicator)]()
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
 - [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar)
-- [Alper Canberk Balcı]()
+- [Alper Canberk Balcı](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1)
 - [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
 - [Hatice Şule Erkul]()
 - [Selman Berk Özkurt]()
