@@ -10,15 +10,18 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ### Week #1 (23.03.2021 - 30.03.2021)  
 ##### Efforts  
 
+* Attended the first group meeting - Meeting  
+ 
+   ***Duration:*** 1 hour and 10 minutes 
 * Prepared an easy to use meeting notes templates to document our meetings with Hatice Şule Erkul - Documentation  
  
    ***Duration:*** 40 minutes  
 > [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)  
 
-* Attended meetings - Meeting   
+* Attended review meeting to discuss progress on tasks - Meeting   
 
-   ***Duration:*** 3 hours
-* Researched repositories and added one of them to the research wiki - Research  
+   ***Duration:*** 1 hour and 10 minutes
+* Researched repositories and added one of them to the research wiki - Research & Documentation  
 
    ***Duration:*** 20 minutes
 > [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)  
