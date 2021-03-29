@@ -7,9 +7,9 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * a.canberk.balci@gmail.com
 
 ## Weeks
-[create an anchor](#anchors-in-markdown)  
+[Week 1](1)  
 
-## Weekly Personal Effort
+(1)## Weekly Personal Effort
 ### Week #1 (23.03.2021 - 30.03.2021)  
 ##### Efforts  
 
