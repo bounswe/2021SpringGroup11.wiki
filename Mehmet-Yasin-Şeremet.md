@@ -15,9 +15,12 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering. This personal 
 * Created personal wiki page
 
     ***Duration:*** 15 minutes
-* Researched repositories and added one of them to the research wiki
+* Researched repositories and added one of them to the research wiki [bupazar](https://github.com/bounswe/bounswe2020group5)
 
     ***Duration:*** 30 minutes
+* Checked and fulfilled the tasks in issues
+    
+    ***Duration:*** 10 minutes
 * Attended meetings
 
     ***Duration:*** 3 hours 
