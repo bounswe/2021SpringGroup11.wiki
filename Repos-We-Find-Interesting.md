@@ -90,7 +90,7 @@ I wanted to specialize my research on the previous years' projects. Among them, 
 _[Mehmet Yasin Şeremet](https://github.com/myasins)_
 
 
-## [Linux Kernel] (https://github.com/torvalds/linux)
+## [Linux Kernel](https://github.com/torvalds/linux)
 One of the biggest software projects and the heart of most important computers.
 
 ### Things I like
