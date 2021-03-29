@@ -7,7 +7,7 @@
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
 - [Bekir Tatar]()
 - [Alper Canberk Balcı]()
-- [Mehmet Yasin Şeremet]()
+- [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
 - [Hatice Şule Erkul]()
 - [Selman Berk Özkurt]()
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
