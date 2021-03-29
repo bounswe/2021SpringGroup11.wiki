@@ -1,6 +1,6 @@
 
 ## About Me
-Hi, I'm Yasin. I am a third year student in Computer Engineering. This personal wiki page is for both introducing me and documenting personal effort weekly.
+Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
 
 ## Contact Me
 * [github](https://github.com/myasins)
