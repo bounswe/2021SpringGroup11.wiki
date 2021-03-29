@@ -7,7 +7,7 @@
 > Duration: 1 hour\
 > Type of work: Meeting
 
-> Task: Examining previous groups' repositories to understand the general structure of Wiki page\
+> Task: Examining repositories of recent years to understand the structure of Wiki\
 > Duration: 20 minutes\
 > Type of work: Research
 
