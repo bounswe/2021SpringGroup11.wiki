@@ -8,6 +8,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 ## Weekly Personal Effort
 ### Week #1 (23.03.2021 - 30.03.2021)  
+##### Efforts  
 
 * Prepared an easy to use meeting notes templates to document our meetings with Hatice Şule Erkul - Documentation  
  
@@ -21,3 +22,13 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * Created personal wiki page - Documentation  
 
    ***Duration:*** 15 minutes  
+
+
+##### Research Links
+* [Prophet](https://github.com/facebook/prophet)
+
+##### Assigned Issues
+* [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
+* [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
+* [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
+* [Prepare a better meeting notes template](https://github.com/bounswe/2021SpringGroup11/issues/3)
