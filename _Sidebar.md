@@ -10,6 +10,6 @@
 - [Mehmet Yasin Şeremet]()
 - [Hatice Şule Erkul]()
 - [Selman Berk Özkurt]()
-- [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Emin-Deniz)
+- [Muhammed Emin Deniz](/Muhammed-Emin-Deniz)
 - [Egemen Kaplan]()
 
