@@ -11,4 +11,4 @@ Hi, I'm Bekir.
 * Modify the README document - 15min - documentation 
 * Created personal wiki page - 10min - documentation
 * Researched some repositories and added one of them to the research wiki - 1hr - research
-* Attended meetings - 2 hrs - meeting
+* Attended meetings - 3 hrs - meeting
