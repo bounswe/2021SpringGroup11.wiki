@@ -30,7 +30,7 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 > Duration: 10 minutes\
 > Type of work: Documentation
 
-> Task: Designed and document personal wiki page\
+> Task: document personal wiki page\
 > Duration: 20 minutes\
 > Type of work: Documentation
 
