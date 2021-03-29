@@ -23,3 +23,35 @@ I think Flexmonster is the most powerful visualizing tool in React. I have used 
 - Powerful component, in react you can visualize anything you want, only limit is your imagination.
 
 _[Fikri Cem Yılmaz](https://github.com/fihlie)_
+
+## [Fruition: Free, Open Source Toolkit for Building Websites with Notion](https://github.com/stephenou/fruitionsite)
+
+It is a Cloudflare worker that catches all requests to your domain and responds with the manipulated notion.so pages.
+
+### Things That I Like
+
+- It is simple but very useful.
+- I love the usage of edge-computing ( CF worker is serverless functions that are on edges ).
+
+_[Emin Deniz](https://github.com/emindeniz99)_
+
+## [React Notion X and Next.js Template](https://github.com/transitive-bullshit/nextjs-notion-starter-kit)
+
+It resolves Notion API and renders the components, It helps to create your own websites easily.
+
+### Things That I Like
+
+- Free and open-source alternative for WordPress like CMS.
+- With next.js, Pages are cached and revalidated at the decided timeout.
+
+_[Emin Deniz](https://github.com/emindeniz99)_
+
+## [Bitwarden ](https://github.com/bitwarden)
+
+Open-source password management solutions
+
+### Things That I Like
+
+- Their works are opensource but they make money from it like Sentry.io. I think that is very beneficial for everyone. We can learn many things opensource projects. Sometimes, I wonder how some closed source projects work, but I can not learn.
+
+_[Emin Deniz](https://github.com/emindeniz99)_
