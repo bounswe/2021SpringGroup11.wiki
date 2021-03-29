@@ -3,7 +3,7 @@
 [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
 
 ## Group Members
-- [Fikri Cem Yılmaz (Communicator)]()
+- [Fikri Cem Yılmaz (Communicator)](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Y%C4%B1lmaz)
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
 - [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar)
 - [Alper Canberk Balcı](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1)
