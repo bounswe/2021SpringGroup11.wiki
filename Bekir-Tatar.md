@@ -1,5 +1,5 @@
 ## About Me
-Hi, I'm Bekir.
+Hi, I'm Bekir. I am a third year student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
 
 ## Contact Me
 * [github](https://github.com/bekirtatar)
@@ -13,6 +13,9 @@ Hi, I'm Bekir.
 * Researched some repositories and added one of them to the research wiki - 1hr - research
 * Attended meetings - 3 hrs - meeting
 
+##### Research Links
+* [hackernoon](https://hackernoon.com/githubs-top-100-most-valuable-repositories-out-of-96-million-bb48caa9eb0b)
+* [MS VScode](https://github.com/microsoft/vscode)  
 ##### Assigned Issues
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
