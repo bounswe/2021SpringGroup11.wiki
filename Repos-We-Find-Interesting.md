@@ -78,3 +78,13 @@ COVID-19 App by WHO aims to help people protect themselves from Corona virus. Ri
 - It has a sufficient and simple Getting Started page
 
 _[Hatice Şule Erkul](https://github.com/hsuleerkul)_
+
+## [Bupazar](https://github.com/bounswe/bounswe2020group5)
+
+I wanted to specialize my research on the previous years' projects. Among them, I found bupazar nice.
+
+### Things That I Like
+- Simple and functional design
+- Efficient documentation
+
+_[Mehmet Yasin Şeremet](https://github.com/myasins)_
