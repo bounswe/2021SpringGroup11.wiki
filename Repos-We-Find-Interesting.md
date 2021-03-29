@@ -98,4 +98,16 @@ One of the biggest software projects and the heart of most important computers.
 - Extremely big project but still so properly organized that it is easy to find what you are looking for. 
 - People around the world, including students like us and very famous guys, actively communicate issues through the repo. It is a very proper open source project.
 
-_[Selman Özkurt](https://github.com/SelmanB)_
+_[Selman Özkurt](https://github.com/SelmanB)_  
+
+
+## [SerenityOS](https://github.com/SerenityOS/serenity)
+
+It is a repo of an OS.  
+Serenity is a Graphical Unix-like operating system for x86 computers.
+
+### Things that I like
+- Simple and easy on eyes, yet detailed enough to find what one wants to see.  
+- Active and well-used Issues part.
+
+_[Alper Canberk Balcı](https://github.com/canberkboun9)_
