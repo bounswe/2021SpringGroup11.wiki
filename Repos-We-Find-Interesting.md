@@ -91,10 +91,11 @@ _[Mehmet Yasin Şeremet](https://github.com/myasins)_
 
 
 ## [Linux Kernel] (https://github.com/torvalds/linux)
+One of the biggest software projects and the heart of most important computers.
 
 ### Things I like
 - Includes a lot of totally unrelated components understood by only a handful of people each, yet the collective development works. Logical separation of issues is very well.
 - Extremely big project but still so properly organized that it is easy to find what you are looking for. 
-- People around the world, including students like us and very famous guys, actively communicate the issues through the repo. It is a very proper open source project.
+- People around the world, including students like us and very famous guys, actively communicate issues through the repo. It is a very proper open source project.
 
 _[Selman Özkurt](https://github.com/SelmanB)_
