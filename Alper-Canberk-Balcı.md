@@ -9,7 +9,15 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ## Weekly Personal Effort
 ### Week #1
 
-* Prepared an easy to use meeting notes templates to document our meetings with Hatice Şule Erkul - 40 mins - Documentation  
-* Attended meetings 2 hours - Meetings -   
-* Researched repositories and added one of them to the research wiki - 20 mins - Research  
-* Created personal wiki page - 5 mins - Documentation
+* Prepared an easy to use meeting notes templates to document our meetings with Hatice Şule Erkul - Documentation  
+ 
+   ***Duration:*** 40 minutes  
+* Attended meetings - Meeting   
+
+   ***Duration:*** 3 hours
+* Researched repositories and added one of them to the research wiki - Research  
+
+   ***Duration:*** 20 minutes  
+* Created personal wiki page - Documentation  
+
+   ***Duration:*** 5 minutes  
