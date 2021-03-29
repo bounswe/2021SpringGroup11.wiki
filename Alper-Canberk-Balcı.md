@@ -25,7 +25,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 * Created [personal wiki page](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1) - Documentation  
 
-   ***Duration:*** 15 minutes  
+   ***Duration:*** 25 minutes  
 
 
 ##### Research Links
