@@ -55,3 +55,16 @@ Open-source password management solutions
 - Their works are opensource but they make money from it like Sentry.io. I think that is very beneficial for everyone. We can learn many things opensource projects. Sometimes, I wonder how some closed source projects work, but I can not learn.
 
 _[Emin Deniz](https://github.com/emindeniz99)_
+
+## [Prophet](https://github.com/facebook/prophet)
+
+Completely automated forecasting procedure.
+
+### Things That I Like
+
+- Open source software and easy to use.
+- No need to be expert to generate meaningful predictions.
+- Clear and compendious documentation. 
+- Having strong seasonalties such as holidays and month of the year.
+
+_[Eren Altunoğlu](https://github.com/EAltunoglu)_
