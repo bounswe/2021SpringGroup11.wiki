@@ -25,7 +25,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 
 ##### Research Links
-* [Prophet](https://github.com/facebook/prophet)
+* [SerenityOS](https://github.com/SerenityOS/serenity)
 
 ##### Assigned Issues
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
