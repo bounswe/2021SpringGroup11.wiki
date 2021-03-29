@@ -20,4 +20,4 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
    ***Duration:*** 20 minutes  
 * Created personal wiki page - Documentation  
 
-   ***Duration:*** 5 minutes  
+   ***Duration:*** 15 minutes  
