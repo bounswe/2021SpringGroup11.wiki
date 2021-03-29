@@ -9,4 +9,6 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering. This personal 
 ## Weekly Personal Effort
 ### Week #1
 * Designed personal wiki page style
-* Researched liked repositories
+* Created personal wiki page
+* Researched repositories and added one of them to the research wiki
+* Attended meetings
