@@ -6,10 +6,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * [LinkedIn](https://www.linkedin.com/in/alper-canberk-balc%C4%B1-877827151/)  
 * a.canberk.balci@gmail.com
 
-## Weeks
-[Week 1](1)  
-
-(1)## Weekly Personal Effort
+## Weekly Personal Effort
 ### Week #1 (23.03.2021 - 30.03.2021)  
 ##### Efforts  
 
