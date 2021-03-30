@@ -16,5 +16,5 @@
 ## Meetings
 
 - [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
-- [Meeting 1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1)
+- [Meeting 1.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.1)
 - [Meeting 1.2 29 March 2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.2-29-March-2021)
