@@ -1,8 +1,6 @@
+# Glossary
 
-#Glossary
-* **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. //In requirements write that this shall not necessitate using the web interface
-
-//* **Developer:** Entities that 
+* **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. 
 
 * **Dashboard:** A single page in the Interface customized for each user that has a collection of links.
 
@@ -23,8 +21,6 @@
 * **Effort:** Data representing a user's accomplishments specific to materials associated with some topics. 
 
 # Functional Requirements
-//behavior of system from users point of view
-
 
 ## Accounts
 * The System *shall* provide its users access to it by means of specialized accounts.
@@ -34,12 +30,14 @@
 * The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
 
 ## Social Interaction
+
 * The users *should* be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
 
 * The users *should* be able to communicate with each other through messaging services that can be either one-to-one or as interest groups.
 
 * The users *should* be able to share their comments on specific topics.
 
+* The users *should* be able to share their accomplishments and preferred topics via other applications like social media platforms.
 
 ## Self-Development 
 
@@ -67,15 +65,21 @@
 
 # Non-Functional Requirements
 
+## Availability
+
+* The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a grapical interface. 
+
 * An Android Application and a Web Application *shall* be implemented as instances of the Interface.
+
+* The System *shall* express topics using semantic representation as defined in [Wikidata](https://www.wikidata.org/).
+
+## Security
 
 * User account authentication *shall* be made in a cryptographically secure way. This may include salted password hashes or an external authenticalion application.
 
-* The System *shall* express topics using semantic representation as defined in wikidata.org .
-
 * Data that shall be reliably recorded in the Infrastructure *should* be recorded using a means of redundancy, such as using RAID.
 
-* The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a grapical interface. 
+## Performance
 
 * The Infrastructure *shall* have an uptime of at least %99.
 
@@ -85,19 +89,8 @@
 
 * The Infrastructure *shall* be able to support at least 100 user actions per second.
 
-* The System *shall* be compliant with GDPR.
+## Privacy
 
+* Users *shall* have authority over visibility by third entities of data related to their accounts. 
 
-
-//non-behavior related constraints on the services: timing, storage capacity, utilization, uptime etc.
-//ease of use
-//time to restart after failure
-//target systems
-
-//Process requirements: IDE, programming language, development method
-
-//USE CASES? (written in UML etc. section)
-
-
-// SCHEDULE AMBIGUITY REVIEW WITH A THIRD PARTY
-// RANK BY IMPORTANCE
+* The System *shall* be compliant with [GDPR](https://gdpr.eu/).
