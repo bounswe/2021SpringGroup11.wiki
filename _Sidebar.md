@@ -19,3 +19,4 @@
 - [Meeting 1.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.1)
 - [Meeting 1.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.2)
 - [Meeting 2.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.1)
+- [Meeting 2.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.2)
