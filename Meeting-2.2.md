@@ -33,7 +33,8 @@ Groups in MS Teams are discontinued.
       To be done by everyone
 
 - [X] Everyone list the asked requirements to be merged in the next meeting.
-      Merging is also done.
+      Merging is also done. 
+      [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)
 
 - [X] Egemen will be informed about our communications channels by Communications Manager.
 
