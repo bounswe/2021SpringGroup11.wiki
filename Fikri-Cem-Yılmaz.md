@@ -48,7 +48,7 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
   ***Type:*** Documentation
 
 ##### Research Links
-_No research has done this week._
+_No explicit research has done this week._
 ##### Assigned Issues
 * [Updating Personal Efforts Week 2 : 30.03.2021- 06.04.2021 #10](https://github.com/bounswe/2021SpringGroup11/issues/10)
 * [Alphabetize Requirements Page](https://github.com/bounswe/2021SpringGroup11/issues/12)
