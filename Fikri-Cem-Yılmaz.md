@@ -40,11 +40,11 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
    ***Duration:*** 160 minutes
 * Updated [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements) wiki page   
 
-  ***Duration***  15 mins    
+  ***Duration***  15 minutes  
   ***Type:*** Documentation
 * Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Yılmaz) wiki page   
 
-  ***Duration***  15 mins    
+  ***Duration***  15 minutes  
   ***Type:*** Documentation
 
 ##### Research Links
