@@ -1,7 +1,8 @@
-## Research
-
-[Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
-
+# The Project
+## Requirements
+- [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)
+- [Questions About Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements)
+# The Development Team
 ## Group Members
 - [Fikri Cem Yılmaz (Communicator)](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Y%C4%B1lmaz)
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
@@ -13,10 +14,6 @@
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
 - [Egemen Kaplan]()
 
-## Management Plans
-
-- [Communications Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan)
-
 ## Meetings
 
 - [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
@@ -24,3 +21,12 @@
 - [Meeting 1.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.2)
 - [Meeting 2.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.1)
 - [Meeting 2.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.2)
+
+
+## Management Plans
+
+- [Communications Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan)
+
+## Research
+
+[Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
