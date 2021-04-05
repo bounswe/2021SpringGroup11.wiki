@@ -23,7 +23,6 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 
    ***Duration:*** 15 minutes  
 
-
 ##### Research Links
 * [Flexmonster](https://github.com/flexmonster/react-flexmonster)
 
@@ -32,3 +31,28 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
 * [Launch a Slack Workspace](https://github.com/bounswe/2021SpringGroup11/issues/8)
+
+### Week #2 (30.03.2021 - 06.04.2021)  
+##### Efforts  
+
+* Attended meetings - Meeting   
+
+   ***Duration:*** 160 minutes
+* Updated [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements) wiki page   
+
+  ***Duration***  15 mins    
+  ***Type:*** Documentation
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Yılmaz) wiki page   
+
+  ***Duration***  15 mins    
+  ***Type:*** Documentation
+
+##### Research Links
+_No research has done this week._
+##### Assigned Issues
+* [Updating Personal Efforts Week 2 : 30.03.2021- 06.04.2021 #10](https://github.com/bounswe/2021SpringGroup11/issues/10)
+* [Alphabetize Requirements Page](https://github.com/bounswe/2021SpringGroup11/issues/12)
+##### Created Issues
+* [Alphabetize Requirements Page](https://github.com/bounswe/2021SpringGroup11/issues/12)
+
+
