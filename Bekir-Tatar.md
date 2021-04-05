@@ -1,5 +1,5 @@
 ## About Me
-Hi, I'm Bekir. I am a third year student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
+Hi, I'm Bekir. I am a third-year student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
 
 ## Contact Me
 * [github](https://github.com/bekirtatar)
@@ -8,8 +8,8 @@ Hi, I'm Bekir. I am a third year student in Computer Engineering at Boğaziçi U
 
 ## Weekly Personal Effort
 ### Week #1
-* Modify the README document - 15min - documentation 
-* Created personal wiki page - 10min - documentation
+* Modify the README document - 15mins - documentation 
+* Created personal wiki page - 10mins - documentation
 * Researched some repositories and added one of them to the research wiki - 1hr - research
 * Attended meetings - 3 hrs - meeting
 
@@ -20,3 +20,16 @@ Hi, I'm Bekir. I am a third year student in Computer Engineering at Boğaziçi U
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
+
+### Week #2
+* Attended meetings - 160 mins - meeting
+* Researched some software apps related to our project and examine them - 1hr - research
+* Prepared a document which consists of some outlines of our project requirements - 2hr - research and documentation
+* updated personal wiki page - 10 mins - documentation
+
+##### Research Links
+* [Strides](https://www.stridesapp.com/)
+* [habitbull](http://www.habitbull.com/)
+
+##### Assigned Issues
+* [Updating Personal Efforts Week 2 : 30.03.2021- 06.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/10)
