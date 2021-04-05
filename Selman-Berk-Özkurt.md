@@ -19,3 +19,25 @@ I checked some other repos.(About half an hour)
 
 ## Total time spent
 About 3 hours, mostly in the meetings.
+
+
+# Week 2
+## Effort
+### Semantic Web
+I did some research on how [wikidata](https://www.wikidata.org/) -and The Semantic Web in general- works. It seems this is going to be a requirement for our project. It gave quite some insight on how the search engines work in particular.
+
+### Requirements Elicitation
+I tried to define some formal glossary for the system we will design and did my own sketch of requirements to be merged with those of other people
+
+### Meetings
+I hosted our Meeting 2.2 on Sunday. We discussed our requirements and merged them.
+
+## Achievements
+* Took considerable part in a requirements draft which I believe turned out to be a good one. 
+
+## Total Time Spent
+* Meetings: precisely two and a half hours
+* Personal requirements analysis: one hour
+* Semantic web search: half an hour to one hour
+* Evaluating project options: about half an hour
+* **Total:** about four and a half hours 
