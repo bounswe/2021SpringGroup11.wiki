@@ -59,7 +59,7 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 
 
 ## Weekly Personal Effort
-### Week 1 (31.03.2021 - 06.04.2021)
+### Week 2 (31.03.2021 - 06.04.2021)
 ##### Efforts
 > Task: Attend meeting for sharing tasks of this week\
 > Duration: 1 hour\
