@@ -56,3 +56,17 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
+
+
+## Weekly Personal Effort
+### Week 1 (31.03.2021 - 06.04.2021)
+##### Efforts
+> Task: Attend meeting for sharing tasks of this week\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: meeting to merge our ..\
+> Duration: 2 hour\
+> Type of work: Meeting
+
+...
