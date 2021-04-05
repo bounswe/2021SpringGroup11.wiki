@@ -8,7 +8,7 @@ Hello, I'm Şule. I am a junior student in Computer Engineering. From now on I w
 * h.suleerkul@gmail.com
 
 ## Weekly Personal Effort
-### Week #1
+### Week #1 23.03.21 - 29.03.21
 * Prepared an easy to use meeting notes templates to document our meetings with Alper Canberk Balcı  |  [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
 
 
@@ -22,11 +22,11 @@ Hello, I'm Şule. I am a junior student in Computer Engineering. From now on I w
  
 * Checked and fulfilled the tasks in [issues](https://github.com/bounswe/2021SpringGroup11/issues)
     
-    ***Duration:*** 10 minutes\
+    ***Duration:*** 10 mins    
     ***Type:*** Documentation
 * Added  an [issue](https://github.com/bounswe/2021SpringGroup11/issues/4) to remind everyone of a task.
     
-    ***Duration:*** 10 minutes\
+    ***Duration:*** 10 mins     
     ***Type:*** Documentation
 * Researched repositories and added one of them to the [research wiki](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting) - [covid-19 app](https://github.com/WorldHealthOrganization/app)
 
@@ -37,4 +37,29 @@ Hello, I'm Şule. I am a junior student in Computer Engineering. From now on I w
 
   ***Duration***  20 mins   
    ***Type:*** Documentation
+
+### Week #2 30.03.21 - 05.04.21
+* Attended meetings   
+
+  **Duration**  160 mins  
+  ***Type:*** Meeting
+  
+ * Added multiple issues to remind teammates of tasks. 
+	* [Updating Personal Efforts Week 2 : 30.03.2021- 06.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/10)    
+	* [Group's Communication Plan Page Documentation](https://github.com/bounswe/2021SpringGroup11/issues/9)
+	
+    ***Duration:*** 10 mins     
+    ***Type:*** Documentation
+    
+* Edited our team's [Communication Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan) and added it to the Wiki Sidebar. 
+
+	
+    ***Duration:*** 20 mins   
+    ***Type:*** Documentation
+    
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Hatice-Şule-Erkul) wiki page   
+
+  ***Duration***  15 mins    
+  ***Type:*** Documentation
+ 
 
