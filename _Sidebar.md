@@ -13,6 +13,10 @@
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
 - [Egemen Kaplan]()
 
+## Management Plans
+
+- [Communications Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan)
+
 ## Meetings
 
 - [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
