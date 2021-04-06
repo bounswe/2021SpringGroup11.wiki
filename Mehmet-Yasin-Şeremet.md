@@ -52,7 +52,6 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 
 ##### Research Links
 * [Loop Habit Tracker](https://loophabits.org/)
-* [habitbull](http://www.habitbull.com/)
 
 ##### Assigned Issues
 * [Updating Personal Efforts Week 2](https://github.com/bounswe/2021SpringGroup11/issues/10)
