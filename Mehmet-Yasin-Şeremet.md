@@ -34,3 +34,25 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
+
+
+### Week #2
+* Attended meetings
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Researched the concept of the project and similar apps 
+
+    ***Duration:*** 40 minutes\
+    ***Type:*** Research
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+
+##### Research Links
+* [Loop Habit Tracker](https://loophabits.org/)
+* [habitbull](http://www.habitbull.com/)
+
+##### Assigned Issues
+* [Updating Personal Efforts Week 2](https://github.com/bounswe/2021SpringGroup11/issues/10)
