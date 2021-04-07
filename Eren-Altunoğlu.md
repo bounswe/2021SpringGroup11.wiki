@@ -26,3 +26,13 @@
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
+
+### Week 2 (31.03.2021 - 06.04.2021)
+##### Efforts
+> Task: Group meeting\
+> Duration: 1 hour\
+> Type of work: Meeting 2.1
+
+> Task: Group Meeting\
+> Duration: 100 minutes\
+> Type of work: Meeting 2.2
