@@ -7,19 +7,24 @@
 
 * How are the users going to mark/prove their progress?
 
-* What kind of certificate users will be awarded, if they should? 
+* What kind of certificate/trophy users will be awarded, if they should? 
 
-* Are the resoures going to be external links or embedded media in the system?
+* Are the resources going to be external links or embedded media in the system?
 
 * What are the types of resources?(videos, PDFs, web applications, etc.)
 
-* Are the resources going to be added by the users or some content maintainers?
+* Are the resources/topics going to be added by the users or some content maintainers?
 
+* Should progresses be synchronous (like [Coursera](https://www.coursera.org/)) or asynchronous (like [DataCamp](https://www.datacamp.com/))
+
+* What kind of notifications are needed?
+
+* What languages should be supported?
 
 
 ## Social Interaction
 
-* If the users are expected to interact, is it going to be on a P2P basis or openly on a per topic basis (like Reddit)?
+* If the users are expected to interact, is it going to be on a P2P basis or openly on a per topic basis (like [Reddit](https://www.reddit.com/))?
 
 * Is there going to be befriending or privately messaging other users?
 
@@ -34,6 +39,9 @@
 
 * Is there a need for saving accounts for forgotten credentials/passwords?
 
+* What information will be displayed about a user and to whom?
+
+* Should there expiration date for passwords?
 
 ## System Parameters
 
