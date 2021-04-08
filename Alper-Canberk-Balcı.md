@@ -39,3 +39,18 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
 * [Prepare a better meeting notes template](https://github.com/bounswe/2021SpringGroup11/issues/3)
+
+### Week #1 (31.03.2021 - 06.04.2021)  
+##### Efforts  
+* Attended meetings. - Meeting  
+
+    ***Duration:*** 2 hours and 40 minutes  
+* Opened an issue for myself reminding opening a page for questions about requirements. - Documentation  
+  
+    ***Duration:*** 10 minutes  
+* Opened the [page](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements) and added a few questions. - Documentation  
+
+    ***Duration:*** 10 minutes  
+* Updated personal wiki page. - Documentation  
+
+    ***Duration:*** 10 minutes 
