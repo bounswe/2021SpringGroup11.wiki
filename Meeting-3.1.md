@@ -19,10 +19,12 @@
 
 ## Issues
 
-Questions to be asked to the customers
+Questions to be asked to the customers are evaluated together and different systems we've found are compared.
 
 
 ## Decisions
+
+We'll hold a customer meeting when the customer is ready.
 
 ## Achievements 
 
@@ -40,7 +42,9 @@ Questions to be asked to the customers
 
 - [ ] **Transfer the application comparison table** from Google Sheets to our wiki. To be done by *Emin* by 23.30 tonight.
 
-## Next Meeting Info
+- [ ] ** Fikri will contact to customer about customer meeting time.
+
+## Next Meeting Info (Check Slack For Extraordinary Meeting With Customer)
 
 ### Date : 2021-04-13 20:00-21:00 (GMT+3)
 
