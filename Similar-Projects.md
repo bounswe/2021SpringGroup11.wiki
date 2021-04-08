@@ -1,6 +1,6 @@
 |Name |Calendar Sync | Community-Oriented | Semantic Labelling | Befriending Users | Notifications | Paid | Advertisement | Open Source Software |
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|
-|    [Loop Habit Tracker](https://loophabits.org/)    |+|-|-|-|x|-|-|+|
+|    [Loop Habit Tracker](https://loophabits.org/)    |+|-|-|-|+|-|-|+|
 |      [Learn Anything](https://learn-anything.xyz/)       |-|-|+|-|-|-|-|+|
 |    [Datacamp](https://www.datacamp.com/) |-|-|-|-|+|+|-|-|
 |     [reddit](https://www.reddit.com/)|-|+|-|+|+|-|+|-|
