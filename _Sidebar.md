@@ -2,6 +2,7 @@
 ## Requirements
 - [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)
 - [Questions About Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements)
+- [Similar Projects](https://github.com/bounswe/2021SpringGroup11/wiki/Similar-Projects)
 # The Development Team
 ## Group Members
 - [Fikri Cem Yılmaz (Communicator)](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Y%C4%B1lmaz)
