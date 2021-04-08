@@ -23,7 +23,7 @@
 
 * Is there going to be befriending or privately messaging other users?
 
-* How are accouncts going to be scored or how are users' achievements going to be displayed?
+* How are accounts going to be scored or how are users' achievements going to be displayed?
 
 * Are users going to have configurable pages of their own, or is it going to be content-oriented?
 
