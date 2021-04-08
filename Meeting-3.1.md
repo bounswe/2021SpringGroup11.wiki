@@ -29,11 +29,11 @@ Questions to be asked to the customers
 - [x] **Document communication plan in a nicer manner.**
       Done by *Şule*
 
-- [ ] **Sort the requirements**: Definitions alphabetically, each class and items within each class by importance. To be done by *Fikri*.
+- [x] **Sort the requirements**: Definitions alphabetically, each class and items within each class by importance. To be done by *Fikri*.
 
-- [ ] **Think about questions** and find reference projects for finishing requirements homework. *Everyone until next meeting*.
+- [x] **Think about questions** and find reference projects for finishing requirements homework. *Everyone until next meeting*.
 
-- [ ] Launch a **wiki page for questions** by *Canberk*
+- [x] Launch a **wiki page for questions** by *Canberk*
 
 
 ## Assignments
@@ -42,6 +42,6 @@ Questions to be asked to the customers
 
 ## Next Meeting Info
 
-### Date : 2021-04-06 20:00-21:00 (GMT+3)
+### Date : 2021-04-13 20:00-21:00 (GMT+3)
 
 ### Platform : MS Teams
