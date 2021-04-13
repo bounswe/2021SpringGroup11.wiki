@@ -55,3 +55,17 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 
 ##### Assigned Issues
 * [Updating Personal Efforts Week 2](https://github.com/bounswe/2021SpringGroup11/issues/10)
+
+
+### Week #3
+* Attended meetings
+
+    ***Duration:*** 1 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+
+##### Assigned Issues
+* [Updating Personal Efforts Week 3](https://github.com/bounswe/2021SpringGroup11/issues/13)
