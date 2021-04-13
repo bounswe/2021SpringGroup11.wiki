@@ -41,3 +41,21 @@ I hosted our Meeting 2.2 on Sunday. We discussed our requirements and merged the
 * Semantic web search: half an hour to one hour
 * Evaluating project options: about half an hour
 * **Total:** about four and a half hours 
+
+
+# Week 3
+
+## Effort
+
+### Meetings:
+We had a longish group meeting an additional meeting with the customer. 
+
+### Questions about requirements:
+I prepared quite many, see the version below. Then we had discussions with the customer.
+
+## Achievements
+* Additions to the questions to be asked to the customer. [That version](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements/64fa18478dbe4f71b2ccb222cc3d8f13c176468ahttps://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements/64fa18478dbe4f71b2ccb222cc3d8f13c176468a)
+* Meeting report documentation. [That initial version](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-3.1/d330a3973c836d32ff4b17d4162319d863e1498b)
+
+## Total Time Spent
+3.5 to 4 hours, most of them during meetings.
