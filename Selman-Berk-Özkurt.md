@@ -53,9 +53,12 @@ We had a longish group meeting an additional meeting with the customer.
 ### Questions about requirements:
 I prepared quite many, see the version below. Then we had discussions with the customer.
 
+### Similar projects comparison:
+I added more conventional self-development services to our list.
+
 ## Achievements
 * Additions to the questions to be asked to the customer. [That version](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements/64fa18478dbe4f71b2ccb222cc3d8f13c176468ahttps://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements/64fa18478dbe4f71b2ccb222cc3d8f13c176468a)
 * Meeting report documentation. [That initial version](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-3.1/d330a3973c836d32ff4b17d4162319d863e1498b)
 
 ## Total Time Spent
-3.5 to 4 hours, most of them during meetings.
+Slightly more than 4 hours, most of them during meetings.
