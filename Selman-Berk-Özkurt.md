@@ -48,7 +48,7 @@ I hosted our Meeting 2.2 on Sunday. We discussed our requirements and merged the
 ## Effort
 
 ### Meetings:
-We had a longish group meeting an additional meeting with the customer. 
+We had a longish group meeting and an additional meeting with the customer. 
 
 ### Questions about requirements:
 I prepared quite many, see the version below. Then we had discussions with the customer.
