@@ -32,6 +32,7 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
 * [Launch a Slack Workspace](https://github.com/bounswe/2021SpringGroup11/issues/8)
 
+
 ### Week #2 (30.03.2021 - 06.04.2021)  
 ##### Efforts  
 
@@ -56,3 +57,27 @@ _No explicit research has done this week._
 * [Alphabetize Requirements Page](https://github.com/bounswe/2021SpringGroup11/issues/12)
 
 
+### Week #3 (06.04.2021 - 13.04.2021)  
+##### Efforts  
+
+* Attended meetings - Meeting   
+
+   ***Duration:*** 170 minutes
+* Updated [Questions](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements) wiki page 
+
+  ***Duration***  90 minutes (included in meeting time not extra)
+  ***Type:*** Documentation
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Yılmaz) wiki page   
+
+  ***Duration***  15 minutes  
+  ***Type:*** Documentation
+
+##### Research Links
+* [Coursera](https://www.coursera.org/)
+* [Datacamp](https://www.datacamp.com/)
+* [Learn Anything](https://learn-anything.xyz/)
+
+##### Assigned Issues
+* [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/13)
+##### Created Issues
+* [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/13)
