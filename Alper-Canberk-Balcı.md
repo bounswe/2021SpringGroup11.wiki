@@ -58,3 +58,18 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ##### Assigned Issues
 * [Updating Personal Efforts Week 2](https://github.com/bounswe/2021SpringGroup11/issues/10)  
 * [Open a page in which we write questions.](https://github.com/bounswe/2021SpringGroup11/issues/11)  
+
+### Week #3 (06.04.2021 - 13.04.2021)  
+##### Efforts  
+
+* Attended meetings - Meeting   
+
+   ***Duration:*** 170 minutes
+* Updated [Questions](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements) wiki page 
+
+  ***Duration***  90 minutes (included in meeting time not extra)
+  ***Type:*** Documentation
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balcı) wiki page   
+
+  ***Duration***  5 minutes  
+  ***Type:*** Documentation
