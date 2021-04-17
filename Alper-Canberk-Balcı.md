@@ -65,11 +65,10 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * Attended meetings - Meeting   
 
    ***Duration:*** 170 minutes
-* Updated [Questions](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements) wiki page 
+* Updated [Questions](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements) wiki page - Documentation
 
   ***Duration***  90 minutes (included in meeting time not extra)
-  ***Type:*** Documentation
-* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balcı) wiki page   
+
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balcı) wiki page - Documentation
 
   ***Duration***  5 minutes  
-  ***Type:*** Documentation
