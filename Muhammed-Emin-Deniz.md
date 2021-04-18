@@ -91,6 +91,11 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 > Duration: 5 minutes\
 > Type of work: Documentation
 
+> Task: search alternative apps\
+> Duration: 1 hour\
+> Type of work: Research
+
+
 ##### Issues
 * [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021 #13](https://github.com/bounswe/2021SpringGroup11/issues/13)
 
@@ -107,6 +112,11 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 > Task: update personal wiki page\
 > Duration: 5 minutes\
 > Type of work: Documentation
+
+> Task: search mockup tools\
+> Duration: 30 minutes\
+> Type of work: Research
+
 
 ##### Issues
 
