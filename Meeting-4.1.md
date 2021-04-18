@@ -49,10 +49,6 @@ We are going to write our references considering roughly these scenarios:
 
 -   A person just heard about the website from a friend and wants to explore and maybe sign in to the service.
 
--   Some woman wants to clarify a point about a resource that she is an expert on. There are some others that do not share her opinion.
-
--   An astrologist who loves Google's "I am feeling lucky" button just finished some resources and wants to find out more.
-
 ## Achievements 
 
 - [x] **Transfer the application comparison table** from Google Sheets to our wiki. To be done by *Emin* by 23.30 tonight.
@@ -63,7 +59,7 @@ We are going to write our references considering roughly these scenarios:
 ## Assignments
 
 
-## Next Meeting Info (Check Slack For Extraordinary Meeting With Customer)
+## Next Meeting Info (
 
 ### Date : 2021-04-18 13:30-15:00 (GMT+3)
 
