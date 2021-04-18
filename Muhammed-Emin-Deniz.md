@@ -34,7 +34,7 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 > Duration: 20 minutes\
 > Type of work: Documentation
 
-> Task: Launched a Slack workspace with Muhammed Emin Deniz\
+> Task: Launched a Slack workspace with Fikri Cem Yılmaz\
 > Duration: 70 minutes\
 > Type of work: Meeting
 
@@ -58,15 +58,56 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
 
 
-## Weekly Personal Effort
 ### Week 2 (31.03.2021 - 06.04.2021)
 ##### Efforts
 > Task: Attend meeting for sharing tasks of this week\
 > Duration: 1 hour\
 > Type of work: Meeting
 
-> Task: meeting to merge our ..\
+> Task: meeting\
 > Duration: 2 hour\
 > Type of work: Meeting
 
-...
+> Task: update personal wiki page\
+> Duration: 5 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+* [Updating Personal Efforts Week 2 : 30.03.2021- 06.04.2021 #10](https://github.com/bounswe/2021SpringGroup11/issues/10)
+
+
+### Week 3 (06.04.2021 - 13.04.2021)
+##### Efforts
+> Task: Attend meeting\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: meeting \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: update personal wiki page\
+> Duration: 5 minutes\
+> Type of work: Documentation
+
+##### Issues
+* [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021 #13](https://github.com/bounswe/2021SpringGroup11/issues/13)
+
+### Week 4 (13.04.2021 - 20.04.2021)
+##### Efforts
+> Task: Attend meeting - decide requirements\
+> Duration: 90 minutes\
+> Type of work: Meeting
+
+> Task: meeting - prepare mockup and scenario \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: update personal wiki page\
+> Duration: 5 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+
