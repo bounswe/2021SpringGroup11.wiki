@@ -57,7 +57,7 @@ We are going to write our references considering roughly these scenarios:
 
 - [x] **Transfer the application comparison table** from Google Sheets to our wiki. To be done by *Emin* by 23.30 tonight.
 
-- [x] ** Fikri will contact the customer about the customer meeting time.
+- [x] Fikri will contact the customer about the customer meeting time.
 
 
 ## Assignments
