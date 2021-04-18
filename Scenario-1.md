@@ -1,6 +1,8 @@
 # User Persona
-* **Photo:**
-* **Name:** Mohammed Lee
+* **Photo:** 
+<img src="https://user-images.githubusercontent.com/56367024/115150558-9070eb00-a071-11eb-941a-a6af2b965025.png" width="120">
+
+* **Name:** Mohammad Lee
 * **Age:** 42
 * **Job:** Businessperson
 * **Interest:** 
@@ -11,20 +13,33 @@
 
 # Preconditions
 * Mohammad is already signed up and logged in the android app.
-* The app started in Home page.
+* The app is started in Home page.
 
 # Goals
 * Mohammad has more leisure time nowadays, so he wants to explore some new topics to be acknowledged about them according to his past interest areas.
 * He decides to enter the his favorite app and see what it suggests.
 
 # Acceptance Criteria
-* **1.1.2.** etc.
-* 
-*
+* **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
+* **(Requirement 1.2.3.)** The System shall determine and inform its users about topics they could be potentially interested.
+* **(Requirement 1.2.4.)** The System shall supply its users with recommendation of materials.
+* **(Requirement 1.2.7.)** The users should be able to reliably record some topics they want to improve on.
+* **(Requirement 1.3.1.)** The users should be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
+* **(Requirement 1.3.4.)** The users should be able to share their comments on specific topics.
+* **(Requirement 1.4.2.)** The users should be able to customize the way the notifications are sent.
+* **(Requirement 2.1.1.)** An Android Application and a Web Application shall be implemented as instances of the Interface.
+
 
 # Actions & Mockups
-* Mohammad is in pursuit of meeting a new topic increasing his technical knowledge. He is already an experienced user of our app. Since he is auto logged in to the app, when he clicks, the home page is opened.
-![](https://ibb.co/LQXGGh7)
-*
-*
+1. Mohammad is in pursuit of meeting a new topic increasing his technical knowledge. He is already an experienced user of our app. Since he is auto logged in to the app, when he clicks, the home page is opened.
+<img src="https://user-images.githubusercontent.com/56367024/115147445-a8da0900-a063-11eb-8e94-4a99b414886d.png" width="300">
+
+2. He goes to the Explore tab to see which topics the app suggests him. There are some options according to his past interests.
+<img src="https://user-images.githubusercontent.com/56367024/115147920-e5a6ff80-a065-11eb-8975-6565056c3aee.png" width="300">
+
+3. He clicks the second topic to view the related page including discussion part and various materials of this topic and follows it.
+<img src="https://user-images.githubusercontent.com/56367024/115149416-ac25c280-a06c-11eb-8e75-99b8ddbc2260.png" width="300">
+
+4. After he finishes his job in the Explore tab, he goes to the Settings tab. He turns on his notifications of the topics he follows with the curiosity of starting following a new topic before quitting the app.
+<img src="https://user-images.githubusercontent.com/56367024/115149808-71248e80-a06e-11eb-9dff-a687bd537cbc.png" width="300">
 
