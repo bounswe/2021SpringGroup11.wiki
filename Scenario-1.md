@@ -23,7 +23,8 @@
 *
 
 # Actions & Mockups
-* 
+* Mohammad is in pursuit of meeting a new topic increasing his technical knowledge. He is already an experienced user of our app. Since he is auto logged in to the app, when he clicks, the home page is opened.
+![](https://ibb.co/LQXGGh7)
 *
 *
 
