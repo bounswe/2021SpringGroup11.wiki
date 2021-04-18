@@ -4,9 +4,10 @@
 * **Age:** 42
 * **Job:** Businessperson
 * **Interest:** 
-** Mohammed tries to improve himself in various programming topics in order to strengthen his communication with the technical team of his company.
-** At the weekends, he likes to cook for his wife and his little daughter.
-** He workouts for 30 minutes every morning as starting the day.
+ 1. Mohammed tries to improve himself in various programming topics in order to strengthen his communication with the technical team of his company.
+ 2. At the weekends, he likes to cook for his wife and his little daughter.
+ 3. He workouts for 30 minutes every morning as starting the day.
+
 
 # Preconditions
 * Mohammad is already signed up and logged in the android app.
@@ -25,3 +26,4 @@
 * 
 *
 *
+
