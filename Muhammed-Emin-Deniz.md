@@ -124,5 +124,6 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 * https://excalidraw.com/
 * https://www.figma.com/
 * https://docs.react2025.com/introduction/before-starting
+* https://euangoddard.github.io/clipboard2markdown/
 
 
