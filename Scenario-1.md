@@ -1,4 +1,5 @@
 # User Persona
+* **Photo:**
 * **Name:**
 * **Age:**
 * **Job:**
