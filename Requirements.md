@@ -23,14 +23,14 @@
 
 # 1. Functional Requirements
 
-## 1.1 Accounts
+## 1.1. Accounts
 * **1.1.1.** Access to the accounts *shall* be protected by passwords.
 
 * **1.1.2.** The System *shall* provide its users access to it by means of specialized accounts.
 
 * **1.1.3.** The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
 
-## 1.2 Self-Development 
+## 1.2. Self-Development 
 * **1.2.1.** The Infrastructure *shall* reliably record any progress data supplied by the users grouped by materials and topics.
 
 * **1.2.2.** The Interface *should* provide the user with a graphical overview of their past effort.
@@ -45,7 +45,7 @@
 
 * **1.2.7.** The users *should* be able to reliably record some topics they want to improve on.
 
-## 1.3 Social Interaction
+## 1.3. Social Interaction
 
 * **1.3.1.** The users *should* be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
 
@@ -56,7 +56,7 @@
 * **1.3.4.** The users *should* be able to share their comments on specific topics.
 
 
-## 1.4 User Experience
+## 1.4. User Experience
 
 * **1.4.1.** The interface *should* give its users notification messages through standard interfaces defined for each interface type.
 
@@ -66,13 +66,15 @@
 
 # 2. Non-Functional Requirements
 
-## 2.1 Availability
+## 2.1. Availability
 * **2.1.1.** An Android Application and a Web Application *shall* be implemented as instances of the Interface.
 
 * **2.1.2.** The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a grapical interface. 
 
 * **2.1.3.** The System *shall* express topics using semantic representation as defined in [Wikidata](https://www.wikidata.org/).
-## 2.2 Performance
+
+
+## 2.2. Performance
 * **2.2.1.** The Infrastructure *shall* be able to support at least 100 user actions per second.
 
 * **2.2.2.** The Infrastructure *shall* be able to support at least 10000 accounts.
@@ -82,13 +84,14 @@
 * **2.2.4.** The Infrastructure *shall* have an uptime of at least %99.
 
 
-## 2.3 Privacy
+## 2.3. Privacy
 
 * **2.3.1.** The System *shall* be compliant with [GDPR](https://gdpr.eu/).
 
 * **2.3.2.** Users *shall* have authority over visibility by third entities of data related to their accounts. 
 
-## 2.4 Security
+
+## 2.4. Security
 
 * **2.4.1.** Data that shall be reliably recorded in the Infrastructure *should* be recorded using a means of redundancy, such as using RAID.
 
