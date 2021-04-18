@@ -59,7 +59,7 @@ We are going to write our references considering roughly these scenarios:
 ## Assignments
 
 
-## Next Meeting Info (
+## Next Meeting Info 
 
 ### Date : 2021-04-18 13:30-15:00 (GMT+3)
 
