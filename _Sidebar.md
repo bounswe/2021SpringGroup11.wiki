@@ -1,4 +1,8 @@
 # The Project
+## Scenarios and Mockups
+- [Scenario 1](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-2)
+- [Scenario 3](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3)
 ## Requirements
 - [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)
 - [Questions About Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements)
