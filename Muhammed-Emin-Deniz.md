@@ -80,10 +80,6 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 ### Week 3 (06.04.2021 - 13.04.2021)
 ##### Efforts
 > Task: Attend meeting\
-> Duration: 1 hour\
-> Type of work: Meeting
-
-> Task: meeting \
 > Duration: 2 hour\
 > Type of work: Meeting
 
