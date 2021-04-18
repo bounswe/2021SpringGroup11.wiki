@@ -69,3 +69,30 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 
 ##### Assigned Issues
 * [Updating Personal Efforts Week 3](https://github.com/bounswe/2021SpringGroup11/issues/13)
+
+### Week #4(continues)
+* Attended meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Created the scenario&mockup template
+    
+    ***Duration:*** 20 minutes\
+    ***Type:*** Documentation
+* Uploaded images for mockups to the related wikipages
+    
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+* Edited&completed the 1st scenario&mockup
+    
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+
+##### Assigned Issues
+* [Creating scenario&mockup template](https://github.com/bounswe/2021SpringGroup11/issues/15)
+* [Completing the scenario 1](https://github.com/bounswe/2021SpringGroup11/issues/17)
+* [Uploading mockup images](https://github.com/bounswe/2021SpringGroup11/issues/18)
