@@ -110,4 +110,9 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 
 ##### Issues
 
+##### Research Links
+* https://excalidraw.com/
+* https://www.figma.com/
+* https://docs.react2025.com/introduction/before-starting
+
 
