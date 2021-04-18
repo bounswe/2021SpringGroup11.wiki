@@ -36,3 +36,17 @@
 > Task: Group Meeting\
 > Duration: 100 minutes\
 > Type of work: Meeting 2.2
+
+### Week 3 (07.04.2021 - 13.04.2021)
+##### Efforts
+> Task: Group meeting\
+> Duration: 1 hour\
+> Type of work: Meeting 3.1
+
+> Task: Group Meeting\
+> Duration: 90 minutes\
+> Type of work: Meeting 3.2
+
+> Task: Examining similar applications\
+> Duration: 30 minutes\
+> Type of work: Research
