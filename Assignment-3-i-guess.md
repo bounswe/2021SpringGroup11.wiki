@@ -18,6 +18,6 @@ In this scenario user wants to change a description of a topic.
 In this scenario user wants to login to the app and search for his interests. 
 
 ### Resources
-User photos : [thispersondoesnotexist.com](thispersondoesnotexist.com)   
+User photos : [thispersondoesnotexist.com](https://thispersondoesnotexist.com)   
 Requirements : [Project Requirement Page](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)   
-Mockup Pictures : [draw.io](draw.io)
+Mockup Pictures : [draw.io](https://draw.io)
