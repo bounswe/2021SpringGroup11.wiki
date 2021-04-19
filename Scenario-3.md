@@ -18,10 +18,8 @@
 * 1.1.3.
 * 1.2.7.
 * 1.4.3.
-* 
-* 
-* 
 * 2.1.1.
+* 2.1.3.
 
 # Actions & Mockups
 1. He opens the site. He realizes that he does not have an account. He clicks the sign up button. (Figure 1)
