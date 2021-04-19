@@ -3,9 +3,9 @@
 <img src="https://user-images.githubusercontent.com/56367024/115151556-06775100-a076-11eb-8a31-7e698ec53d7f.png" width="120">
 
 * **Name:** Ramesh Kardashayan
-* **Age:**
-* **Job:**
-* **Interest:**
+* **Age:** 32
+* **Job:** Computer Engineer
+* **Interest:** Programming, Handwriting, Rick Astley
 
 # Preconditions
 * 
