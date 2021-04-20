@@ -79,5 +79,4 @@ I prepared the templates of our mock-ups on draw.io that we later improved toget
 * Meetings (includes collective workdescribed): 4 hours
 * Mockup Templates: More than 1.5 hours
 * Documenting and organizing: about 0.5 hour
-
-Total: About 5.5 hours. 
+* **Total:** About 5.5 hours. 
