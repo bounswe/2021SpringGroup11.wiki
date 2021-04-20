@@ -51,7 +51,7 @@
 > Duration: 30 minutes\
 > Type of work: Research
 
-### Week 4 (13.04.2021 - 20.04.2021)
+### Week 4 (14.04.2021 - 20.04.2021)
 ##### Efforts
 > Task: Group meeting\
 > Duration: 1 hour\
