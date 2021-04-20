@@ -81,3 +81,27 @@ _No explicit research has done this week._
 * [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/13)
 ##### Created Issues
 * [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/13)
+
+### Week #4 (13.04.2021- 20.04.2021)  
+##### Efforts  
+
+* Attended meetings - Meeting   
+
+   ***Duration:*** 240 minutes
+* Updated [Scenario 2](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-2) wiki page 
+
+  ***Duration***  90 minutes (included in meeting time not extra)
+  ***Type:*** Documentation
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Yılmaz) wiki page   
+
+  ***Duration***  15 minutes  
+  ***Type:*** Documentation
+
+##### Research Links
+* [This person does not exist](https://thispersondoesnotexist.com/)
+
+##### Assigned Issues
+* [Filling out Scenario 2 Page according to meeting](https://github.com/bounswe/2021SpringGroup11/issues/19)
+##### Created Issues
+* [Filling out Scenario 2 Page according to meeting](https://github.com/bounswe/2021SpringGroup11/issues/19)
+
