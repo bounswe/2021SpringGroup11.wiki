@@ -50,3 +50,16 @@
 > Task: Examining similar applications\
 > Duration: 30 minutes\
 > Type of work: Research
+
+### Week 4 (13.04.2021 - 20.04.2021)
+##### Efforts
+> Task: Group meeting\
+> Duration: 1 hour\
+> Type of work: Meeting 4.1
+
+> Task: Creating web interface for scenario 1\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+##### Issues
+* [Web interface for scenario 1](https://github.com/bounswe/2021SpringGroup11/issues/21)
