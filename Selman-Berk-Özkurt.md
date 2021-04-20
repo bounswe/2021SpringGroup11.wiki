@@ -62,3 +62,22 @@ I added more conventional self-development services to our list.
 
 ## Total Time Spent
 Slightly more than 4 hours, most of them during meetings.
+
+# Week 4
+
+## Effort
+### Group Meetings
+We had two separate group meeting sum of which took quite long, mostly because the second one included collectively refining our mock-ups and scenarios, latter of which was written down in a cleaner manner by some members after the meeting. 
+### Mock-up templates
+I prepared the templates of our mock-ups on draw.io that we later improved together on during our Sunday meeting (4.2).
+
+## Achievements
+* Mockups and user scenarios. See: [issue for me](https://github.com/bounswe/2021SpringGroup11/issues/16), the outcomes [1](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-1), [2](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-2) and [3](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3).
+* [The homework](https://github.com/bounswe/2021SpringGroup11/wiki/Assignment-3)
+
+## Total Time Spent
+* Meetings (includes collective workdescribed): 4 hours
+* Mockup Templates: More than 1.5 hours
+* Documenting and organizing: about 0.5 hour
+
+Total: About 5.5 hours. 
