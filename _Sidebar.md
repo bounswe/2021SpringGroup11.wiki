@@ -29,7 +29,7 @@
 - [Meeting 3.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-3.1)
 - [Meeting 4.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-4.1)
 - [Meeting 4.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-4.2)
-
+- [Meeting 5.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-5.1)
 
 ## Management Plans
 
