@@ -45,7 +45,7 @@
 
 > Task: Group Meeting\
 > Duration: 90 minutes\
-> Type of work: Meeting 3.2
+> Type of work: Meeting
 
 > Task: Examining similar applications\
 > Duration: 30 minutes\
