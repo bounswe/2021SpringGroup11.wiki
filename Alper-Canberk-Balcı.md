@@ -40,7 +40,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
 * [Prepare a better meeting notes template](https://github.com/bounswe/2021SpringGroup11/issues/3)
 
-### Week #2 (31.03.2021 - 06.04.2021)  
+### Week #2 (31.03.2021 - 05.04.2021)  
 ##### Efforts  
 * Attended meetings. - Meeting  
 
@@ -59,7 +59,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * [Updating Personal Efforts Week 2](https://github.com/bounswe/2021SpringGroup11/issues/10)  
 * [Open a page in which we write questions.](https://github.com/bounswe/2021SpringGroup11/issues/11)  
 
-### Week #3 (06.04.2021 - 13.04.2021)  
+### Week #3 (06.04.2021 - 12.04.2021)  
 ##### Efforts  
 
 * Attended meetings - Meeting   
@@ -72,3 +72,21 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 * Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balcı) wiki page - Documentation
 
   ***Duration***  5 minutes  
+
+### Week #4 (13.04.2021 - 19.04.2021)  
+##### Efforts  
+
+* Attended meetings, helped creating mock-ups, scenarios - Meeting   
+
+   ***Duration:*** 4 hours  
+
+* Filled out [Scenario 3](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3) - Documentation  
+
+   ***Duration:*** 30 minutes  
+
+* Updated personal wiki page - Documentation  
+
+   ***Duration:*** 10 minutes  
+
+#### Assigned issues
+* [Filling out the Scenario 3 page according to the meeting.](https://github.com/bounswe/2021SpringGroup11/issues/14)
