@@ -9,6 +9,7 @@
 - [Similar Projects](https://github.com/bounswe/2021SpringGroup11/wiki/Similar-Projects)
 ## Diagrams 
 - [Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram)
 # The Development Team
 ## Group Members
 - [Fikri Cem Yılmaz (Communicator)](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Y%C4%B1lmaz)
