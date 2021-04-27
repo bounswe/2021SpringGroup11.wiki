@@ -105,3 +105,37 @@ _No explicit research has done this week._
 ##### Created Issues
 * [Filling out Scenario 2 Page according to meeting](https://github.com/bounswe/2021SpringGroup11/issues/19)
 
+### Week #5 (10.04.2021- 27.04.2021)  
+##### Efforts  
+
+* Attended meetings - Meeting   
+
+   ***Duration:*** 170 minutes
+* Updated [Scenario 3](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3) mobile interface 
+
+  ***Duration***  20 minutes
+  ***Type:*** Documentation
+* Updated [personal](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Yılmaz) wiki page   
+
+  ***Duration***  15 minutes  
+  ***Type:*** Documentation
+* Create the main body of [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram)
+  ***Duration***  60 minutes
+  ***Type:*** Documentation
+* Modify and finalize the [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3) with team
+
+  ***Duration***  40 minutes (included in meeting time also group effort)
+  ***Type:*** Documentation
+* Create [Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram) with team
+
+  ***Duration***  80 minutes (included in meeting time also group effort)
+  ***Type:*** Documentation
+##### Research Links
+* [LucidChart](https://lucid.app/)
+* [What is Class Diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/)
+
+##### Assigned Issues
+* [Mobile interface for Scenario 3](https://github.com/bounswe/2021SpringGroup11/issues/22)
+##### Created Issues
+* [Mobile interface for Scenario 3](https://github.com/bounswe/2021SpringGroup11/issues/22)
+
