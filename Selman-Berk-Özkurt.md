@@ -79,4 +79,29 @@ I prepared the templates of our mock-ups on draw.io that we later improved toget
 * Meetings (includes collective workdescribed): 4 hours
 * Mockup Templates: More than 1.5 hours
 * Documenting and organizing: about 0.5 hour
-* **Total:** About 5.5 hours. 
+* **Total:** about 5.5 hours. 
+
+# Week 5
+
+## Effort
+
+### Group Meetings
+
+Again, we had two separate group meetings, latter of which included hard work and took a considerable time. I was the one (quite quickly) creating and uploading the meeting reports.
+
+### UML Research
+
+As we stormed into these concepts, I had to spend a lot of time researching UML tutorials and examples for other applications (outside bounswe), in addition to the lecture notes.
+
+### UML System Description
+
+Mostly during our second meeting, we defined the specific structure of our project, making rest of the design specifications obvious and clear.
+
+## Achievements
+
+* Collective UML charts ([Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram),[Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram)). The rest, and the actual homework will be ready in the following days.
+
+## Total Time Spent
+* UML Research: 3.5 hours
+* Meetings (including drawing diagrams): 3 hours total
+* **Total:** about 6.5 hours
