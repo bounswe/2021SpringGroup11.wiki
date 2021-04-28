@@ -3,3 +3,6 @@
 
 **Sign Up**
 ![UML - SignUp](https://user-images.githubusercontent.com/44111838/116273129-2996b480-a78a-11eb-942f-039c880165ff.png)
+
+**Search**
+![ UML - Search](https://user-images.githubusercontent.com/56435823/116414536-39250480-a841-11eb-810a-42b7acf1af02.png)
