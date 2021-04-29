@@ -70,7 +70,7 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 ##### Assigned Issues
 * [Updating Personal Efforts Week 3](https://github.com/bounswe/2021SpringGroup11/issues/13)
 
-### Week #4(continues)
+### Week #4
 * Attended meetings
 
     ***Duration:*** 3 hours\
@@ -96,3 +96,38 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 * [Creating scenario&mockup template](https://github.com/bounswe/2021SpringGroup11/issues/15)
 * [Completing the scenario 1](https://github.com/bounswe/2021SpringGroup11/issues/17)
 * [Uploading mockup images](https://github.com/bounswe/2021SpringGroup11/issues/18)
+
+### Week #5
+* Attended meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Researched about the UML diagrams 
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Research
+* Contributed to the [Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram) and [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram) which are done by teamwork
+
+    ***Duration:*** 50 minutes\
+    ***Type:*** Documentation
+
+##### Assigned Issues
+* [Prepare the Upvote/Downvote Sequence Diagram](https://github.com/bounswe/2021SpringGroup11/issues/26)
+
+### Week #6(continues)
+* Attended meetings with team and TA
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Prepared the Upvote/Downvote Sequence Diagram
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
