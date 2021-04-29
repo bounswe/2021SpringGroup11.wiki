@@ -6,3 +6,6 @@
 
 **Search**
 ![ UML - Search](https://user-images.githubusercontent.com/56435823/116414536-39250480-a841-11eb-810a-42b7acf1af02.png)
+
+**Upvote/Downvote**
+![ UML - UpvotedDownvote](https://user-images.githubusercontent.com/56367024/116592478-b8413800-a928-11eb-8f2f-10e1a2a3fe8c.png)
