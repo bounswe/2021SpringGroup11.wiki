@@ -63,3 +63,24 @@
 
 ##### Issues
 * [Web interface for scenario 1](https://github.com/bounswe/2021SpringGroup11/issues/21)
+
+### Week 4 (21.04.2021 - 27.04.2021)
+##### Efforts
+> Task: Group meeting\
+> Duration: 1 hour\
+> Type of work: Meeting 5.1
+
+> Task: Creating follow/unfollow topic  1\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: studying UML and examining uml drawing tools 1\
+> Duration: 1 hour\
+> Type of work: Study&Research
+
+> Task: Group meeting\
+> Duration: 1.5 hour\
+> Type of work: Meeting 5.2
+
+##### Issues
+* [Draw follow/unfollow topic sequence diagram](https://github.com/bounswe/2021SpringGroup11/issues/31)
