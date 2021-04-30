@@ -85,7 +85,7 @@
 ##### Issues
 * [Draw follow/unfollow topic sequence diagram](https://github.com/bounswe/2021SpringGroup11/issues/31)
 
-### Week 6 (21.04.2021 - 27.04.2021)
+### Week 6 (28.04.2021 - 04.05.2021)
 ##### Efforts
 > Task: Group&Customer meeting\
 > Duration: 2 hours\
