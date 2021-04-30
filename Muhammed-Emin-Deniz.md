@@ -122,4 +122,43 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 * https://docs.react2025.com/introduction/before-starting
 * https://euangoddard.github.io/clipboard2markdown/
 
+### Week 5 (20.04.2021 - 27.04.2021)
+##### Efforts
+
+> Task: learn UML from lecture slides \
+> Duration: 1 hour\
+> Type of work: study
+
+> Task: Attend a meeting - create class diagram and use case\
+> Duration: 3 hour \
+> Type of work: Meeting
+
+> Task: meeting including customer meeting \
+> Duration: 2.5 hour\
+> Type of work: Meeting
+
+##### Issues
+*
+
+##### Research Links
+* 
+
+### Week 6 (27.04.2021 - 04.05.2021)
+##### Efforts
+
+> Task: update personal wiki page\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+> Task: prepare edit comment sequence diagram\
+> Duration: 30 minutes\
+> Type of work: Drawing diagram
+
+
+##### Issues
+* [Prepare Edit Comment Sequence Diagram #29](https://github.com/bounswe/2021SpringGroup11/issues/29)
+
+##### Research Links
+* 
+
 
