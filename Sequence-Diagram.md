@@ -15,3 +15,6 @@
 
 **Edit Comment**
 ![UML - edit comment](https://user-images.githubusercontent.com/44745432/116747295-56ef9680-aa06-11eb-93eb-8803e7029a66.png)
+
+**Follow/Unfollow Topic**
+![UML - follow/unfollow topic](https://user-images.githubusercontent.com/57532428/116751117-3aeef380-aa0c-11eb-8a9a-756cd78e1ed8.png)
