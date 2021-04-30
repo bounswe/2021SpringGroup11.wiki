@@ -64,7 +64,7 @@
 ##### Issues
 * [Web interface for scenario 1](https://github.com/bounswe/2021SpringGroup11/issues/21)
 
-### Week 4 (21.04.2021 - 27.04.2021)
+### Week 5 (21.04.2021 - 27.04.2021)
 ##### Efforts
 > Task: Group meeting\
 > Duration: 1 hour\
@@ -84,3 +84,9 @@
 
 ##### Issues
 * [Draw follow/unfollow topic sequence diagram](https://github.com/bounswe/2021SpringGroup11/issues/31)
+
+### Week 6 (21.04.2021 - 27.04.2021)
+##### Efforts
+> Task: Group&Customer meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
