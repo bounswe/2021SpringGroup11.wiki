@@ -12,3 +12,6 @@
 
 **Edit Resource**
 ![UML - edit resource](https://user-images.githubusercontent.com/56507424/116604246-8931c300-a936-11eb-8752-3ca0a02e3672.png)
+
+**Edit Comment**
+![UML - edit comment](https://user-images.githubusercontent.com/44745432/116747295-56ef9680-aa06-11eb-93eb-8803e7029a66.png)
