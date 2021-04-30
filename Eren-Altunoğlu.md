@@ -70,11 +70,11 @@
 > Duration: 1 hour\
 > Type of work: Meeting 5.1
 
-> Task: Creating follow/unfollow topic  1\
+> Task: Creating follow/unfollow topic sequence diagram\
 > Duration: 1 hour\
 > Type of work: Documentation
 
-> Task: studying UML and examining uml drawing tools 1\
+> Task: studying UML and examining uml drawing tools\
 > Duration: 1 hour\
 > Type of work: Study&Research
 
