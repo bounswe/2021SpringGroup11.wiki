@@ -110,3 +110,6 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 ##### Assigned Issues
 * [Preparing a sequence diagram](https://github.com/bounswe/2021SpringGroup11/issues/30)
+##### Research
+* [1](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
+* [2](https://www.lucidchart.com/pages/uml-sequence-diagram)
