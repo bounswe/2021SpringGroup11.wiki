@@ -67,11 +67,11 @@
 ### Week 5 (21.04.2021 - 27.04.2021)
 ##### Efforts
 > Task: Group meeting\
-> Duration: 1 hour\
+> Duration: 1.5 hour\
 > Type of work: Meeting 5.1
 
-> Task: Creating follow/unfollow topic sequence diagram\
-> Duration: 1 hour\
+> Task: Studying sequence diagrams and creating follow/unfollow topic sequence diagram\
+> Duration: 1.5 hour\
 > Type of work: Documentation
 
 > Task: studying UML and examining uml drawing tools\
