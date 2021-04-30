@@ -90,3 +90,23 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 #### Assigned issues
 * [Filling out the Scenario 3 page according to the meeting.](https://github.com/bounswe/2021SpringGroup11/issues/14)
+
+### Week #5 (20.04.2021 - 26.04.2021)  
+* Attended meetings - Meeting
+
+    ***Duration:*** 3 hours\
+
+* Checked issues & updated personal wiki - Documentation
+
+    ***Duration:*** 10 minutes\
+
+* Researched about the UML diagrams - Research
+
+    ***Duration:*** 1 hour\
+
+* Contributed to the [Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram) and [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram) which are done by teamwork - Documentation
+
+    ***Duration:*** included in the meeting\
+
+##### Assigned Issues
+* [Preparing a sequence diagram](https://github.com/bounswe/2021SpringGroup11/issues/30)
