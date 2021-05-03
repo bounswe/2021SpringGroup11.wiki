@@ -41,4 +41,5 @@
 
 ## Research
 
-[Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
+- [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
+- [Tutorials We Find Helpful](https://github.com/bounswe/2021SpringGroup11/wiki/Git-and-Github-Tutorials-We-Find-Helpful)
