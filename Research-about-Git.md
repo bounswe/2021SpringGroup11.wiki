@@ -12,11 +12,11 @@ Resources:
 
 # What is Git?
 
-By far, the most widely used modern version control system in the world today is Git. Git is a mature, actively maintained open source project originally developed in 2005 by Linus Torvalds, the famous creator of the Linux kernel.
+Git is a great example of a version control system as it's an open source project that is actively maintained by many people and it's always maturing in a way. It's first developed by Linus Torvalds, the Linux kernel's creator, in 2005.   
 
 <img src="https://user-images.githubusercontent.com/56367024/116877760-0acf6c80-ac27-11eb-8414-85adf20b6d6b.png" width="400">
 
-Git is an example of a DVCS(Distributed Version Control System). Unlike CVS or Subversion which are Centralized VCS meaning that they have only one single place for the full version history of the software, in Git, every developer's working copy of the code is also a repository that can contain the full history of all changes.
+Git is an example of a DVCS(Distributed Version Control System). Unlike CVS or Subversion which are Centralized VCS meaning that they have only one single place for the full version history of the software, in Git, every developer's working copy of the code is also a repository that can contain the full history of all changes. This structure allows storing your codes in multiple computer, that way you have ability to work offline, or synchronous with other people. 
 
 In addition to being distributed, Git has been designed with performance, security and flexibility in mind.
 
