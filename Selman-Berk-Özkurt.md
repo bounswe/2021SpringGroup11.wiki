@@ -105,3 +105,30 @@ Mostly during our second meeting, we defined the specific structure of our proje
 * UML Research: 3.5 hours
 * Meetings (including drawing diagrams): 3 hours total
 * **Total:** about 6.5 hours
+
+
+# Week 6
+
+## Effort
+
+### Customer Meeting
+
+We had a long meeting with the customer (TA) during which we discussed our progress, architecture and determined necessary additions using our UML class and use case diagrams. Immediately following it, we held a discussion as a group for about an hour about how can we implement the necessary changes while keeping the architecture neat.
+
+### Sequence diagrams
+
+We drew [sequence diagrams](https://github.com/bounswe/2021SpringGroup11/wiki/Sequence-Diagram) one person each. I drew the sign-up sequence. 
+
+### Some updates
+
+There were some other updates our customer requested by e-mail. We created a [new page](https://github.com/bounswe/2021SpringGroup11/wiki/Research-about-Git) and updated it.
+
+## Achievements
+* UML diagrams are done
+
+## Total Time Spent
+* Meetings: 2.5 hours
+* Sequence diagram: 1.5 hours
+* Further research on UML: untangible
+* Other documentation (new pages, reports): about 1 hour
+* **Total:** More than 5 hours
