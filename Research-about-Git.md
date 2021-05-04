@@ -75,5 +75,5 @@ This is part of the official Github documentation. All the official Git and Gith
 - Well-organized within other guides with each of them having an estimated study time
 
 ## Another Tutorials that Canberk suggests
-[Learn Git in 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)
+[Learn Git in 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)  
 [Learn Github in 20 Minutes](https://youtu.be/nhNq2kIvi9s)
