@@ -43,18 +43,19 @@
 
 * **1.2.6.** The users *shall* be able to reliably record and edit some goals they determine as a set of material-deadline pairs. 
 
-* **1.2.7.** The users *should* be able to reliably record some topics they want to improve on.
+* **1.2.7.** The users *should* be able to reliably record some topics they want to improve on, or break/ develop a habit.
+
+* **1.2.8.** The users *shall* be able to work on their determined goals as a group. 
 
 ## 1.3. Social Interaction
 
 * **1.3.1.** The users *should* be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
 
-* **1.3.2.** The users *should* be able to communicate with each other through messaging services that can be either one-to-one or as interest groups.
+* **1.3.2.** The users *should* be able to share their accomplishments and preferred topics via other applications like social media platforms.
 
-* **1.3.3.** The users *should* be able to share their accomplishments and preferred topics via other applications like social media platforms.
+* **1.3.3.** The users *should* be able to share their comments on specific topics.
 
-* **1.3.4.** The users *should* be able to share their comments on specific topics.
-
+* **1.3.4.** The users *shall* be able to search for other users. 
 
 ## 1.4. User Experience
 
@@ -64,12 +65,14 @@
 
 * **1.4.3.** The users *should* be able to search data assigned to topics using keywords.
 
+* **1.4.4.** The users *should* be able to access other users' profiles.
+
 # 2. Non-Functional Requirements
 
 ## 2.1. Availability
 * **2.1.1.** An Android Application and a Web Application *shall* be implemented as instances of the Interface.
 
-* **2.1.2.** The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a grapical interface. 
+* **2.1.2.** The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a graphical interface. 
 
 * **2.1.3.** The System *shall* express topics using semantic representation as defined in [Wikidata](https://www.wikidata.org/).
 
@@ -95,4 +98,4 @@
 
 * **2.4.1.** Data that shall be reliably recorded in the Infrastructure *should* be recorded using a means of redundancy, such as using RAID.
 
-* **2.4.2.** User account authentication *shall* be made in a cryptographically secure way. This may include salted password hashes or an external authenticalion application.
+* **2.4.2.** User account authentication *shall* be made in a cryptographically secure way. This may include salted password hashes or an external authentication application.
