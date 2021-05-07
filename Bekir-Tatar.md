@@ -40,3 +40,15 @@ Hi, I'm Bekir. I am a third-year student in Computer Engineering at Boğaziçi U
 
 ##### Assigned Issues
 * [Updating Personal Efforts Week 3 : 06.04.2021- 13.04.2021](https://github.com/bounswe/2021SpringGroup11/issues/13)
+
+### Week #4
+* Attended meetings - 180 mins - meeting
+
+### Week #5
+* Studied UML from lecture slides and bounswe repositories from the previous years
+* Attended meetings with team and TA - 300 mins - meeting
+* Created class and use case diagrams with the team - 90mins - documentation
+
+### Week #6
+* Created search sequence diagram- 45 mins - documentation
+* updated personal wiki page - 10 mins - documentation
