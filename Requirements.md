@@ -43,7 +43,7 @@
 
 * **1.2.6.** The users *shall* be able to reliably record and edit some goals they determine as a set of material-deadline pairs. 
 
-* **1.2.7.** The users *should* be able to reliably record some topics they want to improve on, or break/ develop a habit.
+* **1.2.7.** The users *should* be able to reliably record topics they want to improve on, or break/ develop a habit.
 
 * **1.2.8.** The users *shall* be able to work on their determined goals as a group. 
 
