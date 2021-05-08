@@ -47,3 +47,4 @@
 - [Research about Git](https://github.com/bounswe/2021SpringGroup11/wiki/Research-about-Git)
 
 ## Project Plan and RAM
+- [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
