@@ -1,5 +1,5 @@
 # User Persona
-* **Photo:** ???
+* **Photo:** ![image](https://user-images.githubusercontent.com/47902320/117550527-88411580-b049-11eb-9096-b1b4fb868a93.png)
 * **Name:** Karesi Candaroglu
 * **Age:** 21
 * **Job:** Student
