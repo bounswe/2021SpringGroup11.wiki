@@ -21,4 +21,20 @@
 * **(Requirement 2.1.1.)** An Android Application and a Web Application shall be implemented as instances of the Interface.
 
 # Actions & Mockups
-1.
+photos
+![image](https://user-images.githubusercontent.com/47902320/117548451-c6d0d300-b03d-11eb-97ab-17ad3d6103e4.png) image1
+![image](https://user-images.githubusercontent.com/47902320/117548465-dcde9380-b03d-11eb-84b8-55b31ade813e.png)
+image2
+![image](https://user-images.githubusercontent.com/47902320/117548474-e536ce80-b03d-11eb-9066-484add70eef9.png)
+image3
+![image](https://user-images.githubusercontent.com/47902320/117548480-ed8f0980-b03d-11eb-96dd-63205275d6dc.png)
+image4
+mobile ones
+![image](https://user-images.githubusercontent.com/47902320/117548486-f8e23500-b03d-11eb-8c8b-e8a2f4c093f5.png)
+1
+![image](https://user-images.githubusercontent.com/47902320/117548496-0697ba80-b03e-11eb-949d-ea67e30e4b69.png)
+2
+![image](https://user-images.githubusercontent.com/47902320/117548502-0ac3d800-b03e-11eb-9582-a89e7ed41713.png)
+3
+![image](https://user-images.githubusercontent.com/47902320/117548506-10b9b900-b03e-11eb-866b-6228f5a6895a.png)
+4
