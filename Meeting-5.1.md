@@ -2,7 +2,7 @@
 
 ## Meeting Information 
 
-### Date : 2021-04-18 21.00-21.30 (GMT+3)
+### Date : 2021-04-20 21.00-21.30 (GMT+3)
 ### Platform : MS Teams
 
 ## Participants 
