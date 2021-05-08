@@ -113,3 +113,37 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ##### Research
 * [1](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
 * [2](https://www.lucidchart.com/pages/uml-sequence-diagram)
+
+### Week #6 (27.04.2021 - 03.05.2021)  
+* Attended meetings - Meeting
+
+    ***Duration:*** 2.5 hours\
+
+* Checked/opened issues & updated personal wiki - Documentation
+
+    ***Duration:*** 10 minutes\
+
+* Drew a sequence diagram. The "Edit profile" one. - Documentation
+
+    ***Duration:*** 40 minutes\
+
+### Week #7 (04.05.2021 - 10.05.2021) (cont.)
+* Attended meetings - Meeting
+
+    ***Duration:*** 1+2+2+?TA? hours\
+
+* Edited Requirements, and discuss about the new scenarios and mechanism of the rescources with Emin and Şule - Meeting, Documentation 
+
+    ***Duration:*** 2 hours (included in the "Attended meetings" part.)\
+
+* Checked/opened issues & updated personal wiki - Documentation
+
+    ***Duration:*** 10 minutes\
+
+* Creating the Scenario 4. - Documentation
+
+    ***Duration:*** continues\
+
+##### Assigned Issues
+* [Edit Requirements and Scenarios](https://github.com/bounswe/2021SpringGroup11/issues/34)
+* [Create Scenario 4 - Karesi Candaroglu](https://github.com/bounswe/2021SpringGroup11/issues/32)
