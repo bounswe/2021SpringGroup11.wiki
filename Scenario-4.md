@@ -6,7 +6,7 @@
 * **Interest:** Music, Cinema, Cooking, Puzzles, Fitness
 
 # Preconditions
-* Karesi is already signed up and logged in the android app.
+* Karesi is already signed up and logged in the web app.
 * The app is started in Home page.
 
 # Goals
