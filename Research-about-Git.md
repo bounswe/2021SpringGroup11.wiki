@@ -74,6 +74,6 @@ This is part of the official Github documentation. All the official Git and Gith
 - Extreme elegance, interactive infographics 
 - Well-organized within other guides with each of them having an estimated study time
 
-## Another Tutorials that Canberk suggests
+## Other Tutorials Canberk suggests
 [Learn Git in 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)  
 [Learn Github in 20 Minutes](https://youtu.be/nhNq2kIvi9s)
