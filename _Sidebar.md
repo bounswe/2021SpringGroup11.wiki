@@ -45,3 +45,5 @@
 
 - [Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
 - [Research about Git](https://github.com/bounswe/2021SpringGroup11/wiki/Research-about-Git)
+
+## Project Plan and RAM
