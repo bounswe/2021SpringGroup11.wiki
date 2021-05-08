@@ -1,0 +1,2 @@
+- [Project plan .pod file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/352-project-plan.pod)
+- [Project plan .pdf file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/352-project-plan.pdf)
