@@ -3,7 +3,7 @@
 * **Name:** Karesi Candaroglu
 * **Age:** 21
 * **Job:** Student
-* **Interest:** Music, Cinema, Cooking, Fitness
+* **Interest:** Music, Cinema, Cooking, Puzzles, Fitness
 
 # Preconditions
 * Karesi is already signed up and logged in the android app.
