@@ -16,7 +16,7 @@
 # Acceptance Criteria
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.4.)** The System shall supply its users with recommendation of materials.
-* **(Requirement 1.2.7.)** The users should be able to reliably record some topics they want to improve on.
+* **(Requirement 1.2.7.)** The users should be able to reliably record topics they want to improve on.
 * **(Requirement 1.3.4.)** The users should be able to share their comments on specific topics.
 * **(Requirement 2.1.1.)** An Android Application and a Web Application shall be implemented as instances of the Interface.
 
