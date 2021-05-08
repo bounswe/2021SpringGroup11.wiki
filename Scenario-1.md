@@ -23,7 +23,7 @@
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.3.)** The System shall determine and inform its users about topics they could be potentially interested.
 * **(Requirement 1.2.4.)** The System shall supply its users with recommendation of materials.
-* **(Requirement 1.2.7.)** The users should be able to reliably record some topics they want to improve on.
+* **(Requirement 1.2.7.)** The users should be able to reliably record topics they want to improve on.
 * **(Requirement 1.3.1.)** The users should be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
 * **(Requirement 1.3.4.)** The users should be able to share their comments on specific topics.
 * **(Requirement 1.4.2.)** The users should be able to customize the way the notifications are sent.
