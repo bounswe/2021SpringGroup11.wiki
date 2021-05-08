@@ -1,8 +1,8 @@
 # What is a Version Control System?
 
-Version control systems are a category of software tools that helps in recording changes made to files by keeping a track of modifications done to the code.
+Version control systems are a category of software tools that help recording changes made to files by keeping a track of modifications done on the code.
 
-Using a version control system has various benefits to any team of software developers, including generate backups, test and experiment, keep history and track changes, collaborate and contribute.
+Using a version control system has various benefits to any team of software developers, in order to generate backups, test and experiment, keep history and track changes, collaborate and contribute.
 
 <img src="https://user-images.githubusercontent.com/56367024/116875608-e32ad500-ac23-11eb-960c-515c5e4655db.png" width="800">
 
@@ -16,7 +16,7 @@ Git is a great example of a version control system as it's an open source projec
 
 <img src="https://user-images.githubusercontent.com/56367024/116877760-0acf6c80-ac27-11eb-8414-85adf20b6d6b.png" width="400">
 
-Git is an example of a DVCS(Distributed Version Control System). Unlike CVS or Subversion which are Centralized VCS meaning that they have only one single place for the full version history of the software, in Git, every developer's working copy of the code is also a repository that can contain the full history of all changes. This structure allows storing your codes in multiple computer, that way you have ability to work offline, or synchronous with other people. 
+Git is an example of a DVCS(Distributed Version Control System). Unlike CVS or Subversion which are Centralized VCS meaning that they have only one single place for the full version history of the software, in Git, every developer's working copy of the code is also a repository that can contain the full history of all changes. This structure allows storing your codes in multiple computers, that way you have the ability to work offline, or synchronous with other people. 
 
 In addition to being distributed, Git has been designed with performance, security and flexibility in mind.
 
@@ -68,7 +68,7 @@ Resources:
  
 
 ## A Git&Github Tutorial We Find Helpful: [Github guides](https://guides.github.com/)
-This is part of the official Github documentation. All the official Git and Github documentations are very efficient resources, though we found this the most helpful and the most elegant. One may prefer reading organized official guides and documentations over some quick tutorial sites because they tend to overlook the main ideas and just focus on what commands to enter, for example. Actually, you may also really like the explanations on underlying architecture of git on [this book](https://git-scm.com/book/en/v2) too, but ww think this page suits our purpose more. Some nice points:
+This is part of the official Github documentation. All the official Git and Github documentations are very efficient resources, though we found this the most helpful and the most elegant. One may prefer reading organized official guides and documentations over some quick tutorial sites because they tend to overlook the main ideas and just focus on what commands to enter, for example. Actually, you may also really like the explanations on underlying architecture of git in [this book](https://git-scm.com/book/en/v2) too, but we think this page suits our purpose better. Some nice points:
 
 - Point of view not specific to Github, applicable to git in general
 - Extreme elegance, interactive infographics 
