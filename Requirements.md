@@ -1,5 +1,7 @@
 # Glossary
 
+* **Admin:** Some users who have the privilege of banning other users.
+
 * **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. 
 
 * **Collective Resource:** Similar to Resource with the additional set called positions, also with additional functionality of creating teams of one User associated with a position and providing Resource functionalities for each of the positions in the team.
@@ -38,6 +40,8 @@
 
 * **1.1.3.** The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
 
+* **1.1.4.** Some users *shall* have admin privilege.
+
 ## 1.2. Self-Development 
 * **1.2.1.** The Infrastructure *shall* reliably record any progress data supplied by the users grouped by materials and topics.
 
@@ -64,6 +68,8 @@
 * **1.3.3.** The users *should* be able to share their comments on specific topics.
 
 * **1.3.4.** The users *shall* be able to search for other users. 
+
+* **1.3.5.** Admins *shall* be able to ban other users.
 
 ## 1.4. User Experience
 
