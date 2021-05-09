@@ -1,6 +1,3 @@
-**Post a Comment**
-![UML - post comment](https://user-images.githubusercontent.com/56564666/116268959-75475f00-a786-11eb-9746-9d46d07571b1.png)
-
 **Sign Up**
 ![UML - SignUp](https://user-images.githubusercontent.com/44111838/117571189-1b279180-b0d6-11eb-8a17-99992c3ef4b8.png)
 
@@ -9,6 +6,9 @@
 
 **Upvote/Downvote**
 ![UML - upvote_downvote](https://user-images.githubusercontent.com/56367024/116594095-84ffa880-a92a-11eb-8a1e-baaa318894d9.png)
+
+**Post a Comment**
+![UML - post comment](https://user-images.githubusercontent.com/56564666/116268959-75475f00-a786-11eb-9746-9d46d07571b1.png)
 
 **Edit Resource**
 ![UML - edit resource](https://user-images.githubusercontent.com/56507424/116604246-8931c300-a936-11eb-8752-3ca0a02e3672.png)
