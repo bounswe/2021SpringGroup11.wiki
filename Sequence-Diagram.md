@@ -5,7 +5,7 @@
 ![UML - SignUp](https://user-images.githubusercontent.com/44111838/116737124-7f24c880-a9f9-11eb-8118-80e37c598d77.png)
 
 **Search**
-![ UML - Search](https://user-images.githubusercontent.com/56435823/116414536-39250480-a841-11eb-810a-42b7acf1af02.png)
+![ UML - Search](https://user-images.githubusercontent.com/56435823/117569948-b61d6d00-b0d0-11eb-93cf-bc29bfe48dbc.png)
 
 **Upvote/Downvote**
 ![UML - upvote_downvote](https://user-images.githubusercontent.com/56367024/116594095-84ffa880-a92a-11eb-8a1e-baaa318894d9.png)
