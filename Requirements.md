@@ -2,6 +2,8 @@
 
 * **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. 
 
+* **Collective Resource:** Similar to Resource with the additional set called positions, also with additional functionality of creating teams of one User associated with a position and providing Resource functionalities for each of the positions in the team.
+
 * **Dashboard:** A single page in the Interface customized for each user that has a collection of links.
 
 * **Effort:** Data representing a user's accomplishments specific to materials associated with some topics. 
@@ -11,6 +13,12 @@
 * **Interface:** The functional component of The System that deals with representation of the logic and supplying a means of bidirectionally communicating with the infrastructure.
 
 * **Material:** Some documents, applications or web-links associated with some topics users may benefit by studying.
+
+* **Path Resource:** Similar to resource with the additional set called milestones, providing mark functionalities of the Resource for each of milestones separately.
+
+* **Resource:** Container for material providing functionality to follow, mark as in progress, mark as finished and comment threads.
+
+* **Scheduled Resource:** Similar to path resource with each milestone associated with a period measured since the initial mark-in-progress event of the Scheduled resource.
 
 * **The System:** The project in its all functional components including interface and backend.
 
