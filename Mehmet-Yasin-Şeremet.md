@@ -118,7 +118,7 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 ##### Assigned Issues
 * [Prepare the Upvote/Downvote Sequence Diagram](https://github.com/bounswe/2021SpringGroup11/issues/26)
 
-### Week #6(continues)
+### Week #6
 * Attended meetings with team and TA
 
     ***Duration:*** 2 hours\
@@ -130,4 +130,21 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 * Prepared the Upvote/Downvote Sequence Diagram
 
     ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+
+### Week #7(continues)
+* Attended meetings with team and TA
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Researched about Project Plan & RAM & Milestone Report examples
+
+    ***Duration:*** 45 minutes\
+    ***Type:*** Research
+* Prepared the Milestone Report 1 template, executive summary, list of deliverables, evaluation of deliverables, tools and processes, my own summary of work done
+    ***Duration:*** 90 minutes\
     ***Type:*** Documentation
