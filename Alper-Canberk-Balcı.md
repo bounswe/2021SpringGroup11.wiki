@@ -130,7 +130,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ### Week #7 (04.05.2021 - 10.05.2021) (cont.)
 * Attended meetings - Meeting
 
-    ***Duration:*** 1+2+2+TA=1.5 hours\
+    ***Duration:*** 1+2+2+TA=1.5+1 hours\
 
 * Edited Requirements, and discuss about the new scenarios and mechanism of the rescources with Emin and Şule - Meeting, Documentation 
 
