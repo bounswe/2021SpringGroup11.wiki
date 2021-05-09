@@ -18,3 +18,7 @@
 
 **Follow/Unfollow Topic**
 ![UML - follow/unfollow topic](https://user-images.githubusercontent.com/57532428/116751117-3aeef380-aa0c-11eb-8a9a-756cd78e1ed8.png)
+
+**Edit Profile**
+
+![image](https://user-images.githubusercontent.com/47902320/117579236-b3d00880-b0fa-11eb-9612-bb7882ab80c0.png)
