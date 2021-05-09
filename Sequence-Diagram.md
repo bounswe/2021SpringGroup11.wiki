@@ -2,7 +2,7 @@
 ![UML - post comment](https://user-images.githubusercontent.com/56564666/116268959-75475f00-a786-11eb-9746-9d46d07571b1.png)
 
 **Sign Up**
-![UML - SignUp](https://user-images.githubusercontent.com/44111838/116737124-7f24c880-a9f9-11eb-8118-80e37c598d77.png)
+![UML - SignUp](https://user-images.githubusercontent.com/44111838/117571189-1b279180-b0d6-11eb-8a17-99992c3ef4b8.png)
 
 **Search**
 ![ UML - Search](https://user-images.githubusercontent.com/56435823/117569948-b61d6d00-b0d0-11eb-93cf-bc29bfe48dbc.png)
