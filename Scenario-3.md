@@ -14,12 +14,12 @@
 * To find out about how to create a crucifix to ensure that.
 
 # Acceptance Criteria
-* 1.1.2.
-* 1.1.3.
-* 1.2.7.
-* 1.4.3.
-* 2.1.1.
-* 2.1.3.
+* **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
+* **(Requirement 1.1.3.)** The users shall be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password.
+* **(Requirement 1.2.7.)** The users should be able to reliably record topics they want to improve on.
+* **(Requirement 1.4.3.)** The users should be able to search data assigned to topics using keywords.
+* **(Requirement 2.1.1.)** An Android Application and a Web Application shall be implemented as instances of the Interface.
+* **(Requirement 2.1.3.)** The System shall express topics using semantic representation as defined in Wikidata.
 
 # Actions & Mockups
 1. He opens the site. He realizes that he does not have an account. He clicks the sign up button. (Figure 1)
