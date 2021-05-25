@@ -124,6 +124,7 @@ We drew [sequence diagrams](https://github.com/bounswe/2021SpringGroup11/wiki/Se
 There were some other updates our customer requested by e-mail. We created a [new page](https://github.com/bounswe/2021SpringGroup11/wiki/Research-about-Git) and updated it.
 
 ## Achievements
+
 * UML diagrams are done
 
 ## Total Time Spent
@@ -132,3 +133,46 @@ There were some other updates our customer requested by e-mail. We created a [ne
 * Further research on UML: untangible
 * Other documentation (new pages, reports): about 1 hour
 * **Total:** More than 5 hours
+
+# Week 7
+
+## Effort
+
+### Architecture Changes
+
+I updated UML class and use case diagram with the updated architecture.
+
+### Meetings
+
+We had a meeting with the customer where we explained what we have before the milestone report. We discussed new architecture and new use cases. 
+
+After working on the individual parts, we held a meeting where we did the final touches to the report.
+
+### Milestone Report
+
+I created a template for the report using plain markdown. I merged most of our deliverables in our wiki to this report. This necessitated touching virtually all the markdown code used, in addition to determining sections and formats. For visual quality, I converted a lot of parts to plain html/css by hand. This file was visible live to all our members during the editing so that anyone can add the new verbal parts for the report and their personal effort disclosure without causing a conflict.
+
+During the process, many pages in the wiki are also touched.
+
+I compiled countless iterations of this code on my machine and checked how it prints to pdf using my web browser, before doing the same for our final version.
+
+## Achievements
+ * Resource-oriented architecture is generalized such that it is still elegant and efficient to implement while meeting newer customer demands.
+ * All the deliverables are compiled into a milestone report.
+
+## Total time spent
+ * Architecture update: about 3 hours
+ * Milestone report editing: at least 6 hours
+ * Meetings: at least 3 hours
+ * **Total:** At least 12 hours
+
+***
+*Spring Break Here*
+***
+
+
+
+# Week 8
+
+This week we did not hold any meeting because other members had a lot of exams/homeworks. I followed the `git` PS and replicated the actions in my Linux machine, in addition to following the course as usual.
+ 
