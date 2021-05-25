@@ -127,7 +127,7 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
     ***Duration:*** 40 minutes\
 
-### Week #7 (04.05.2021 - 10.05.2021) (cont.)
+### Week #7 (04.05.2021 - 10.05.2021) 
 * Attended meetings - Meeting
 
     ***Duration:*** 1+2+2+TA=1.5+1 = 7.5 hours\
@@ -147,3 +147,14 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 ##### Assigned Issues
 * [Edit Requirements and Scenarios](https://github.com/bounswe/2021SpringGroup11/issues/34)
 * [Create Scenario 4 - Karesi Candaroglu](https://github.com/bounswe/2021SpringGroup11/issues/32)
+
+
+### Week #9 (25.05.2021 - 31.05.2021) (cont.)
+* Attended meetings - Meeting
+
+    ***Duration:*** 1.5 hours  
+
+* Checked/opened issues & updated personal wiki - Documentation
+
+    ***Duration:*** 5 minutes\
+
