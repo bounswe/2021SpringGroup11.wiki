@@ -62,7 +62,7 @@ There is going to be another process (React) which will provide a front end.
 ## Assignments
 
  * Ask the opinion of the Customer about these decisions above. Also ask whether it is OK for everyone to write for the same category (eg. Cryptocurrency). **Fikri**
- * We may want to have the customer in our meeting tuesday night.
+  * We may want to have the customer in our meeting tuesday night.
  * Everyone should have working API giving graphical output and filling a local database, until next Sunday (June 6'th).
  * Everyone must determine the exact information type they will implement until the meeting on Tuesday.
 
