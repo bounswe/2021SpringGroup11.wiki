@@ -176,26 +176,24 @@ One of the financial APIs about commodities
  #### Offered 
  
  
- * **Application Graphical User Intrface:** `/commodities`
+ * **Application Graphical User Interface:** `/commodities`
  * **Application POST API (For Commodities): ** `/commodities/data`*
  
  #### Used
  
- * **Used API** `URI` [documentation](example.com)
+ * **Used API** `https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}` [documentation]((https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/usage)
  
  ### Usage Guide
  
-*Environment variables etc.*
+QUANDL_API_KEY Must be set.
 
  #### API Use
  
- *GUI Use*
+ *Get Commodities* *A get request to `/commodities`*
  
- **API 1:** *How its used*
+ **POST Commodity:** *A post request to 'commodities/data' with JSON body with data code keyed as code, start year as start and end year*
  
- **API 2:** ...
- 
- 
+
  
  # Effort Table
  
