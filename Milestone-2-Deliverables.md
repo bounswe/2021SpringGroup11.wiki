@@ -199,17 +199,10 @@ QUANDL_API_KEY Must be set.
  
  
  | Member | Effort |
-
 | --- | --- |
-
 |  Selman Berk Özkurt |  Initiated the finance application bundle. Prepared the working templates for the front end and the Django server. Involved in the overall architecture for the finance bundle. |
-
 |  Fikri Cem Yılmaz |  First, I've find myself an public api to use in this project. Then I've decided logo api grants me flexibility to use both get and post methods. After researching how to work with postgres and django, I've started communicate with public api, then I've grant new inputs to database. Then I've implemented test cases. After finishing my part I've reviewed my other team mates pull requests, then tried to upload the docker image to AWS but cannot succed it.|
-
 |  Mehmet Yasin Şeremet | Initially, I decided on which functionality according to our previous decision I implement in this practice app. Then, I reseached about the finance APIs I can use. After this process, I decided to implement the ETF exposure part using a related finnhub.io API. In addition, I reviewed code of some team members.
-
 | Eren Altunoğlu | First of all, I researched on APIs about commodity. I found two different APIs  https://api.commoprices.com/ and https://www.quandl.com/tools/api. I used the latter one. I used Dalian Commodities Exchange (https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/documentation) dataset. I tested the api and there was many ‘None’ data. APIs having consistent data was premium. So, I decided to not save the data. Showing data in candlestick chart was challenging because I did not use jQuery. I researched on candlestick charts, and I found that https://canvasjs.com/javascript-stockcharts/stockchart-date-time-axis. I did not want to use jQuery because it will make using django meaningless. So, I made API call in django view. I found a trick at https://stackoverflow.com/questions/21626048/unable-to-pass-jinja2-variables-into-javascript-snippet/21628553. Therefore, I was able to use the data from the django view in JavaScript of html template. Finally, I tested my app, created merge request and reviewed other people's code. |
-
 | Bekir Tatar | Made some research about Django and Django REST Framework. Studied Docker. Implemented the Stocks API using Django REST framework. Reviewed some team members applications. |
-
  
