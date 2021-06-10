@@ -189,9 +189,9 @@ QUANDL_API_KEY Must be set.
 
  #### API Use
  
- *Get Commodities* *A get request to `/commodities`*
+ **Get Commodities API** *A get request to `/commodities`*
  
- **POST Commodity:** *A post request to 'commodities/data' with JSON body with data code keyed as code, start year as start and end year*
+ **POST Commodity Data API** *A post request to 'commodities/data' with JSON body with data code keyed as code, start year as start and end year*
  
 
  
