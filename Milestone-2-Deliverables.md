@@ -201,6 +201,7 @@ QUANDL_API_KEY Must be set.
  | Member | Effort |
 
 | --- | --- |
+
 |  Selman Berk Özkurt |  Initiated the finance application bundle. Prepared the working templates for the front end and the Django server. Involved in the overall architecture for the finance bundle. |
 
 |  Fikri Cem Yılmaz |  First, I've find myself an public api to use in this project. Then I've decided logo api grants me flexibility to use both get and post methods. After researching how to work with postgres and django, I've started communicate with public api, then I've grant new inputs to database. Then I've implemented test cases. After finishing my part I've reviewed my other team mates pull requests, then tried to upload the docker image to AWS but cannot succed it.|
