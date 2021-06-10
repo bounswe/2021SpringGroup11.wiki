@@ -54,3 +54,6 @@
 
 ## Project Plan and RAM
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
+
+# Practice App
+ - [Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
