@@ -22,7 +22,7 @@
 ##### Research Links
 * [Prophet](https://github.com/facebook/prophet)
 
-##### Assigned Issues
+##### Issues
 * [Make sure document the repo research page](https://github.com/bounswe/2021SpringGroup11/issues/5)
 * [Prepare a personal report structure to submit weekly](https://github.com/bounswe/2021SpringGroup11/issues/4)
 * [Make sure everybody has checked issues](https://github.com/bounswe/2021SpringGroup11/issues/2)
@@ -90,3 +90,51 @@
 > Task: Group&Customer meeting\
 > Duration: 2 hours\
 > Type of work: Meeting
+
+### Week 9 (26.05.2021 - 01.05.2021)
+##### Efforts
+> Task: Group meeting\
+> Duration: 3 hours\
+> Type of work: Meeting 9.2&9.3
+
+### Week 10 (02.06.2021 - 08.06.2021)
+##### Efforts
+
+> Task: Research&study on Django
+> Duration: 2 hours
+> Type of work: Research
+
+> Task: Finding the most suitable API and dataset
+> Duration: 2 hours
+> Type of work: Research
+
+> Task: Finding the most suitable candlestick chart
+> Duration: 1 hour
+> Type of work: Research
+
+### Week 11 (09.06.2021 - 15.06.2021)
+##### Efforts
+> Task: Group meeting on Milestone 2 documentation\
+> Duration: 1 hour\
+> Type of work: Meeting&Documentation
+
+> Task: Implemantation of Commodity API 
+> Duration: 5 hours
+> Type of work: Implementation
+
+> Task: Review codes and merge branches on group meeting
+> Duration: 1.5 hours
+> Type of work: Review
+
+> Task: Trying to deploy the app on group meeting
+> Duration: 1.5 hours
+> Type of work: Deployment
+
+> Task: Meeting about group report
+> Duration: 1 hour
+> Type of work: Documentation
+
+
+##### Issues
+* [Implemantation of Code](https://github.com/bounswe/2021SpringGroup11/issues/73)
+* [There was a lot of conflicts due to different file format. Reupload was the simplest solution for me.](https://github.com/bounswe/2021SpringGroup11/issues/77)
