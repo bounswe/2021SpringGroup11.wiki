@@ -138,6 +138,10 @@
 > Duration: 1 hour\
 > Type of work: Documentation
 
+> Task: Personal report\
+> Duration: 1 hour\
+> Type of work: Documentation
+
 
 ##### Issues
 * [Implemantation of Code](https://github.com/bounswe/2021SpringGroup11/issues/73)
