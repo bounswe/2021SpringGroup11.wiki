@@ -41,3 +41,26 @@ exposure:2.65 -- industry: Utilities
 ### Query Parameters:
    * JSON body with data code keyed as code, start year as start and end year (Ex: B
  * **Used API** `https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}` [documentation](https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/usage)
+
+## 3. /FXrates/
+
+### GET API for Prices
+
+**Definition:** Given some currency pair, data frequency and POSIX timestamp boundaries, returns the open-high-low-close price information in the forex market.
+
+**Query Parameters:** Send a GET request to `/FXrates/api/[Pair]/[Period]/[StartTime]/[EndTime].json`. 
+
+**Response:** It will return a JSON file including list of structures with fields `time`(int) and `price`(list of 4 floats).
+
+
+### POST API for Comments
+
+**Definition:** Post a comment about a currency pair to the system that will be shown to the visitors.
+
+**Query Parameters:** Send a POST request to `/FXrates/postcomment.html` with JSON content of a key value pair with keys:
+ * `name`: your name to be displayed
+ * `pair`: the currency pair, one of `EUR_USD`,`GBP_USD`,`USD_JPY`,`USD_TRY`.
+ * `message`: the comment content
+ 
+ **Response:** It will respond either with success with a text content `success` or with error code `406` meaning the comment is a duplicate.
+
