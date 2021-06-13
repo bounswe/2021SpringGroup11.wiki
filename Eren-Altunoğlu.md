@@ -108,8 +108,8 @@
 > Duration: 2 hours\
 > Type of work: Research
 
-> Task: Finding the most suitable candlestick chart
-> Duration: 1 hour
+> Task: Finding the most suitable candlestick chart\
+> Duration: 1 hour\
 > Type of work: Research
 
 ### Week 11 (09.06.2021 - 15.06.2021)
