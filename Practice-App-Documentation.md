@@ -23,3 +23,13 @@ exposure:6.18 -- industry: Consumer Staples
 exposure:2.83 -- industry: Energy  
 exposure:2.71 -- industry: Materials  
 exposure:2.65 -- industry: Utilities  
+
+
+##  1. /CryptoAPI/
+### Definition: 
+   * Users can get crypto parity data, and see graphical data.
+   * The API I used is [Cry]().
+### Query Parameters:
+   * It was just a dream, just a dream..
+<details>
+<summary>Example Usage:</summary>
