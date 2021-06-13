@@ -23,7 +23,7 @@ exposure:6.18 -- industry: Consumer Staples
 exposure:2.83 -- industry: Energy  
 exposure:2.71 -- industry: Materials  
 exposure:2.65 -- industry: Utilities  
-
+</details>
 
 ##  2. /CryptoAPI/
 ### Definition: 
@@ -31,8 +31,7 @@ exposure:2.65 -- industry: Utilities
    * The API I used is [Cry]().
 ### Query Parameters:
    * It was just a dream, just a dream..
-<details>
-<summary>Example Usage:</summary>
+
 
 ## 3. /commodities/
 ### Definition: 
@@ -41,4 +40,4 @@ exposure:2.65 -- industry: Utilities
 
 ### Query Parameters:
    * JSON body with data code keyed as code, start year as start and end year (Ex: B
- * **Used API** `https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}` [documentation]((https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/usage)
+ * **Used API** `https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}` [documentation](https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/usage)
