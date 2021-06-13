@@ -100,12 +100,12 @@
 ### Week 10 (02.06.2021 - 08.06.2021)
 ##### Efforts
 
-> Task: Research&study on Django
-> Duration: 2 hours
+> Task: Research&study on Django\
+> Duration: 2 hours\
 > Type of work: Research
 
-> Task: Finding the most suitable API and dataset
-> Duration: 2 hours
+> Task: Finding the most suitable API and dataset\
+> Duration: 2 hours\
 > Type of work: Research
 
 > Task: Finding the most suitable candlestick chart
@@ -118,20 +118,20 @@
 > Duration: 1 hour\
 > Type of work: Meeting&Documentation
 
-> Task: Implemantation of Commodity API 
-> Duration: 5 hours
+> Task: Implemantation of Commodity API \
+> Duration: 5 hours\
 > Type of work: Implementation
 
-> Task: Review codes and merge branches on group meeting
-> Duration: 1.5 hours
+> Task: Review codes and merge branches on group meeting\
+> Duration: 1.5 hours\
 > Type of work: Review
 
-> Task: Trying to deploy the app on group meeting
-> Duration: 1.5 hours
+> Task: Trying to deploy the app on group meeting\
+> Duration: 1.5 hours\
 > Type of work: Deployment
 
-> Task: Meeting about group report
-> Duration: 1 hour
+> Task: Meeting about group report\
+> Duration: 1 hour\
 > Type of work: Documentation
 
 
