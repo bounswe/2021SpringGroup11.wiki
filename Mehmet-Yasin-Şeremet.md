@@ -132,7 +132,7 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
     ***Duration:*** 30 minutes\
     ***Type:*** Documentation
 
-### Week #7(continues)
+### Week #7
 * Attended meetings with team and TA
 
     ***Duration:*** 3 hours\
@@ -148,3 +148,65 @@ Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi U
 * Prepared the Milestone Report 1 template, executive summary, list of deliverables, evaluation of deliverables, tools and processes, my own summary of work done
     ***Duration:*** 90 minutes\
     ***Type:*** Documentation
+
+### Week #9
+* Attended meetings with team and TA
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Research about APIs, Django
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Research
+
+### Week #10
+* Attended meetings with team and TA
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Checked issues & updated personal efforts
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Continue to research about APIs, Django, Docker
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Research
+* Started to implement my API
+
+    ***Duration:*** 6 hours\
+    ***Type:*** Coding
+
+### Week #11
+* Attended meetings with team and TA
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Created& checked issues & updated personal efforts
+
+    ***Duration:*** 25 minutes\
+    ***Type:*** Documentation
+* Implementation & Research for my API
+
+    ***Duration:*** 12 hours\
+    ***Type:*** Coding & Research
+* Pull requests & Merging & Reviews
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Git
+* Preparing a deliverable report about our practice app and my API
+    
+    ***Duration:*** 2 hours\
+    ***Type:*** Documentation
+* Preparing a individual report for my API
+    
+    ***Duration:*** 3 hours\
+    ***Type:*** Documentation
+* Preparing a group report for our practice app
+    
+    ***Duration:***
+    ***Type:***
