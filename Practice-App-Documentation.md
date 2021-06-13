@@ -25,7 +25,7 @@ exposure:2.71 -- industry: Materials
 exposure:2.65 -- industry: Utilities  
 
 
-##  1. /CryptoAPI/
+##  2. /CryptoAPI/
 ### Definition: 
    * Users can get crypto parity data, and see graphical data.
    * The API I used is [Cry]().
