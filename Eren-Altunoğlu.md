@@ -118,6 +118,10 @@
 > Duration: 1 hour\
 > Type of work: Meeting&Documentation
 
+> Task: Working on dockerizing the app\
+> Duration: 2 hours\
+> Type of work: Deployment&Research
+
 > Task: Implemantation of Commodity API \
 > Duration: 5 hours\
 > Type of work: Implementation
