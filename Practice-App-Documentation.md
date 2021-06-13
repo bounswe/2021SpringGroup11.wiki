@@ -33,3 +33,12 @@ exposure:2.65 -- industry: Utilities
    * It was just a dream, just a dream..
 <details>
 <summary>Example Usage:</summary>
+
+## 3. /commodities/
+### Definition: 
+   * One of the financial APIs about commodities
+   * The API I used is [Quandl](`https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}`).
+
+### Query Parameters:
+   * JSON body with data code keyed as code, start year as start and end year (Ex: B
+ * **Used API** `https://www.quandl.com/api/v3/datasets/{DATABASE_CODE}/{DATA_CODE}{MONTH}{YEAR}?api_key={QUANDL_API_KEY}` [documentation]((https://www.quandl.com/data/DCE-Dalian-Commodities-Exchange/usage)
