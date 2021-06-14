@@ -162,3 +162,157 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 * 
 
 
+### Week 7 (04.05.2021- 11.05.2021 )
+##### Efforts
+
+> Task: prepare [Scenario 6](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-6) - John Jones, mock up and the wiki page\
+> Duration: 3 hours\
+> Type of work: Documentation
+
+> Task: Edit Requirements, and discuss about the new scenarios and mechanism of the rescources with Canberk and Şule \
+> Duration: 2 hours\
+> Type of work: Meeting and documentation
+
+> Task: group meeting \
+> Duration: 3-4 hours\
+> Type of work: Meeting
+
+> Task: contribute to the Milestone Report 1, write summary of my work at group meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+
+##### Issues
+* [Create Scenario 6 - John Jones · Issue #35 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/35)
+* [Edit Requirements and Scenarios · Issue #34 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/34)
+##### Research Links
+* 
+
+### Week 8 (11.05.2021 - 18.05.2021)
+### ^ _ ^ Spring Break
+
+
+### Week 9 (18.05.2021- 25.05.2021)
+##### Efforts
+
+> Task: [group meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.1) \
+> Duration: 2 hours\
+> Type of work: meeting
+
+##### Issues
+* 
+
+##### Research Links
+* 
+
+
+### Week 10 (25.05.2021- 01.06.2021)
+##### Efforts
+
+> Task: [group meetings](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.2) w/ and w/o TA\
+> Duration: 3 hours\
+> Type of work: Meeting
+
+> Task: start using and studying django, postgresql, react\
+> Duration: 1 hours\
+> Type of work: Research and strudying
+
+> Task: research docker and dockerize repo\
+> Duration: 2 hours\
+> Type of work: Research
+
+##### Issues
+* [setup docker · Issue #38 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/38)
+
+##### Research Links
+*  [https://dev.to/alchermd/react-django-and-postgresql-dockerized-part-1-development-setup-1epf](https://dev.to/alchermd/react-django-and-postgresql-dockerized-part-1-development-setup-1epf)
+*   [https://gitlab.com/alchermd/react-django-postgresql-with-docker-starter-kit](https://gitlab.com/alchermd/react-django-postgresql-with-docker-starter-kit)
+*   [https://docs.microsoft.com/en-us/windows/python/web-frameworks](https://docs.microsoft.com/en-us/windows/python/web-frameworks)
+
+
+### Week 11 ( 01.06.2021-08.06.2021)
+##### Efforts
+
+> Task: update personal wiki page\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+> Task: implement Spam API with django\
+> Duration: 3-4 hours\
+> Type of work: Implementation
+
+> Task: [group meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.3) \
+> Duration: 2 hours\
+> Type of work: meeting
+
+
+##### Issues
+* [Create an API that uses third party API and use it with frontend · Issue #44 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/44)
+
+##### Research Links
+* [EVA](https://eva.pingutil.com/)
+* https://replit.com/@templates/Django-To-Do-App-Template-templates
+* [public-apis](https://github.com/public-apis/public-apis)
+
+### Week 12 ( 08.06.2021- 15.06.2021)
+##### Efforts
+
+> Task: update personal wiki page\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Prepare [Milestone 2 Group Report](https://github.com/bounswe/2021SpringGroup11/issues/83)\
+> Duration: 3 hours\
+> Type of work: Documentation and meeting
+
+> Task: group meetings\
+> Duration: 3 hours\
+> Type of work: meeting
+
+> Task: code review to [bekir tatar's stocks API](https://github.com/bounswe/2021SpringGroup11/pull/52) \
+> Duration: 1 hour\
+> Type of work: code review
+
+##### Issues and Pull Requests
+* [stocksAPI added by bekirtatar · Pull Request #52 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/pull/52)
+* [add docker by emindeniz99 · Pull Request #63 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/pull/63)
+* [spam email list by emindeniz99 · Pull Request #61 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/pull/61)
+* [setup docker and docker-compose by emindeniz99 · Pull Request #39 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/pull/39)
+* [initialize docker and github actions CI/CD · Issue #64 · bounswe/2021SpringGroup11](https://github.com/bounswe/2021SpringGroup11/issues/64)
+* [Create an API that uses third party API and use it with frontend · Issue #44 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/44)
+* [delete __pycache__ directories · Issue #62 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/62)
+* [Review the code of other team members · Issue #67 · bounswe/2021SpringGroup11 (github.com)](https://github.com/bounswe/2021SpringGroup11/issues/67)
+
+##### Research Links
+* [django/.gitignore at main · django/django (github.com)](https://github.com/django/django/blob/main/.gitignore)
+* [public-apis](https://github.com/public-apis/public-apis)
+* https://eva.pingutil.com/
+
+
+<!---
+### Week 13 (15.06.2021- 22.06.2021)
+##### Efforts
+
+> Task:  \
+> Duration: \
+> Type of work: 
+
+##### Issues
+* 
+
+##### Research Links
+* 
+
+### Week 14 (22.06.2021- 29.06.2021)
+##### Efforts
+
+> Task:  \
+> Duration: \
+> Type of work: 
+
+##### Issues
+* 
+
+##### Research Links
+* 
+-->
