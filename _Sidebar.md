@@ -63,5 +63,5 @@
  - [Selman](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons-Learned-Selman)
  - [Canberk](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned_Canberk)
  - [Emin](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned-_Emin)
- - [Group]()
+ - [Group](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons-Learned-Group)
  
