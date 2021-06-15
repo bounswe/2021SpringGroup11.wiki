@@ -162,8 +162,34 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
     ***Duration:*** 1.5 hours
 
-### Week #10 (01.06.2021 - 07.06.2021) (cont.)
+### Week #10 (01.06.2021 - 07.06.2021) 
 
 * Attended meetings - Meeting
 
-    ***Duration:*** 1 hours  
+    ***Duration:*** 3 hours  
+
+* Checked/opened issues & updated personal wiki - Documentation
+
+    ***Duration:*** 20 minutes
+
+* Research about APIs, Django, Docker - Research
+
+    ***Duration:*** 4 hours
+
+### Week #11 (08.06.2021 - 14.06.2021) 
+
+* * Attended meetings - Meeting
+
+    ***Duration:*** 2 hours  
+
+* Implementing and failing my API - Coding, Research
+
+    ***Duration:*** 4 hours  
+
+* Preparing a individual report for my API - Documentation
+
+    ***Duration:*** 40 minutes
+
+* Preparing a group report for our practice app - Documentation 
+
+    ***Duration:*** 2 hours 
