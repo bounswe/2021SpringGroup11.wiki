@@ -4,7 +4,7 @@
 * We shared responsibilities with ease. 
 * We trusted eachother.
 * We had fun. 
-* We created a great architecture in event early stages. UML Charts were worked on tidily. Requirements, scenarios, everything was well.
+* We created a great architecture in even early stages. UML Charts were worked on tidily. Requirements, scenarios, everything was well.
 * We learned using APIs, docker etc.
 
 ## 1.2) What went wrong?
