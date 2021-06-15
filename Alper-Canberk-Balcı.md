@@ -178,11 +178,11 @@ Hi, I'm Canberk. I am a third year student in Computer Engineering at Boğaziçi
 
 ### Week #11 (08.06.2021 - 14.06.2021) 
 
-* * Attended meetings - Meeting
+* Attended meetings - Meeting
 
     ***Duration:*** 2 hours  
 
-* Implementing and failing my API - Coding, Research
+* Trying to implement -and failing- my API - Coding, Research
 
     ***Duration:*** 4 hours  
 
