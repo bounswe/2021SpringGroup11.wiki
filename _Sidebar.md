@@ -58,3 +58,10 @@
 # Practice App
  - [Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
  - [Practice-App Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/Practice-App-Documentation)
+
+# Lessons Learned
+ - [Selman](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons-Learned-Selman)
+ - [Canberk](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned_Canberk)
+ - [Emin](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned-_Emin)
+ - [Group]()
+ 
