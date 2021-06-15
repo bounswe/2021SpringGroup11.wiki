@@ -11,6 +11,7 @@
 * Most of the time, we were given feedback late or few for assignments.
 * I couldn't participate much in the last project due to not being home, starting late etc. Left my teammates alone.
 * We were given workload growing exponentially. I suppose the workload could be distributed normally.
+* AWS 
 
 ## 1.3) Proposing actions to improve
 * In our side, we could ask for more feedback when it lacked.
