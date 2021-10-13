@@ -37,7 +37,7 @@ _This was the first meeting of this term._
 
 ## Assignments
 
-- Meltem & Hazar will join the Slack group.
+- Meltem & Hazar & Kürşat will join the Slack group.
 - Meltem will add the meeting notes to Github.
 - Fikri will send an e-mail about allowed techs to Suzan hoca.
 
