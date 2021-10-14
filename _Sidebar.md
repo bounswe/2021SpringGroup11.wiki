@@ -39,8 +39,10 @@
 ## Project Plan and RAM
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
 
-# Practice App
+# CMPE352 Materials
+ - [CMPE352 - Personal Effort Pages](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352----Personal-Efforts-Pages)
  - [CMPE352 - Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
  - [CMPE352 - Practice-App Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/Practice-App-Documentation)
-
+ - [CMPE352 - Research about Git](https://github.com/bounswe/2021SpringGroup11/wiki/Research-about-Git)
+ - [CMPE352 - Repos We Find Interesting](https://github.com/bounswe/2021SpringGroup11/wiki/Repos-We-Find-Interesting)
  
