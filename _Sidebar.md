@@ -25,7 +25,7 @@
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
 - [Meltem Arslan]()
 - [Kürşat Bakiş]()
-- [Hazar Çakır]()
+- [Hazar Çakır](https://github.com/bounswe/2021SpringGroup11/wiki/Hazar-%C3%87ak%C4%B1r)
 ## Meetings
 
 - [CMPE352 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
