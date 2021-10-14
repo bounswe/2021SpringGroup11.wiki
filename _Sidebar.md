@@ -29,20 +29,7 @@
 
 ## Meetings
 
-- [Meeting Reports Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
-- [Meeting 1.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.1)
-- [Meeting 1.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-1.2)
-- [Meeting 2.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.1)
-- [Meeting 2.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-2.2)
-- [Meeting 3.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-3.1)
-- [Meeting 4.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-4.1)
-- [Meeting 4.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-4.2)
-- [Meeting 5.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-5.1)
-- [Meeting 5.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-5.2)
-- [Meeting 6.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-6.1)
-- [Meeting 9.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.1)
-- [Meeting 9.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.2)  
-- [Meeting 9.3](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-9.3)
+- [CMPE352 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
 - [Meeting 10.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1)
 - [Meeting 10.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)  
 
@@ -59,12 +46,7 @@
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
 
 # Practice App
- - [Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
- - [Practice-App Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/Practice-App-Documentation)
+ - [CMPE352 - Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
+ - [CMPE352 - Practice-App Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/Practice-App-Documentation)
 
-# Lessons Learned
- - [Selman](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons-Learned-Selman)
- - [Canberk](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned_Canberk)
- - [Emin](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons_learned_Emin)
- - [Group](https://github.com/bounswe/2021SpringGroup11/wiki/Lessons-Learned-Group)
  
