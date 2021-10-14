@@ -1,3 +1,4 @@
+- [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet----CMPE352-Personal-Efforts)
 - [Alper Canberk Balcı](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1)
 - [Hatice Şule Erkul](https://github.com/bounswe/2021SpringGroup11/wiki/Hatice-Şule-Erkul)
 - [Egemen Kaplan]()
