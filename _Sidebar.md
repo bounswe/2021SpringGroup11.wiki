@@ -20,13 +20,12 @@
 - [Fikri Cem Yılmaz (Communicator)](https://github.com/bounswe/2021SpringGroup11/wiki/Fikri-Cem-Y%C4%B1lmaz)
 - [Eren Altunoğlu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu)
 - [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar)
-- [Alper Canberk Balcı](https://github.com/bounswe/2021SpringGroup11/wiki/Alper-Canberk-Balc%C4%B1)
 - [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
-- [Hatice Şule Erkul](https://github.com/bounswe/2021SpringGroup11/wiki/Hatice-Şule-Erkul)
 - [Selman Berk Özkurt](https://github.com/bounswe/2021SpringGroup11/wiki/Selman-Berk-%C3%96zkurt)
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
-- [Egemen Kaplan]()
-
+- [Meltem Arslan]()
+- [Kürşat Bakiş]()
+- [Hazar Çakır]()
 ## Meetings
 
 - [CMPE352 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
