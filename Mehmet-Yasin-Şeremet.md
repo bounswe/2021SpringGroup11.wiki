@@ -36,7 +36,9 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 #### Assigned Issues
 * [Update personal effort pages](https://github.com/bounswe/2021SpringGroup11/issues/89)
-
+* [Update group wiki](https://github.com/bounswe/2021SpringGroup11/issues/94)
+* [Add Meeting Notes 10.2](https://github.com/bounswe/2021SpringGroup11/issues/96)
+* [Revision for Designs](https://github.com/bounswe/2021SpringGroup11/issues/101)
 
 
 
