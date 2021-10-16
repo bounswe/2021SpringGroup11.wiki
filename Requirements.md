@@ -1,3 +1,7 @@
+_**Revision 1.1**_
+
+This revision is made as the fulfillment of the improvement proposal [#23](https://github.com/bounswe/2021SpringGroup11/issues/23)
+
 # Glossary
 
 * **Admin:** Some users who have the privilege of banning other users.
