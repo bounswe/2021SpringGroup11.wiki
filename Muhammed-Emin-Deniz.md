@@ -10,7 +10,7 @@ Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal w
 for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz-CMPE352-Personal-Efforts
 
 ## CMPE451 Weekly Personal Effort
-### Week 1 (23.03.2021 - 30.03.2021)
+### Week 1 (12.10.2021 - 19.10.2021)
 ##### Efforts
 > Task: Attending first group meeting, meet with new members\
 > Duration: 2 hour\
