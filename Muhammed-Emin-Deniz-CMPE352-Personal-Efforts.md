@@ -1,11 +1,4 @@
-## About Me
-Hi, I'm Emin. I am a third-year student in Computer Engineering. This personal wiki page is for both introducing me and documenting personal effort weekly.
-
-## Contact Me
-* [Github](https://github.com/emindeniz99)
-* [Linkedin](https://www.linkedin.com/in/emindeniz99/)
-* emindeniz99@gmail.com
-* [emindeniz99.com](https://emindeniz99.com)
+for CMPE451 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz
 
 ## Weekly Personal Effort
 ### Week 1 (23.03.2021 - 30.03.2021)
