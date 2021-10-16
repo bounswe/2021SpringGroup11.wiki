@@ -1,12 +1,16 @@
-_**Revision 1.1**_
+_**Revision 1.2**_
 
-This revision is made as the fulfillment of the improvement proposal [#23](https://github.com/bounswe/2021SpringGroup11/issues/23)
+This revision is made as the fulfillment of the improvement proposal [#85](https://github.com/bounswe/2021SpringGroup11/issues/85)
+
+_Notice:_ Keywords "should", "shall", "should not", "shall not" are used in accordance with [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
 
 # Glossary
 
 * **Admin:** Some users who have the privilege of banning other users.
 
 * **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. 
+
+* **Challenge-Response Authentication:** A service internal or external to The System that proves the entity causing requests of interacting with The System is indeed a human.
 
 * **Collective Resource:** Similar to Resource with the additional set called positions, also with additional functionality of creating teams of one User associated with a position and providing Resource functionalities for each of the positions in the team.
 
@@ -32,6 +36,8 @@ This revision is made as the fulfillment of the improvement proposal [#23](https
 
 * **User:** Entity accessing The System through its interfaces and the intended utilizer of overall fuctionality of The System. Users are associated with and are represented as *accounts* in The System
 
+* **Verified Contact:** Means of communication assumed to be accessible only by the User in real life which was proven by the user during signing up to be accessible by it.
+
 * **Web Application:** Instance of the interface that can be run by a generic web browser. This shall be distributed on-demand through IP network using a DNS domain.
 
 
@@ -39,12 +45,27 @@ This revision is made as the fulfillment of the improvement proposal [#23](https
 
 ## 1.1. Accounts
 * **1.1.1.** Access to the accounts *shall* be protected by passwords.
+    * **1.1.1.1.** Passwords *shall* be hashed before being stored and verified using a NIST-approved cryptographically secure hash function using a salt that depends on the exact user and a system-wide nonce acquired from a reliable entropy source.
+    * **1.1.1.2.** A certain number of trials of logging in giving a valid verified contact and some invalid
+ passwords *should* require a re-verification of that verified contact.
+    * **1.1.1.3.** A certain number of trials of logging in giving a valid verified contact and some invalid
+ passwords *should* require a means of challenge-response authentication.
+
 
 * **1.1.2.** The System *shall* provide its users access to it by means of specialized accounts.
+    * **1.1.2.1.** User identifier while logging in to the account *shall* be at least one of the following kinds of verified contacts in addition to the password: verified contact e-mail address, verified contact mobile phone number, verified contact Google Account.
+    * **1.1.2.1.** At most one of each kind of verified contacts *shall* be associated with each User.
 
 * **1.1.3.** The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
+    * **1.1.3.1.** This process *should* require challenge-response authentication.
+    * **1.1.3.2.** Proving identity *shall* be by proving accessibility of any one of the verified contacts associated with the user by the user.
+    * **1.1.3.4.** Proving accessibility to a verified contact by the user *shall* be by means of sending a secret message with a high entropy to that contact through a secure channel and expecting the user to supply the same message to the System.
 
 * **1.1.4.** Some users *shall* have admin privilege.
+    * **1.1.4.1.** Verified contacts of users having admin privileges at the time of initialization of a certain version The System *shall* be hard-coded in the source code of The System.
+    * **1.1.4.2.** There *should* exist a means of renouncing admin privileges of users. If this exists, renouncement *shall* happen if and only if following a majority vote of other admins.
+    * **1.1.4.2.** There *should* exist a means of rewarding admin privileges for users. If this exists, rewarding *shall* happen if and only if following a majority vote of other admins.
+
 
 ## 1.2. Self-Development 
 * **1.2.1.** The Infrastructure *shall* reliably record any progress data supplied by the users grouped by materials and topics.
@@ -53,7 +74,7 @@ This revision is made as the fulfillment of the improvement proposal [#23](https
 
 * **1.2.3.** The System *shall* determine and inform its users about topics they could be potentially interested.
 
-* **1.2.4.** The System *shall* supply its users with recommendation of materials.
+* **1.2.4.** The System *shall* supply its users with recommendation of resources.
 
 * **1.2.5.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
 
