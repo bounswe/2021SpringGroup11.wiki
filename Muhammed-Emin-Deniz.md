@@ -12,19 +12,19 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 ## CMPE451 Weekly Personal Effort
 ### Week 1 (12.10.2021 - 19.10.2021)
 ##### Efforts
-> Task: Attending first group meeting, meet with new members\
+> Task: Attending first group meeting, meet with new members [Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1) \
 > Duration: 2 hour\
 > Type of work: Meeting
 
-> Task: Attending second group meeting Wednesday\
+> Task: Attending second group meeting Wednesday [Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)\
 > Duration: 2 hour\
 > Type of work: Meeting
 
-> Task: Attending mockup revision group meeting Friday\
+> Task: Attending mockup revision group meeting Friday \
 > Duration: 2 hour\
 > Type of work: Meeting
 
-> Task: review cmpe352 efforts\
+> Task: review cmpe352 efforts \
 > Duration: 30 minutes\
 > Type of work: Review
 
