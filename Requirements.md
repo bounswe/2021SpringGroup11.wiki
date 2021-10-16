@@ -1,4 +1,4 @@
-_**Revision 1.2**_
+_**Revision 1.2 - Status: Draft**_
 
 This revision is made as the fulfillment of the improvement proposal [#85](https://github.com/bounswe/2021SpringGroup11/issues/85)
 
@@ -30,11 +30,11 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **Scheduled Resource:** Similar to path resource with each milestone associated with a period measured since the initial mark-in-progress event of the Scheduled resource.
 
-* **The System:** The project in its all functional components including interface and backend.
+* **The System:** The project in its all functional components including interface and back end.
 
-* **Topic:** Abstract structure used for labelling most data flowing and being recorded in The System
+* **Topic:** Abstract structure used for labeling most data flowing and being recorded in The System
 
-* **User:** Entity accessing The System through its interfaces and the intended utilizer of overall fuctionality of The System. Users are associated with and are represented as *accounts* in The System
+* **User:** Entity accessing The System through its interfaces and the intended utilizer of overall functionality of The System. Users are associated with and are represented as *accounts* in The System
 
 * **Verified Contact:** Means of communication assumed to be accessible only by the User in real life which was proven by the user during signing up to be accessible by it.
 
@@ -59,28 +59,37 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 * **1.1.3.** The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
     * **1.1.3.1.** This process *should* require challenge-response authentication.
     * **1.1.3.2.** Proving identity *shall* be by proving accessibility of any one of the verified contacts associated with the user by the user.
-    * **1.1.3.4.** Proving accessibility to a verified contact by the user *shall* be by means of sending a secret message with a high entropy to that contact through a secure channel and expecting the user to supply the same message to the System.
+    * **1.1.3.3.** Proving accessibility to a verified contact by the user *shall* be by means of sending a secret message with a high entropy to that contact through a secure channel and expecting the user to supply the same message to the System.
 
 * **1.1.4.** Some users *shall* have admin privilege.
     * **1.1.4.1.** Verified contacts of users having admin privileges at the time of initialization of a certain version The System *shall* be hard-coded in the source code of The System.
     * **1.1.4.2.** There *should* exist a means of renouncing admin privileges of users. If this exists, renouncement *shall* happen if and only if following a majority vote of other admins.
-    * **1.1.4.2.** There *should* exist a means of rewarding admin privileges for users. If this exists, rewarding *shall* happen if and only if following a majority vote of other admins.
+    * **1.1.4.3.** There *should* exist a means of rewarding admin privileges for users. If this exists, rewarding *shall* happen if and only if following a majority vote of other admins.
 
 
 ## 1.2. Self-Development 
 * **1.2.1.** The Infrastructure *shall* reliably record any progress data supplied by the users grouped by materials and topics.
+    * **1.2.1.1.** The Interface *should* display at least one central statistic of this information grouped by materials and topics.
+    * **1.2.1.2.** The Interface *should* display progress data associated by a user to the users associated with that user.
 
 * **1.2.2.** The Interface *should* provide the user with a graphical overview of their past effort.
+    * **1.2.2.1.** There *should* be a page associated with each user that provides this information.
 
 * **1.2.3.** The System *shall* determine and inform its users about topics they could be potentially interested.
+    * **1.2.3.1.** The Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality. 
 
 * **1.2.4.** The System *shall* supply its users with recommendation of resources.
+    * **1.2.4.1.** The Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality. 
+
 
 * **1.2.5.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
 
+
 * **1.2.6.** The users *shall* be able to reliably record and edit some goals they determine as a set of material-deadline pairs. 
 
+
 * **1.2.7.** The users *should* be able to reliably record topics they want to improve on, or break/ develop a habit.
+
 
 * **1.2.8.** The users *shall* be able to work on their determined goals as a group. 
 
