@@ -15,6 +15,7 @@
 * John tries to learn dancing. He wants his friend to learn dancing, so they can dance after the pandemic together.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.2.8.)** The users *shall* be able to work on their determined goals as a group.
 * **(Requirement 1.3.4.)** The users *shall* be able to search for other users.
 * **(Requirement 2.1.1.)** An Android Application and a Web Application shall be implemented as instances of the Interface.
