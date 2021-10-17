@@ -16,6 +16,7 @@
 * She wants to create a new resource including a path.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.6.)** The users shall be able to reliably record and edit some goals they determine as a set of material-deadline pairs.
 * **(Requirement 1.2.7.)** The users should be able to reliably record some topics they want to improve on.
