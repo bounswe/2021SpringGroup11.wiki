@@ -14,6 +14,7 @@
 * To find out about how to create a crucifix to ensure that.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.1.3.)** The users shall be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password.
 * **(Requirement 1.2.7.)** The users should be able to reliably record topics they want to improve on.
