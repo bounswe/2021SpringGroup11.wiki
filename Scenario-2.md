@@ -14,6 +14,7 @@
 * He wants to change the classification of an HTML exercise.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.4.)** The System shall supply its users with recommendation of materials.
 * **(Requirement 1.2.7.)** The users should be able to reliably record topics they want to improve on.
