@@ -14,6 +14,7 @@
 * Karesi has finished his daily weightlifting and wants to "mark done" his achievement and continue his energetic day.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.1.)** The Infrastructure shall reliably record any progress data supplied by the users grouped by materials and topics.
 * **(Requirement 1.2.2.)**  The Interface should provide the user with a graphical overview of their past effort.
