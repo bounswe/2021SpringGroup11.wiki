@@ -4,11 +4,19 @@ This revision is made as the fulfillment of the improvement proposal [#85](https
 
 _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in accordance with [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
 
+**Questions:**
+* How should the users with admin privilages determined?
+* Add username
+* Difficulty downvote/upvote
+* MIL-STD 1472H
+
 # Glossary
 
 * **Admin:** Some users who have the privilege of banning other users.
 
 * **Android Application:** Software developed using Android Studio that can be distributed through Play Store. This is an instance of the interfaces in The System. 
+
+* **Ballot:** An object that displays the number of votes with each of positive and negative attributes and exposes a way for any user to add a new vote with positive or negative attributes.
 
 * **Challenge-Response Authentication:** A service internal or external to The System that proves the entity causing requests of interacting with The System is indeed a human.
 
@@ -36,6 +44,8 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **User:** Entity accessing The System through its interfaces and the intended utilizer of overall functionality of The System. Users are associated with and are represented as *accounts* in The System
 
+* **User Identifier:** A [ISO/IEC 10646:2009](http://www.unicode.org/L2/L2010/10038-fcd10646-main.pdf) string that is associated with a user and is unique to that user.
+
 * **Verified Contact:** Means of communication assumed to be accessible only by the User in real life which was proven by the user during signing up to be accessible by it.
 
 * **Web Application:** Instance of the interface that can be run by a generic web browser. This shall be distributed on-demand through IP network using a DNS domain.
@@ -61,10 +71,17 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
     * **1.1.3.2.** Proving identity *shall* be by proving accessibility of any one of the verified contacts associated with the user by the user.
     * **1.1.3.3.** Proving accessibility to a verified contact by the user *shall* be by means of sending a secret message with a high entropy to that contact through a secure channel and expecting the user to supply the same message to the System.
 
+
 * **1.1.4.** Some users *shall* have admin privilege.
     * **1.1.4.1.** Verified contacts of users having admin privileges at the time of initialization of a certain version The System *shall* be hard-coded in the source code of The System.
     * **1.1.4.2.** There *should* exist a means of renouncing admin privileges of users. If this exists, renouncement *shall* happen if and only if following a majority vote of other admins.
     * **1.1.4.3.** There *should* exist a means of rewarding admin privileges for users. If this exists, rewarding *shall* happen if and only if following a majority vote of other admins.
+
+* **1.1.5.** Every user *shall* be associated with a user identifier.
+    * **1.1.5.1.** A user identifier *shall* be determined by the user at the time of creation of the account.
+    * **1.1.5.2.** The user identifier *shall* be unique to the user.
+        * **1.1.5.2.1.** An user identifier associated with a deleted account, or an user identifier that is not associated with any account anymore for any reason *shall not* be made available for new accounts.
+    * **1.1.5.3.** It *should not* be possible to alter the user identifier associated with an account.
 
 
 ## 1.2. Self-Development 
@@ -85,23 +102,40 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 * **1.2.5.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
 
 
-* **1.2.6.** The users *shall* be able to reliably record and edit some goals they determine as a set of material-deadline pairs. 
-
+* **1.2.6.** The users *shall* be able to reliably record and edit some objectives they determine as a set of material-deadline pairs. 
+    * **1.2.6.1.** The Interface *should* mark the resources allowing this functionality as a path resource and make it possible to discern from other types of resources.
 
 * **1.2.7.** The users *should* be able to reliably record topics they want to improve on, or break/ develop a habit.
 
 
-* **1.2.8.** The users *shall* be able to work on their determined goals as a group. 
+* **1.2.8.** The users *shall* be able to work on their determined objectives as a group. 
+    * **1.2.8.1.** The Interface *should* mark the resources allowing this functionality as a collective resource and make it possible to discern from other types of resources.
+
+* **1.2.9.** Different classes of resources (collective resource, path resource, scheduled resource) *shall not* have mutual exclusivity. A resource can be labelled with any subset of these classes (including none).
+
 
 ## 1.3. Social Interaction
 
-* **1.3.1.** The users *should* be able to create custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
+* **1.3.1.** The users *should* be able to modify custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
 
-* **1.3.2.** The users *should* be able to share their accomplishments and preferred topics via other applications like social media platforms.
+* **1.3.2.** The users *should* be able to share their accomplishments and preferred topics via other applications.
+    * **1.3.2.1.** If implemented, this *shall* include at least a short URL that can be shared on different platforms with use of the methods supplied by the operating system the user uses to connect to the Interface.
 
-* **1.3.3.** The users *should* be able to share their comments on specific topics.
 
-* **1.3.4.** The users *shall* be able to search for other users. 
+* **1.3.3.** The users *should* be able to share their comments on specific topics or resources.
+    * **1.3.3.1.** A comment list is a list of comments which *shall* be displayed in an aligned fashion.
+    * **1.3.3.2.** A comment *shall* be able to have a comment list associated with it, which *should* have nested aligning with respect to the owning comment.
+    * **1.3.3.3.** Any comment *shall* have a timestamp showing creation time that *shall* be displayed by the Interface in the time zone and preferred format of the user's operating system.
+    * **1.3.3.4.** Any comment *shall* display user identifier of the user that posted that comment. 
+        * **1.3.3.4.1.** If a user account is deleted, user identifier associated with a comment *shall* become "deleted user".
+    * **1.3.3.5.** Any user *shall* have the option to delete any comment posted by that user.
+        *  **1.3.3.5.1.** If a comment is deleted by the posting user and there exists a nonempty comment list associated with it, then the Interface *shall* display the deleted parent comment as the message "deleted comment".
+    * **1.3.3.6.** A comment *should* have a ballot associated with it.
+
+
+* **1.3.4.** The users *should* be able to search for other users.
+    * **1.3.4.1.** Searching users by the topics associated with the resources associated with the users *should* be possible.
+    * **1.3.4.2.** Searching users by user identifier *should* be possible.
 
 * **1.3.5.** Admins *shall* be able to ban other users.
 
@@ -115,15 +149,21 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **1.4.4.** The users *should* be able to access other users' profiles.
 
+* **1.4.5.** The interface *should* be designed in accordance with the visual principles outlined in MIL-STD 1472H standard for human engineering.
+
+
 # 2. Non-Functional Requirements
 
 ## 2.1. Availability
 * **2.1.1.** An Android Application and a Web Application *shall* be implemented as instances of the Interface.
 
-* **2.1.2.** The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a graphical interface. 
+* **2.1.2.** The Interface *shall not* require any user to give text commands for any of its functionalities. It *shall* be possible to give all commands through the interface using a graphical interface.
+    * *2.2.2.1.* Those commands *should* be either the standard input types provided by HTML 5 standard or those with equivalent functionality.
 
 * **2.1.3.** The System *shall* express topics using semantic representation as defined in [Wikidata](https://www.wikidata.org/).
-
+    * **2.1.3.1.** Topics *shall* be indexed using both the integer semantic ID as indexed in [Wikidata](https://www.wikidata.org/) in the Infrastructure.
+    * **2.1.3.2.** The Interface *should* represent the topics as strings in the preferred language of the operating system of the user and a representation in whatever language is available if it is not available.
+        * **2.1.3.2.1.** If the representation of the user's language is not found and there are multiple languages for which a representation is available, English *shall* be prioritized.
 
 ## 2.2. Performance
 * **2.2.1.** The Infrastructure *shall* be able to support at least 100 user actions per second.
@@ -132,15 +172,19 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **2.2.3.** The Infrastructure *shall* have a response time of less than 1.0 second excluding network delay.
 
-* **2.2.4.** The Infrastructure *shall* have an uptime of at least %99.
+* **2.2.4.** The Infrastructure *shall* have an uptime of at least 99%.
 
 
 ## 2.3. Privacy
 
 * **2.3.1.** The System *shall* be compliant with [GDPR](https://gdpr.eu/).
+    * **2.3.1.1.** Users *shall* be given explicit and concise explanation of how their data may be used.
+    * **3.2.1.2.** The interface *shall* give the users a means of approving that they understood how their data may be used at the time of account creation.
+    * **3.2.1.3.** If any change of how data may be used, all users *shall* be given a notice and prohibited from using the System until they approve it.
+
 
 * **2.3.2.** Users *shall* have authority over visibility by third entities of data related to their accounts. 
-
+    * **2.3.2.1.** The interface *should* provide a simple page in which the users can select this.
 
 ## 2.4. Security
 
