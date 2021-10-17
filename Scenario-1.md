@@ -20,6 +20,7 @@
 * He decides to enter the his favorite app and see what it suggests.
 
 # Acceptance Criteria
+*In reference to the Revision 1.1 of the requirements*
 * **(Requirement 1.1.2.)** The System shall provide its users access to it by means of specialized accounts.
 * **(Requirement 1.2.3.)** The System shall determine and inform its users about topics they could be potentially interested.
 * **(Requirement 1.2.4.)** The System shall supply its users with recommendation of materials.
