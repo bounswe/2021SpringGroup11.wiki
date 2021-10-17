@@ -3,3 +3,4 @@
 - [Hatice Şule Erkul](https://github.com/bounswe/2021SpringGroup11/wiki/Hatice-Şule-Erkul)
 - [Egemen Kaplan]()
 - [Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz-CMPE352-Personal-Efforts)
+- [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar-CMPE352-Personal-Efforts)
