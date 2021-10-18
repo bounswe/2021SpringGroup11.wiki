@@ -1,2 +1,3 @@
-- [Project plan .pod file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/352-project-plan.pod)
-- [Project plan .pdf file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/352-project-plan.pdf)
+- [Project plan .pod file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/451-project-plan.pod)
+- [Project plan .pdf file without gantt chart](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/451-project-plan-without-gantt.pdf)
+- [Project plan .pdf file with gantt chart](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/451-project-plan.pdf)
