@@ -8,3 +8,20 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 * kursat.bakis@boun.edu.tr
 
 ## Weekly Personal Effort
+### Week 1 (12.10.2021 - 18.10.2021)
+##### Efforts
+> Task: Attending first group meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Wednesday meeting\
+> Duration: 2 hours\
+> Type of work: Meeting&Planning
+
+> Task: Revising Mockups & Designs\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+> Task: Sunday meeting to share progress\
+> Duration: 2 hours\
+> Type of work: Meeting
