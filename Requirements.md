@@ -111,7 +111,6 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
     * **1.2.6.1.** The Interface *should* mark the resources allowing this functionality as a path resource and make it possible to discern from other types of resources.
 
 * **1.2.7.** The users *should* be able to reliably record topics they want to improve on, or break/develop a habit.
-    * **1.2.8.
 
 * **1.2.8.** The users *shall* be able to work on their determined objectives as a group. 
     * **1.2.8.1.** The Interface *should* mark the resources allowing this functionality as a collective resource and make it possible to discern from other types of resources.
@@ -131,7 +130,7 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **1.3.3.** The users *should* be able to share their comments on specific topics or resources.
     * **1.3.3.1.** A comment list is a list of comments which *shall* be displayed in an aligned fashion.
-    * **1.3.3.2.** A comment *shall* be able to have a comment list associated with it, which *should* have nested aligning with respect to the owning comment.
+    * **1.3.3.2.** A comment *should* be able to have a comment list associated with it, which *should* have nested aligning with respect to the owning comment.
     * **1.3.3.3.** Any comment *shall* have a timestamp showing creation time that *shall* be displayed by the Interface in the time zone and preferred format of the user's operating system.
     * **1.3.3.4.** Any comment *shall* display user identifier of the user that posted that comment. 
         * **1.3.3.4.1.** If a user account is deleted, user identifier associated with a comment *shall* become "deleted user".
@@ -201,8 +200,8 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **2.3.1.** The System *shall* be compliant with [GDPR](https://gdpr.eu/).
     * **2.3.1.1.** Users *shall* be given explicit and concise explanation of how their data may be used.
-    * **3.2.1.2.** The interface *shall* give the users a means of approving that they understood how their data may be used at the time of account creation.
-    * **3.2.1.3.** If any change of how data may be used, all users *shall* be given a notice and prohibited from using the System until they approve it.
+    * **2.3.1.2.** The interface *shall* give the users a means of approving that they understood how their data may be used at the time of account creation.
+    * **2.3.1.3.** If any change of how data may be used, all users *shall* be given a notice and prohibited from using the System until they approve it.
 
 
 * **2.3.2.** Users *shall* have authority over visibility by third entities of data related to their accounts. 
