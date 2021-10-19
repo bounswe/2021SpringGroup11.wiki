@@ -23,7 +23,7 @@
 - [Mehmet Yasin Şeremet](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet)
 - [Selman Berk Özkurt](https://github.com/bounswe/2021SpringGroup11/wiki/Selman-Berk-%C3%96zkurt)
 - [Muhammed Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz)
-- [Meltem Arslan]()
+- [Meltem Arslan](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 - [Kürşat Bakiş]()
 - [Hazar Çakır](https://github.com/bounswe/2021SpringGroup11/wiki/Hazar-%C3%87ak%C4%B1r)
 ## Meetings
