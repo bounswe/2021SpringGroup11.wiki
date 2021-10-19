@@ -18,3 +18,7 @@
 > Task: Sunday meeting to share progress\
 > Duration: 2 hours\
 > Type of work: Meeting
+
+##### Issues
+* [Update the personal effort](https://github.com/bounswe/2021SpringGroup11/issues/106)
+* [Revise Project Plan](https://github.com/bounswe/2021SpringGroup11/issues/98)
