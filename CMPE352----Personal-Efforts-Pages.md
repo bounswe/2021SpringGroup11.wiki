@@ -5,3 +5,4 @@
 - [Emin Deniz](https://github.com/bounswe/2021SpringGroup11/wiki/Muhammed-Emin-Deniz-CMPE352-Personal-Efforts)
 - [Bekir Tatar](https://github.com/bounswe/2021SpringGroup11/wiki/Bekir-Tatar-CMPE352-Personal-Efforts)
 - [Selman Berk Özkurt](https://github.com/bounswe/2021SpringGroup11/wiki/Selman-Berk-%C3%96zkurt---CMPE352-Personal-Efforts)
+- [Eren Altunoglu](https://github.com/bounswe/2021SpringGroup11/wiki/Eren-Altuno%C4%9Flu-CMPE-352-Personal-Efforts)
