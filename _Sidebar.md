@@ -31,6 +31,7 @@
 - [CMPE352 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
 - [Meeting 10.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1)
 - [Meeting 10.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)  
+- [Meeting 10.3](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3)  
 
 ## Management Plans
 
