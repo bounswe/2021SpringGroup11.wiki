@@ -6,8 +6,8 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 **Questions:**
 * How should the users with admin privilages determined?
-* chromium versions
-* 1.3.5- unban
+* Chromium versions we should support
+* 1.3.5- Conditions for unban
 * Selman says collective path is feature creep and will risk finishing the implementation.
 
 
@@ -153,7 +153,7 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
     * **1.3.6.2.** The interface *shall* display number of users marking each object.
     * **1.3.6.3.** A user having marked an object as any of the above *shall* denote an association with the user and those objects. 
 
-* **1.3.7.** There *shall* be two ballots denoting "effort" and "rating" associated with every resource, topic, role or milestone. 
+* **1.3.7.** There *should* be two ballots denoting "effort" and "rating" associated with every resource, topic, role or milestone. 
 
 
 ## 1.4. User Experience
