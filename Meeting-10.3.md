@@ -39,10 +39,6 @@
 - Project plan will be updated by Bekir.
 - Customer meeting will be requested by Fikri
 
-## Additional Notes
-
-- Possible front-back-android team members are discussed.
-- There is some more discussion needed on this topic to reach final decisions.
 
 ## Next Meeting Info
 
