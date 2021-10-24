@@ -36,14 +36,28 @@
 - [Meeting 10.4 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.4)
 - [Meeting 11.2 - 24.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)
 
-### Frontend Team Meetings
+
+<details>
+<summary> Frontend Team Meetings </summary>
+
 - [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)
 
-### Backend Team Meetings  
+</details>
+
+<details>
+<summary> Backend Team Meetings </summary>
+
 - [Meeting 11.BE.1 - 23.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
 
-### Android Team Meetings
+</details>
+
+
+<details>
+<summary> Android Team Meetings </summary>
+
 - [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
+
+</details>
 
 
 ## Management Plans
