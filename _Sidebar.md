@@ -28,15 +28,24 @@
 - [Hazar Çakır](https://github.com/bounswe/2021SpringGroup11/wiki/Hazar-%C3%87ak%C4%B1r)
 ## Meetings
 >  [Meeting Report Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
+### General Meetings
 - [CMPE451 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
 - [Meeting 10.1 - 12.10.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1)
 - [Meeting 10.2 - 13.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)  
 - [Meeting 10.3 - 17.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3)  
 - [Meeting 10.4 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.4)
-- [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)  
-- [Meeting 11.BE.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
-- [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
 - [Meeting 11.2 - 24.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)
+
+### Frontend Team Meetings
+- [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)
+
+### Backend Team Meetings  
+- [Meeting 11.BE.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
+
+### Android Team Meetings
+- [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
+
+
 ## Management Plans
 
 - [Communications Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan)
