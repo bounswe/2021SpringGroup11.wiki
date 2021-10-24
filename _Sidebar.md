@@ -36,6 +36,7 @@
 - [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)  
 - [Meeting 11.BE.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
 - [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
+- [Meeting 11.2 - 24.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)
 ## Management Plans
 
 - [Communications Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Communication-Plan)
