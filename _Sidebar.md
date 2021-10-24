@@ -40,7 +40,7 @@
 - [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)
 
 ### Backend Team Meetings  
-- [Meeting 11.BE.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
+- [Meeting 11.BE.1 - 23.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
 
 ### Android Team Meetings
 - [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
