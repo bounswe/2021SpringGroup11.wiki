@@ -9,13 +9,15 @@
 
 - [x] Alper Canberk Balcı
 - [x] Bekir Tatar
-- [x] Egemen Kaplan
 - [x] Emin Deniz
 - [x] Eren Altunoğlu
 - [x] Fikri Cem Yılmaz
-- [x] Hatice Şule Erkul
+- [x] Hazar Çakır
+- [x] Kürşat Bakış
+- [x] Meltem Arslan
 - [x] Mehmet Yasin Şeremet
 - [x] Selman Berk Özkurt
+- * Suzan Üsküdarlı
 
 ## Issues
 
@@ -34,7 +36,7 @@ _What we have done since the last meeting._
 
 _Individual task assignments for group members._
 
-## Group Pic???
+## Group Pic
 
 ## Next Meeting Info
 
