@@ -59,6 +59,7 @@
 
 </details>
 
+<details>
 <summary> Design Team Meetings </summary>
 
 - [Meeting 11.design.1 24.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.design.1)
