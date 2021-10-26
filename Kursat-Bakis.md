@@ -25,3 +25,22 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Task: Sunday meeting to share progress\
 > Duration: 2 hours\
 > Type of work: Meeting
+
+### Week 2 (19.10.2021 - 25.10.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Watch Flutter tutorials\
+> Duration: -
+> Type of work: Learning
+
+> Task: Android team meeting\
+> Duration: 30 minutes
+> Type of work: Meeting
+
+> Task: Sunday meeting to share progress\
+> Duration: 1 hour\
+> Type of work: Meeting
+
