@@ -44,7 +44,7 @@
 
 ## Action Items
 
-* The latest version of the class diagram will be uploaded to group wiki page by Yasin. --- Deadline: 26.10.2021
+* The latest version of the class diagram will be uploaded to group wiki page by Yasin. --- 26.10.2021
 * Create MongoDB Atlas connection and share with the rest of the team by Eren. --- 30.10.2021
 * Create database schema by Selman. --- 30.10.2021 OR the next backend meeting
 
