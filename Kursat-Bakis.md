@@ -33,11 +33,11 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Type of work: Meeting
 
 > Task: Watch Flutter tutorials\
-> Duration: -
+> Duration: -\
 > Type of work: Learning
 
 > Task: Android team meeting\
-> Duration: 30 minutes
+> Duration: 30 minutes\
 > Type of work: Meeting
 
 > Task: Sunday meeting to share progress\
