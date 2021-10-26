@@ -33,17 +33,17 @@
 
 # Actions & Mockups
 1. Mohammad is in pursuit of meeting a new topic increasing his technical knowledge. He is already an experienced user of our app. Since he is auto logged in to the app, when he clicks, the home page is opened.
-<img src="https://user-images.githubusercontent.com/56367024/115147445-a8da0900-a063-11eb-8e94-4a99b414886d.png" width="300">
-<img src="https://user-images.githubusercontent.com/57532428/115462293-27d16c00-a233-11eb-87cb-97f092fcb39a.png" width="800" height="550" align="top">
+<img src="https://user-images.githubusercontent.com/44238703/138860984-e13f7458-d416-4295-86a6-bc478b06b6d2.png" width="300">
+<img src="https://user-images.githubusercontent.com/44238703/138862101-ad65598a-2215-4a25-93a8-87750b8f1c4b.png" width="800" height="550" align="top">
 
 2. He goes to the Explore tab to see which topics the app suggests him. There are some options according to his past interests.
-<img src="https://user-images.githubusercontent.com/56367024/115147920-e5a6ff80-a065-11eb-8975-6565056c3aee.png" width="300">
-<img src="https://user-images.githubusercontent.com/57532428/115462331-33249780-a233-11eb-96c1-706c7dd5a921.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138861494-1ee76dc4-8300-4dbd-a817-ee50796747bd.png" width="300">
+<img src="https://user-images.githubusercontent.com/44238703/138861426-c3e30eb1-2b10-4ef2-a536-c8f1cdb48dec.png" width="800" height="550" align="top>
 
 3. He clicks the second topic to view the related page including discussion part and various materials of this topic and follows it.
-<img src="https://user-images.githubusercontent.com/56367024/115149416-ac25c280-a06c-11eb-8e75-99b8ddbc2260.png" width="300">
-<img src="https://user-images.githubusercontent.com/57532428/115462352-391a7880-a233-11eb-9826-080a4783ad8d.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138862488-2928e21f-7547-4954-a44d-4b22a92e646c.png" width="300">
+<img src="https://user-images.githubusercontent.com/44238703/138862637-9a9ef1fa-bb3c-438a-9446-bb4ff2a1d6eb.png" width="800" height="550" align="top>
 
 4. After he finishes his job in the Explore tab, he goes to the Settings tab. He turns on his notifications of the topics he follows with the curiosity of starting following a new topic before quitting the app.
-<img src="https://user-images.githubusercontent.com/56367024/115149808-71248e80-a06e-11eb-9dff-a687bd537cbc.png" width="300">
-<img src="https://user-images.githubusercontent.com/57532428/115462373-3e77c300-a233-11eb-923b-5cb838f39e4d.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138862466-10a4f477-0204-467e-b5f5-72fd774b7146.png" width="300">
+<img src="https://user-images.githubusercontent.com/44238703/138862661-659ab298-33ab-40bc-8379-90e85258e26b.png" width="800" height="550" align="top>
