@@ -11,7 +11,7 @@
 - [Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Requirements)
 - [Questions About Requirements](https://github.com/bounswe/2021SpringGroup11/wiki/Questions-About-Requirements)
 - [Similar Projects](https://github.com/bounswe/2021SpringGroup11/wiki/Similar-Projects)
-## Diagrams 
+## Design 
 - [Use Case Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Class-Diagram)
 - [Sequence Diagram](https://github.com/bounswe/2021SpringGroup11/wiki/Sequence-Diagram)
