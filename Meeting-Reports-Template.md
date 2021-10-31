@@ -38,8 +38,6 @@ _Task assignments to members_
 
 _Additional notes to remember later_
 
-## Group Pic
-
 ## Next Meeting Info
 
 ### Date :  
