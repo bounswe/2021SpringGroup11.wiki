@@ -20,7 +20,7 @@
 
 ## Description
 
-_The current meeting concept
+_The current meeting concept_
 
 ## Agenda
 
@@ -32,11 +32,11 @@ _What is the group decisions about project dynamics and execution._
 
 ## Action Items 
 
-_Task assignments to members
+_Task assignments to members_
 
 ## Additional Notes
 
-_Additional notes to remember later
+_Additional notes to remember later_
 
 ## Group Pic
 
