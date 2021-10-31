@@ -29,7 +29,7 @@
 ## Meetings
 >  [Meeting Report Template](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-Reports-Template)
 ### General Meetings
-- [CMPE451 Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
+
 - [Meeting 10.1 - 12.10.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1)
 - [Meeting 10.2 - 13.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)  
 - [Meeting 10.3 - 17.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3)  
@@ -76,6 +76,7 @@
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
 
 # CMPE352 Materials
+ - [CMPE352 - Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
  - [CMPE352 - Personal Effort Pages](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352----Personal-Efforts-Pages)
  - [CMPE352 - Milestone 2 Deliverables](https://github.com/bounswe/2021SpringGroup11/wiki/Milestone-2-Deliverables)
  - [CMPE352 - Practice-App Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/Practice-App-Documentation)
