@@ -1,4 +1,4 @@
-# The Project
+# Renassaince
 ## Scenarios and Mockups
 - [Scenario 1-Mohammad Lee](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-1)
 - [Scenario 2-Ramesh Kardashayan](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-2)
