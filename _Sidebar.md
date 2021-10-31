@@ -37,6 +37,7 @@
 - [Meeting 11.2 - 24.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)
 - [Meeting 12.1 - 26.10.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.1---26.10.2021-(LAB))
 - [Meeting 12.2 - 29.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.2---29.10.2021)
+- [Meeting 12.3 - 31.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021)
 
 <details>
 <summary> Frontend Team Meetings </summary>
