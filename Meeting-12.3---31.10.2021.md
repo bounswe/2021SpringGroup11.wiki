@@ -19,7 +19,7 @@
 
 ## Description
 
-- Preparing for the customer meeting
+- Customer meeting
 
 
 ## Discussion
@@ -31,16 +31,13 @@
 * 
 
 ## Action items
-* Requirement update by Hazar and Kürşat, DLD(Deadline Date): Nov 1, 8 PM
-* Class Diagrams by Selman and Eren, DLD: Nov 1, 8 PM
-* Use Case Diagram by Fikri and Emin, DLD: Nov 1, 8 PM
-* Sequence Diagrams by Meltem and Bekir, DLD: Nov 1, 8 PM
+* Backend will decide another techonology different from flask, DLD: Nov 1, 8 PM.
 
 ## Additional Notes
-* 
+* Dockerizing many endpoints is not recommended.
 
 ## Next Meeting Info
 
-### Date : 2021-10-31 22:00-23:30 GMT+3
+### Date : 2021-11-2 15:00-17:00 GMT+3
 
 ### Platform : Zoom
