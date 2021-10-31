@@ -32,7 +32,7 @@
 * Backend will decide another techonology different from flask, DLD: Nov 1, 8 PM.
 
 ## Additional Notes
-* Dockerizing many endpoints is not recommended.
+* All of the backend should be one container.
 * Admin user shall also be able to hide paths.
 * Reverting requirements is not sufficent.
 
