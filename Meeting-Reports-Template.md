@@ -7,7 +7,6 @@
 
 ## Participants 
 
-- [x] Alper Canberk Balcı
 - [x] Bekir Tatar
 - [x] Emin Deniz
 - [x] Eren Altunoğlu
@@ -19,22 +18,25 @@
 - [x] Selman Berk Özkurt
 - * Suzan Üsküdarlı
 
-## Issues
+## Description
+
+_The current meeting concept
+
+## Agenda
 
 _What are we going to focus on in this meeting_
 
-## Decisions
+## Discussion
 
 _What is the group decisions about project dynamics and execution._   
-_(Generally outside of the context of achievements and assignments.)_
 
-## Achievements 
+## Action Items 
 
-_What we have done since the last meeting._ 
+_Task assignments to members
 
-## Assignments
+## Additional Notes
 
-_Individual task assignments for group members._
+_Additional notes to remember later
 
 ## Group Pic
 
