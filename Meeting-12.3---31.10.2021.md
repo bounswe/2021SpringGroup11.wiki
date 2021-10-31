@@ -24,17 +24,17 @@
 
 ## Discussion
 
-* We discussed the new structure of our app after new feedbacks from customers.
-* We created and analyzed a new flow.
-* New thread structure is designed to support 
 * ![image](https://user-images.githubusercontent.com/44745432/139491689-935c99fe-fdb0-49b5-9685-a9e1df2f43ee.png)
-* 
+* We discussed reverting requirements to the older version.
+* User following system is still in discussion.
 
 ## Action items
 * Backend will decide another techonology different from flask, DLD: Nov 1, 8 PM.
 
 ## Additional Notes
 * Dockerizing many endpoints is not recommended.
+* Admin user shall also be able to hide paths.
+* Reverting requirements is not sufficent.
 
 ## Next Meeting Info
 
