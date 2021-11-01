@@ -5,6 +5,10 @@
 ### Date : 
 ### Platform : 
 
+## Group Photo
+
+<img src="https://user-images.githubusercontent.com/44238703/139694258-f65a4e70-1b58-4f71-9dbd-22c346b85dcc.png">
+
 ## Participants 
 
 - [x] Bekir Tatar
