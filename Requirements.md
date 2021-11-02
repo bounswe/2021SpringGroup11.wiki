@@ -76,26 +76,28 @@ Questions:
 
 ## 1.2. Self-Development
 
-* **1.2.1.** The System *shall* reliably record any progress data supplied by the users grouped by materials and topics.
-    * **1.2.1.1.** The System *should* display at least one central statistic of this information grouped by materials and topics.
-    * **1.2.1.2.** The System *should* display progress data associated by a user to the users associated with that user.
+* **1.2.1.** User *shall* create a resource which includes a description, image and materials. The details of resource is explained in the glossary.
 
-* **1.2.2.** The System *should* provide the user with a graphical overview of their past effort. There *should* be a page to show this information to the user.
+* **1.2.2.** The System *shall* reliably record any progress data supplied by the users grouped by materials and topics.
+    * **1.2.2.1.** The System *should* display at least one central statistic of this information grouped by materials and topics.
+    * **1.2.2.2.** The System *should* display progress data associated by a user to the users associated with that user.
 
-* **1.2.3.** The System *shall* determine and inform its users about topics they could be potentially interested.
-    * **1.2.3.1.** The System Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
+* **1.2.3.** The System *should* provide the user with a graphical overview of their past effort. There *should* be a page to show this information to the user.
 
-* **1.2.4.** The System *shall* supply its users with recommendation of resources.
+* **1.2.4.** The System *shall* determine and inform its users about topics they could be potentially interested.
     * **1.2.4.1.** The System Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
 
-* **1.2.5.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
+* **1.2.5.** The System *shall* supply its users with recommendation of resources.
+    * **1.2.5.1.** The System Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
 
-* **1.2.6.** The users *shall* be able to reliably record and edit some objectives they determine as a set of material-deadline pairs. 
+* **1.2.6.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
+
+* **1.2.7.** The users *shall* be able to reliably record and edit some objectives they determine as a set of material-deadline pairs. 
     
-* **1.2.7.** The users *should* be able to record topics they want to improve on, or break/develop a habit.
+* **1.2.8.** The users *should* be able to record topics they want to improve on, or break/develop a habit.
 
-* **1.2.8.** The users *shall* be able to work on their determined objectives as a group. 
-    * **1.2.8.2.** Users *should* be able to create groups under collective resources that can be only visible to users that are invited to this group.
+* **1.2.9.** The users *shall* be able to work on their determined objectives as a group. 
+    * **1.2.9.2.** Users *should* be able to create groups under collective resources that can be only visible to users that are invited to this group.
        
 
 ## 1.3. Social Interaction
