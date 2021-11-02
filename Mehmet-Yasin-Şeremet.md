@@ -57,7 +57,7 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
     ***Duration:*** 3 hours\
     ***Type:*** Meeting
-* Attended teak meetings
+* Attended team meetings
 
     ***Duration:*** 3 hours\
     ***Type:*** Meeting
@@ -69,5 +69,22 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 #### Assigned Issues
 * [Edit the sidebar](https://github.com/bounswe/2021SpringGroup11/issues/116)
 * [Upload the newer class diagram](https://github.com/bounswe/2021SpringGroup11/issues/114)
+
+### Week #3
+* Updated personal wiki
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Attended team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Analyzed feedbacks about diagrams and backend tools we've chosen
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Research&Meeting
+
+#### Assigned Issues
+
 
 
