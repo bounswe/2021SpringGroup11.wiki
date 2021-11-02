@@ -1,15 +1,12 @@
-_**Revision 1.2 - Status: Draft**_
+_**Revision 1.3 - Status: Draft**_
 
-This revision is made as the fulfillment of the improvement proposal [#85](https://github.com/bounswe/2021SpringGroup11/issues/85)
+This revision is made as the fulfillment of the 31.10.2021 meeting feedback notes.
 
 _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in accordance with [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
 
-**Questions:**
-* How should the users with admin privilages determined?
-* Chromium versions we should support
-* 1.3.5- Conditions for unban
-* Selman says collective path is feature creep and will risk finishing the implementation.
-
+Questions:
+** Argue admin privileges.
+** 1.2.5. Hazar thinks this is meaningless
 
 # Glossary
 
@@ -59,105 +56,76 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 # 1. Functional Requirements
 
 ## 1.1. Accounts
-* **1.1.1.** Access to the accounts *shall* be protected by passwords.
-    * **1.1.1.1.** Passwords *shall* be hashed before being stored and verified using a NIST-approved cryptographically secure hash function using a salt that depends on the exact user and a system-wide nonce acquired from a reliable entropy source.
-    * **1.1.1.2.** A certain number of trials of logging in giving a valid verified contact and some invalid
- passwords *should* require a re-verification of that verified contact.
-    * **1.1.1.3.** A certain number of trials of logging in giving a valid verified contact and some invalid
- passwords *should* require a means of challenge-response authentication.
 
+* **1.1.1.** User *shall* be able to register by providing a valid and verified e-mail address, username, and a strong password.
 
-* **1.1.2.** The System *shall* provide its users access to it by means of specialized accounts.
-    * **1.1.2.1.** User identifier while logging in to the account *shall* be at least one of the following kinds of verified contacts in addition to the password: verified contact e-mail address, verified contact mobile phone number, verified contact Google Account.
-    * **1.1.2.1.** At most one of each kind of verified contacts *shall* be associated with each User.
+* **1.1.2.** User *shall* be able to login by providing verified e-mail address, mobile phone number or a Google Account with its password.
+   * ** 1.1.2.1.** The system shall refuse 3 consecutive incorrect login attempts and requires user to re-verify its contact information
 
-* **1.1.3.** The users *shall* be able to create and delete their accounts and be able to gain access if they prove identity in case they forget their password. 
-    * **1.1.3.1.** This process *should* require challenge-response authentication.
-    * **1.1.3.2.** Proving identity *shall* be by proving accessibility of any one of the verified contacts associated with the user by the user.
-    * **1.1.3.3.** Proving accessibility to a verified contact by the user *shall* be by means of sending a secret message with a high entropy to that contact through a secure channel and expecting the user to supply the same message to the System.
+* **1.1.3.** The user *shall* be able to delete their accounts.
 
+* **1.1.4.** The user *shall* be able to reset its password via providing its e-mail address and via passing a challenge-response test such as "captcha" . In this case, system *should* send a mail for resetting password. In order to resetting happen, user should initiate resetting process from the e-mail that is specifically sent from the system. 
 
-* **1.1.4.** Some users *shall* have admin privilege.
-    * **1.1.4.1.** Verified contacts of users having admin privileges at the time of initialization of a certain version The System *shall* be hard-coded in the source code of The System.
-    * **1.1.4.2.** There *should* exist a means of renouncing admin privileges of users. If this exists, renouncement *shall* happen if and only if following a majority vote of other admins.
-    * **1.1.4.3.** There *should* exist a means of rewarding admin privileges for users. If this exists, rewarding *shall* happen if and only if following a majority vote of other admins.
+* **1.1.4.** System *shall* include admin privileged user whose privileges are as follows: 
+   * **1.1.4.1** An admin privileged user *should* be ban or permanently delete users
+   * **1.1.4.2** An admin privileged user *should* be remove comments, materials and resources.
+   * **1.1.4.3** An admin privileged user *should* be able to give admin privileges to a normal user while declaring it as another admin.
 
-* **1.1.5.** Every user *shall* be associated with a user identifier.
-    * **1.1.5.1.** A user identifier *shall* be determined by the user at the time of creation of the account.
-    * **1.1.5.2.** The user identifier *shall* be unique to the user.
-        * **1.1.5.2.1.** An user identifier associated with a deleted account, or an user identifier that is not associated with any account anymore for any reason *shall not* be made available for new accounts.
-    * **1.1.5.3.** It *should not* be possible to alter the user identifier associated with an account.
-
+* **1.1.5.** Every user *shall* have a unique and non-alterable username called user identifier which will *shall* be determined at the creation of the account.
+   * **1.1.5.1.** System *shall* not allow new accounts to use an user identifier associated with a deleted account, or that is not associated with any account anymore for any reason .
 
 ## 1.2. Self-Development
-* **1.2.1.** The Infrastructure *shall* reliably record any progress data supplied by the users grouped by materials and topics.
-    * **1.2.1.1.** The Interface *should* display at least one central statistic of this information grouped by materials and topics.
-    * **1.2.1.2.** The Interface *should* display progress data associated by a user to the users associated with that user.
 
-* **1.2.2.** The Interface *should* provide the user with a graphical overview of their past effort.
-    * **1.2.2.1.** There *should* be a page associated with each user that provides this information.
+* **1.2.1.** The System *shall* reliably record any progress data supplied by the users grouped by materials and topics.
+    * **1.2.1.1.** The System *should* display at least one central statistic of this information grouped by materials and topics.
+    * **1.2.1.2.** The System *should* display progress data associated by a user to the users associated with that user.
+
+* **1.2.2.** The System *should* provide the user with a graphical overview of their past effort. There *should* be a page to show this information to the user.
 
 * **1.2.3.** The System *shall* determine and inform its users about topics they could be potentially interested.
-    * **1.2.3.1.** The Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
+    * **1.2.3.1.** The System Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
 
 * **1.2.4.** The System *shall* supply its users with recommendation of resources.
-    * **1.2.4.1.** The Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
-
+    * **1.2.4.1.** The System Interface *shall* provide a page that the users can intentionally navigate to and see this information that may also contain other functionality.
 
 * **1.2.5.** The System *should* offer a means of reliably proving realized effort and any accomplishment of a user to any third party authorized by that user.
 
-
 * **1.2.6.** The users *shall* be able to reliably record and edit some objectives they determine as a set of material-deadline pairs. 
-    * **1.2.6.1.** The Interface *should* mark the resources allowing this functionality as a path resource and make it possible to discern from other types of resources.
-
-* **1.2.7.** The users *should* be able to reliably record topics they want to improve on, or break/develop a habit.
+    
+* **1.2.7.** The users *should* be able to record topics they want to improve on, or break/develop a habit.
 
 * **1.2.8.** The users *shall* be able to work on their determined objectives as a group. 
-    * **1.2.8.1.** The Interface *should* mark the resources allowing this functionality as a collective resource and make it possible to discern from other types of resources.
-    * **1.2.8.2.** Users *should* be able to create private instances of collective resources that can be only visible to users that are invited to this resource by other users.
-        * **1.2.8.2.1.** The interface *shall* define a means of inviting other users by user identifier to the users that    
-
-* **1.2.9.** Different classes of resources (collective resource, path resource, scheduled resource) *should not* have mutual exclusivity. A resource can be labelled with any subset of these classes (including none).
-
+    * **1.2.8.2.** Users *should* be able to create groups under collective resources that can be only visible to users that are invited to this group.
+       
 
 ## 1.3. Social Interaction
 
-* **1.3.1.** The users *should* be able to modify custom pages representing their accounts and those pages that ease their access to other functionalities, like a dashboard.
-
+* **1.3.1.** The users *should* have and be able to modify their profile pages.
 * **1.3.2.** The users *should* be able to share their accomplishments and preferred topics via other applications.
-    * **1.3.2.1.** If implemented, this *shall* include at least a short URL that can be shared on different platforms with use of the methods supplied by the operating system the user uses to connect to the Interface.
-
 
 * **1.3.3.** The users *should* be able to share their comments on specific topics or resources.
-    * **1.3.3.1.** A comment list is a list of comments which *shall* be displayed in an aligned fashion.
+    * **1.3.3.1.** Any comment *shall* display user identifier of the user that posted that comment
+         * **1.3.3.1.1.** If a user account is deleted, user identifier associated with a comment *shall* become "deleted user".
     * **1.3.3.2.** A comment *should* be able to have a comment list associated with it, which *should* have nested aligning with respect to the owning comment.
-    * **1.3.3.3.** Any comment *shall* have a timestamp showing creation time that *shall* be displayed by the Interface in the time zone and preferred format of the user's operating system.
-    * **1.3.3.4.** Any comment *shall* display user identifier of the user that posted that comment. 
-        * **1.3.3.4.1.** If a user account is deleted, user identifier associated with a comment *shall* become "deleted user".
-    * **1.3.3.5.** Any user *shall* have the option to delete any comment posted by that user.
-        *  **1.3.3.5.1.** If a comment is deleted by the posting user and there exists a nonempty comment list associated with it, then the Interface *shall* display the deleted parent comment as the message "deleted comment".
-    * **1.3.3.6.** A comment *should* have a ballot associated with it.
+ 
+    * **1.3.3.3.** Any user *shall* have the option to delete any comment posted by that user.
+        *  **1.3.3.3.1.** If a comment is deleted by the posting user and there exists a nonempty comment list associated with it, then the Interface *shall* display the deleted parent comment as the message "deleted comment".
+    * **1.3.3.4.** A comment *should* have a ballot associated with it which shows rate of the comment. Detailed ballot description is done at the glossary. 
 
 
-* **1.3.4.** The users *should* be able to search for other users.
-    * **1.3.4.1.** Searching users by the topics associated with the resources associated with the users *should* be possible.
-    * **1.3.4.2.** Searching users by user identifier *should* be possible.
+* **1.3.4.** The users *should* be able to search for other users via topics that is associated with them or via username.
 
-* **1.3.5.** Admins *shall* be able to ban other users.
-    * **1.3.5.1.** Banned users *shall* be restricted from logging in their accounts.
-        * **1.3.5.1.1.** In the case banned users try to access their accounts and are banned, The Interface *should* show a notification of banning following a successful attempt of authentication.
+* **1.3.5.** Users *shall* be able to mark any resource, topic or milestone as "in progress", "following" or "done".
+    * **1.3.5.1.** The system interface *shall* provide a means of marking and unmarking.
+    * **1.3.5.2.** The system interface *shall* display number of users marking each object.
+    * **1.3.5.3.** System *shall* denote an association with the user and marked object as any of the above 
 
-* **1.3.6.** Users *shall* be able to mark any resource, topic, role or milestone as "in progress", "following" or "done".
-    * **1.3.6.1.** The interface *shall* provide a means of marking and unmarking.
-    * **1.3.6.2.** The interface *shall* display number of users marking each object.
-    * **1.3.6.3.** A user having marked an object as any of the above *shall* denote an association with the user and those objects. 
-
-* **1.3.7.** There *should* be two ballots denoting "effort" and "rating" associated with every resource, topic, role or milestone. 
+* **1.3.7.** System *should* include two ballots denoting "effort" and "rating" associated with every resource, topic, role or milestone. 
 
 
 ## 1.4. User Experience
 
-* **1.4.1.** The interface *should* give its users notification messages through standard interfaces defined for each interface type.
+* **1.4.1.** The System interface *should* give its users notification messages.
     * **1.4.1.1.** If implemented, those notifications *shall* be given for scheduled resource milestones reminding the deadlines. 
 
 * **1.4.2.** The users *should* be able to customize the way the notifications are sent. 
@@ -165,9 +133,7 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 * **1.4.3.** The users *should* be able to search data assigned to topics using strings.
 
 * **1.4.4.** The users *should* be able to access other users' profiles.
-    * **1.4.4.1.** The Interface *should* display user's associations with topics, resources, milestones and roles including the type of association in the profile.
-
-* **1.4.5.** The interface *should* be designed in accordance with the visual principles outlined in MIL-STD 1472H standard for human engineering.
+    * **1.4.4.1.** The System Interface *should* display user's associations with topics, resources, milestones and roles including the type of association in the profile.
 
 
 # 2. Non-Functional Requirements
@@ -213,3 +179,4 @@ _Notice:_ Keywords "should", "shall", "should not", "shall not" are used in acco
 
 * **2.4.2.** Application layer protocol used by The System *shall* be restricted to HTTPS.
 
+ * **2.4.3** Passwords *shall* be hashed before being stored and verified using a NIST-approved cryptographically secure hash function using a salt that depends on the exact user and a system-wide nonce acquired from a reliable entropy source.
