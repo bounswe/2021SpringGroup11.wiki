@@ -17,9 +17,10 @@
 * Attended Meetings: LAB(12.1), Weekly Meeting (12.2), Customer Meeting (12.3)
 * Sequence diagrams were updated with Bekir (First 4 of them -> Bekir, Last 4 of them -> Meltem)
 * The diagrams designed by Bekir were reviewed and feedbacks were given.
-* The last versions of the sequence diagrams were uploaded to the Github: https://github.com/bounswe/2021SpringGroup11/wiki/Sequence-Diagram
+* The last versions of the sequence diagrams were uploaded to Github: https://github.com/bounswe/2021SpringGroup11/wiki/Sequence-Diagram
 * Web Login of the app was designed using Figma.
 <img width="556" alt="web-login" src="https://user-images.githubusercontent.com/44238703/139826488-9f97e70c-1561-41ba-abb6-747930565b46.png">
+
 * Web profile page design has started but has not been completed yet.
 * Group photo was added to our Wiki main page and meeting template.
 
