@@ -1,5 +1,7 @@
 # Renaissance
 
+<img src="https://user-images.githubusercontent.com/44238703/139859920-d82ef60d-d4cd-44c0-a917-25e3b7a2d9ba.png" width="350" height="200" align="top">
+
 ### Scope
 This repository is going to host the team project of CmpE451 Fall 2021 at Boğaziçi University. 
 
