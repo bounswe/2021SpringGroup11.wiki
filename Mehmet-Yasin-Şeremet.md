@@ -40,6 +40,34 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Add Meeting Notes 10.2](https://github.com/bounswe/2021SpringGroup11/issues/96)
 * [Revision for Designs](https://github.com/bounswe/2021SpringGroup11/issues/101)
 
+### Week #2
+* Updated personal wiki
 
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* A small update on group wiki sidebar
+
+    ***Duration:*** 15 minutes\
+    ***Type:*** Documentation
+* Research about the potential frameworks and databases we will use
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Research
+* Attended class diagram revision and backend meeting
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Attended teak meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Uploaded the newer version of the class diagram
+
+    ***Duration:*** 15 minutes\
+    ***Type:*** Documentation
+
+#### Assigned Issues
+* [Edit the sidebar](https://github.com/bounswe/2021SpringGroup11/issues/116)
+* [Upload the newer class diagram](https://github.com/bounswe/2021SpringGroup11/issues/114)
 
 
