@@ -64,7 +64,8 @@ Questions:
 
 * **1.1.3.** The user *shall* be able to delete their accounts.
 
-* **1.1.4.** The user *shall* be able to reset its password via providing its e-mail address and via passing a challenge-response test such as "captcha" . In this case, system *should* send a mail for resetting password. In order to resetting happen, user should initiate resetting process from the e-mail that is specifically sent from the system. 
+* **1.1.4.** The user *shall* be able to reset its password via providing its e-mail address and via passing a challenge-response test such as "captcha" .
+    * **1.1.4.1.** In this case, System *should* send a mail for resetting password. In order to resetting happen, user should initiate resetting process from the e-mail that is specifically sent from the system. 
 
 * **1.1.4.** System *shall* include admin privileged user whose privileges are as follows: 
    * **1.1.4.1** An admin privileged user *should* be ban or permanently delete users
