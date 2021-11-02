@@ -1,4 +1,4 @@
-_**Revision 1.3 - Status: Draft**_
+_**Revision 1.4 - Status: Draft**_
 
 This revision is made as the fulfillment of the 31.10.2021 meeting feedback notes.
 
@@ -59,21 +59,20 @@ Questions:
 
 * **1.1.1.** User *shall* be able to register by providing a valid and verified e-mail address, username, and a strong password.
 
-* **1.1.2.** User *shall* be able to login by providing verified e-mail address, mobile phone number or a Google Account with its password.
-   * ** 1.1.2.1.** The system shall refuse 3 consecutive incorrect login attempts and requires user to re-verify its contact information
+* **1.1.2.** User *shall* be able to login by providing verified e-mail address.
 
 * **1.1.3.** The user *shall* be able to delete their accounts.
 
 * **1.1.4.** The user *shall* be able to reset its password via providing its e-mail address and via passing a challenge-response test such as "captcha" .
-    * **1.1.4.1.** In this case, System *should* send a mail for resetting password. In order to resetting happen, user should initiate resetting process from the e-mail that is specifically sent from the system. 
+    * **1.1.4.1.** In this case, System *should* send a mail for resetting password. In order for resetting to happen, user should initiate resetting process from the e-mail that is specifically sent from the system. 
 
-* **1.1.4.** System *shall* include admin privileged user whose privileges are as follows: 
-   * **1.1.4.1** An admin privileged user *should* be ban or permanently delete users
-   * **1.1.4.2** An admin privileged user *should* be remove comments, materials and resources.
-   * **1.1.4.3** An admin privileged user *should* be able to give admin privileges to a normal user while declaring it as another admin.
+* **1.1.5.** System *shall* include admin privileged user whose privileges are as follows: 
+   * **1.1.5.1** An admin privileged user *should* be ban or permanently delete users
+   * **1.1.5.2** An admin privileged user *should* be remove comments, materials and resources.
+   * **1.1.5.3** An admin privileged user *should* be able to give admin privileges to a normal user while declaring it as another admin.
 
-* **1.1.5.** Every user *shall* have a unique and non-alterable username called user identifier which will *shall* be determined at the creation of the account.
-   * **1.1.5.1.** System *shall* not allow new accounts to use an user identifier associated with a deleted account, or that is not associated with any account anymore for any reason .
+* **1.1.6.** Every user *shall* have a unique and non-alterable username called user identifier which will *shall* be determined at the creation of the account.
+   * **1.1.6.1.** System *shall* not allow new accounts to use an user identifier associated with a deleted account, or that is not associated with any account anymore for any reason .
 
 ## 1.2. Self-Development
 
@@ -101,7 +100,7 @@ Questions:
 
 ## 1.3. Social Interaction
 
-* **1.3.1.** The users *should* have and be able to modify their profile pages.
+* **1.3.1.** The users *should* have profile pages, and be able to modify their profiles.
 * **1.3.2.** The users *should* be able to share their accomplishments and preferred topics via other applications.
 
 * **1.3.3.** The users *should* be able to share their comments on specific topics or resources.
@@ -121,7 +120,7 @@ Questions:
     * **1.3.5.2.** The system interface *shall* display number of users marking each object.
     * **1.3.5.3.** System *shall* denote an association with the user and marked object as any of the above 
 
-* **1.3.7.** System *should* include two ballots denoting "effort" and "rating" associated with every resource, topic, role or milestone. 
+* **1.3.7.** System *should* include two ballots denoting "effort" and "rating" associated with every resource. 
 
 
 ## 1.4. User Experience
@@ -134,7 +133,7 @@ Questions:
 * **1.4.3.** The users *should* be able to search data assigned to topics using strings.
 
 * **1.4.4.** The users *should* be able to access other users' profiles.
-    * **1.4.4.1.** The System Interface *should* display user's associations with topics, resources, milestones and roles including the type of association in the profile.
+    * **1.4.4.1.** The System Interface *should* display user's associations with topics, resources and milestones in the profile.
 
 
 # 2. Non-Functional Requirements
