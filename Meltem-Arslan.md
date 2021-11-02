@@ -23,6 +23,7 @@
 
 * Web profile page design has started but has not been completed yet.
 * Group photo was added to our Wiki main page and meeting template.
+* Mockups were also updated but could not be uploaded on time (just the images of the first 3 scenarios could be updated), remainings can be found here: https://app.diagrams.net/#G1BF1Rid5fYp1wd4JRFrzxturB4VIenwxE
 
 ### Week 2 (19.10.2021 - 26.10.2021)
 
