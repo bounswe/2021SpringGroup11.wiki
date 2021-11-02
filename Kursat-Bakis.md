@@ -44,3 +44,20 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Duration: 1 hour\
 > Type of work: Meeting
 
+### Week 3 (26.10.2021 - 01.11.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Watch Flutter tutorials\
+> Duration: -\
+> Type of work: Learning
+
+> Task: Design Login, Register and Profile pages on Figma\
+> Duration: 6 hours\
+> Type of work: Designing
+
+> Task: Implementing login and register pages on Flutter \
+> Duration: 5 hours\
+> Type of work: Implementation
