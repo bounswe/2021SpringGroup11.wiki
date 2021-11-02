@@ -25,25 +25,25 @@
 # Actions & Mockups
 
 1. Yolanda opens his app and home page appears (Figure 1). She wants to create a new resource to share her mouse shaped cake recipe.
-![webd-1](https://user-images.githubusercontent.com/56507424/117551789-9d6d7280-b050-11eb-997d-27a84526d65d.png)
+![webd-1](https://user-images.githubusercontent.com/44238703/139843703-ce45c9e7-b734-43c2-915d-37f7bdffc12e.png)
 ![andd-1](https://user-images.githubusercontent.com/56507424/117551883-0523bd80-b051-11eb-96f5-709e30bb9a72.png)
 
 2. She goes to explore page. (Figure 2) Then she clicks on the "Create" button. 
-![webd-2](https://user-images.githubusercontent.com/56507424/117551803-b118d900-b050-11eb-9b73-169d6132b3ab.png)
+![webd-2](https://user-images.githubusercontent.com/44238703/139843732-ee3d9fbf-0278-4547-9bfb-12386fbaf8e1.png)
 ![andd-2](https://user-images.githubusercontent.com/56507424/117551893-17056080-b051-11eb-98c7-b0469f07e7cf.png)
 
 3. Edit page appears. (Figure 3)
-![webd-3](https://user-images.githubusercontent.com/56507424/117551818-c0982200-b050-11eb-9fb8-3d8c2a4ba989.png)
+![webd-3](https://user-images.githubusercontent.com/44238703/139843758-da558db4-de23-42c7-b40e-baff3991006b.png)
 ![andd-3](https://user-images.githubusercontent.com/56507424/117551904-297f9a00-b051-11eb-99a8-4489c10e5e8e.png)
 
 4. She names the resource , adds tags and description. Then she clicks on to the "Add Milestone" button. (Figure -4)
-![webd-4](https://user-images.githubusercontent.com/56507424/117551834-d86fa600-b050-11eb-9737-43a0f7fade9e.png)
+![webd-4](https://user-images.githubusercontent.com/44238703/139843782-d95c5602-9149-4cc5-ba14-3a57caa832d4.png)
 ![andd-4](https://user-images.githubusercontent.com/56507424/117551924-3c926a00-b051-11eb-9ea7-6a042d2b0562.png)
 
 5. She adds the new milestone, sets it recurring type and clicks done. (Figure-5)
-![webd-5](https://user-images.githubusercontent.com/56507424/117551844-e58c9500-b050-11eb-8c9c-f52dbde5fa89.png)
+![webd-5](https://user-images.githubusercontent.com/44238703/139843807-e999aaeb-8fbc-4fea-b950-ed55b20eb910.png)
 ![andd-5](https://user-images.githubusercontent.com/56507424/117551945-516efd80-b051-11eb-9359-87717fc63aa9.png)
 
 6. Final resource page is as shown below.
-![webd-6](https://user-images.githubusercontent.com/56507424/117551861-f63d0b00-b050-11eb-822c-42a127293a58.png)
+![webd-6](https://user-images.githubusercontent.com/44238703/139844071-86d4ffc2-9dad-4c04-b16f-ba452d114126.png)
 ![andd-6](https://user-images.githubusercontent.com/56507424/117551956-60ee4680-b051-11eb-9b81-8b50ce98033a.png)
