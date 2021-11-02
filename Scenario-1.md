@@ -38,12 +38,12 @@
 
 2. He goes to the Explore tab to see which topics the app suggests him. There are some options according to his past interests.
 <img src="https://user-images.githubusercontent.com/44238703/138861494-1ee76dc4-8300-4dbd-a817-ee50796747bd.png" width="300">
-<img src="https://user-images.githubusercontent.com/44238703/138861426-c3e30eb1-2b10-4ef2-a536-c8f1cdb48dec.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138861426-c3e30eb1-2b10-4ef2-a536-c8f1cdb48dec.png" width="800" height="550" align="top">
 
 3. He clicks the second topic to view the related page including discussion part and various materials of this topic and follows it.
 <img src="https://user-images.githubusercontent.com/44238703/138862488-2928e21f-7547-4954-a44d-4b22a92e646c.png" width="300">
-<img src="https://user-images.githubusercontent.com/44238703/138862637-9a9ef1fa-bb3c-438a-9446-bb4ff2a1d6eb.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138862637-9a9ef1fa-bb3c-438a-9446-bb4ff2a1d6eb.png" width="800" height="550" align="top">
 
 4. After he finishes his job in the Explore tab, he goes to the Settings tab. He turns on his notifications of the topics he follows with the curiosity of starting following a new topic before quitting the app.
 <img src="https://user-images.githubusercontent.com/44238703/138862466-10a4f477-0204-467e-b5f5-72fd774b7146.png" width="300">
-<img src="https://user-images.githubusercontent.com/44238703/138862661-659ab298-33ab-40bc-8379-90e85258e26b.png" width="800" height="550" align="top>
+<img src="https://user-images.githubusercontent.com/44238703/138862661-659ab298-33ab-40bc-8379-90e85258e26b.png" width="800" height="550" align="top">
