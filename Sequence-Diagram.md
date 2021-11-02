@@ -1,24 +1,24 @@
 **Sign Up**
-![UML - SignUp](https://user-images.githubusercontent.com/44111838/117571189-1b279180-b0d6-11eb-8a17-99992c3ef4b8.png)
+![UML - SignUp](https://user-images.githubusercontent.com/44238703/139823608-bb2c1b41-ff03-47cc-8e13-fcadcca85f4d.png)
 
 **Search**
-![ UML - Search](https://user-images.githubusercontent.com/56435823/117569948-b61d6d00-b0d0-11eb-93cf-bc29bfe48dbc.png)
+![ UML - Search](https://user-images.githubusercontent.com/44238703/139824028-9869507d-3909-4e5b-be9d-3cfc92294330.png)
 
 **Upvote/Downvote**
-![UML - upvote_downvote](https://user-images.githubusercontent.com/56367024/116594095-84ffa880-a92a-11eb-8a1e-baaa318894d9.png)
+![UML - upvote_downvote](https://user-images.githubusercontent.com/44238703/139823586-ff0d832e-1710-4290-b54c-92a8021124f2.png)
 
 **Post a Comment**
-![UML - post comment](https://user-images.githubusercontent.com/56564666/116268959-75475f00-a786-11eb-9746-9d46d07571b1.png)
+![UML - post comment](https://user-images.githubusercontent.com/44238703/139823603-a9e943f7-b04f-491a-9ba7-bc43a723c047.png)
 
 **Edit Resource**
-![UML - edit resource](https://user-images.githubusercontent.com/56507424/116604246-8931c300-a936-11eb-8752-3ca0a02e3672.png)
+![UML - edit resource](https://user-images.githubusercontent.com/44238703/139823904-89ff0065-eeb8-493b-8175-05fcbbee92ef.png)
 
 **Edit Comment**
-![UML - edit comment](https://user-images.githubusercontent.com/44745432/116747295-56ef9680-aa06-11eb-93eb-8803e7029a66.png)
+![UML - edit comment](https://user-images.githubusercontent.com/44238703/139823592-1b41ae8a-50ba-4d2d-9026-408e433fe51e.png)
 
 **Follow/Unfollow Topic**
-![UML - follow/unfollow topic](https://user-images.githubusercontent.com/57532428/116751117-3aeef380-aa0c-11eb-8a9a-756cd78e1ed8.png)
+![UML - follow/unfollow topic](https://user-images.githubusercontent.com/44238703/139823965-43cb9f67-8c12-49d8-92a0-bc69648fb560.png)
 
 **Edit Profile**
 
-![image](https://user-images.githubusercontent.com/47902320/117579236-b3d00880-b0fa-11eb-9612-bb7882ab80c0.png)
+![image](https://user-images.githubusercontent.com/44238703/139823596-deb4e4f5-761a-440b-a48b-0559e3c2605b.png)
