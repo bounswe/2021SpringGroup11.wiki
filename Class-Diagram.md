@@ -1,1 +1,1 @@
-![UML - class diagram](https://user-images.githubusercontent.com/56367024/138865364-d0343490-3cc9-47a0-9e90-d39ed8f8f33e.png)
+![UML - class diagram](https://user-images.githubusercontent.com/56367024/140607382-de1655ab-09a4-489c-bbbf-751606e0a827.png)
