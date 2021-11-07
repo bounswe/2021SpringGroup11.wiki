@@ -51,6 +51,7 @@
 
 - [Meeting 11.BE.1 - 23.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)
 - [Meeting 13.BE.1 - 5.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.BE.1)
+- [Meeting 13.BE.2 - 7.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.BE.2---7.11.2021)
 </details>
 
 
