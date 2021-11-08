@@ -68,8 +68,18 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 1 hour\
 > Type of work: Meeting, Documentation
 
+
+> Task: All Documentation Material Review\
+> Duration: 1 hour\
+> Type of work: Review, Documentation
+
 ### Week #4 (02.11.2021 - 09.11.2021)  
 ##### Efforts  
+
+> Task: Wiki Page/ Weekly Effort Updates [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/100)\
+> Duration: 1 hour\
+> Type of work: Documentation
+
 
 > Task: Attending lab meeting, get feedback from customer [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB))\
 > Duration: 2 hours\
@@ -82,6 +92,4 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Task: Flutter enviroment is set up.\
 > Duration: 1 hour\
 > Type of work: Implementation
-
-
 
