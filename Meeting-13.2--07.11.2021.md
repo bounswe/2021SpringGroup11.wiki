@@ -11,10 +11,8 @@
 - [x] Emin Deniz
 - [x] Eren Altunoğlu
 - [x] Fikri Cem Yılmaz
-- [] Hazar Çakır
 - [x] Kürşat Bakış
 - [x] Mehmet Yasin Şeremet
-- [] Meltem Arslan
 - [x] Selman Berk Özkurt
 
 ## Description
@@ -45,7 +43,7 @@
 
 ### Date : 2021-11-09 15:00-17:00 GMT+3
 
-### Platform : Zoom
+### Platform : Lab Zoom 
 
 
 
