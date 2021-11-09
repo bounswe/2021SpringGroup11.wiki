@@ -44,6 +44,7 @@
 <summary> Frontend Team Meetings </summary>
 
 - [Meeting 10.frontend.1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1)
+- [Meeting 10.frontend.2 - 06.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2)
 
 </details>
 
