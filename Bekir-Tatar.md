@@ -7,6 +7,49 @@ Hi, I'm Bekir. I am a third-year student in Computer Engineering at Boğaziçi U
 * bekirr.tatar@gmail.com
 
 ## CMPE451 Weekly Personal Effort
+
+### Week 4 (02.10.2021 - 09.10.2021)
+##### Efforts
+> Task: Attending meetings. Lab meeting, Weekly meeting and Frontend Meeting\
+> Duration: 6 hours\
+> Type of work: Meeting
+
+> Task: Start the implementation of the sign-up page\
+> Duration: 1 hour\
+> Type of work: implementation 
+
+> Task: Initialize the routings of our React project \
+> Duration: 30 minutes\
+> Type of work: Implementation
+
+> Task: Reorganize the template and filesystem of our project \
+> Duration: 30 minutes\
+> Type of work: Implementation
+
+> Task: Introduce and implement the initial Redux and Saga to the React project \
+> Duration: 30 minutes\
+> Type of work: Implementation
+
+##### Issues
+- [Implement the Login Page](https://github.com/bounswe/2021SpringGroup11/issues/146)
+- [Initialization of Redux and Routes](https://github.com/bounswe/2021SpringGroup11/issues/127)
+
+### Week 3 (26.10.2021 - 02.10.2021)
+##### Efforts
+> Task: Attending meetings. Lab meeting, Weekly meeting and Customer Meeting\
+> Duration: 5 hours\
+> Type of work: Meeting
+
+> Task: Design the sign-up page\
+> Duration: 1 hour\
+> Type of work: Design
+
+> Task: Review and update the sequence diagrams with Meltem according to customer feedbacks \
+> Duration: 2 hour\
+> Type of work: Design, Meeting, Documentation
+##### Issues
+- [Update Sequence Diagrams](https://github.com/bounswe/2021SpringGroup11/issues/121)
+
 ### Week 2 (19.10.2021 - 26.10.2021)
 ##### Efforts
 > Task: Attending lab meeting, get feedback from customer\
