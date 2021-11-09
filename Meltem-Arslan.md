@@ -18,7 +18,7 @@
 * VsCode was reinstalled, Git was updated.
 * The homepage design of the application has begun using Figma.
 * Meeting notes of the frontend were added to the wiki: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2
-* First to parts of the course: https://fullstackopen.com/en/#course-contents were completed.  
+* First 2 parts of the course: https://fullstackopen.com/en/#course-contents were completed.  
 
 ### Week 3 (26.10.2021 - 02.11.2021)
 
