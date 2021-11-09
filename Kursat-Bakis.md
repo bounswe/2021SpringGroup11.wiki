@@ -61,3 +61,18 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Task: Implementing login and register pages on Flutter \
 > Duration: 5 hours\
 > Type of work: Implementation
+
+### Week 4 (02.11.2021 - 08.11.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Sunday meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Implemented RestApi infrastructure, tab bar page, User model on Flutter \
+> Duration: 4 hours\
+> Type of work: Implementation
+
