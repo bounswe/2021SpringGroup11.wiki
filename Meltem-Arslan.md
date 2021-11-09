@@ -12,6 +12,14 @@
 
 ## CMPE451 Weekly Personal Effort
 
+### Week 4 (02.11.2021 - 09.11.2021)
+
+* Attended Meetings: LAB(13.1), Frontend Meeting (https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2)
+* VsCode was reinstalled, Git was updated.
+* The homepage design of the application has begun using Figma.
+* Meeting notes of the frontend were added to the wiki: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2
+* First to parts of the course: https://fullstackopen.com/en/#course-contents were completed.  
+
 ### Week 3 (26.10.2021 - 02.11.2021)
 
 * Attended Meetings: LAB(12.1), Weekly Meeting (12.2), Customer Meeting (12.3)
