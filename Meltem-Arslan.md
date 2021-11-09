@@ -19,6 +19,13 @@
 * The homepage design of the application has begun using Figma.
 * Meeting notes of the frontend were added to the wiki: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2
 * First 2 parts of the course: https://fullstackopen.com/en/#course-contents were completed.  
+* Related (open) issues: 
+
+> https://github.com/bounswe/2021SpringGroup11/issues/148
+
+> https://github.com/bounswe/2021SpringGroup11/issues/147
+
+> https://github.com/bounswe/2021SpringGroup11/issues/151
 
 ### Week 3 (26.10.2021 - 02.11.2021)
 
@@ -32,6 +39,11 @@
 * Web profile page design has started but has not been completed yet.
 * Group photo was added to our Wiki main page and meeting template.
 * Mockups were also updated but could not be uploaded on time (just the images of the first 3 scenarios could be updated), remainings can be found here: https://app.diagrams.net/#G1BF1Rid5fYp1wd4JRFrzxturB4VIenwxE
+* Related issues:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/111
+
+> https://github.com/bounswe/2021SpringGroup11/issues/121
 
 ### Week 2 (19.10.2021 - 26.10.2021)
 
@@ -39,6 +51,15 @@
 * Mock-ups were updated.
 * The last version of the requirements was reviewed.
 * Design tool was decided and studied with the design group.
+* Related issues:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/95
+
+> https://github.com/bounswe/2021SpringGroup11/issues/112
+
+> https://github.com/bounswe/2021SpringGroup11/issues/103
+
+
 
 
 ### Week 1 (12.10.2021 - 19.10.2021)
@@ -49,4 +70,11 @@
 * Wiki page was updated with the names of newcomers and my personal wiki page. (The names and wiki pages of the former members were deleted.)
 * Meeting notes were added to the group wiki page (Meeting 10.1 - 12.10.2021 (LAB))
 * Changes in the mock-ups were explained in the group meeting which was held on 17.10.2021 (Meeting 10.3 - 17.10.2021). The notes of the meeting were added to the wiki page.
+* Related issues:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/88
+
+> https://github.com/bounswe/2021SpringGroup11/issues/90
+
+> https://github.com/bounswe/2021SpringGroup11/issues/122
 
