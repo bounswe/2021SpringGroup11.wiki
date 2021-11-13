@@ -119,9 +119,17 @@ JWT in `auth` section of the header required. See "Login" for details.
 
 
 ### Response Data Fields
-* `firstname`: First name of the user to be displayed.
-* `lastname`: Surname of the user to be displayed.
-* `isDeleted`: Boolean. Equivalent to using "Delete" endpoint.
+* `username`: Username of the user.
+* `email`: Email of the user.
+* `firstname`: First name of the user.
+* `lastname`: Surname of the user.
+* `isAdmin`: Boolean. Admin status of the user.
+* `isBanned`: Boolean. Ban status of the user.
+* `createdAt`: Create date of the user profile.
+* `updatedAt`: Update date of the user profile.
+* `lastLogin`: Last login date of the user profile.
+* `finishedResourceCount`: Count of finished resources by the user.
+* `isVerified`: Boolean. Profile verification status.
 * `bio`: Text to be displayed in the user's profile page.
 * `photo`: BASE64-encoded image file of the profile picture.
 
@@ -136,11 +144,28 @@ Users can access the endpoint for only their `username`s in the JWT token.
 ### Example
 **Request:**
 ```
-
+{
+    "lastname": "Seremet",
+    "bio": "I'm a computer engineering student."
+}
 ```
 **Response:**
 ```
-
+{
+    "username": "YasinDeneme1",
+    "email": "yasindeneme1@gmail.com",
+    "firstname": "yasin",
+    "lastname": "Seremet",
+    "isAdmin": false,
+    "isBanned": false,
+    "createdAt": 1636189688,
+    "updatedAt": 1636189688,
+    "lastLogin": 1636833653,
+    "finishedResourceCount": 0,
+    "isVerified": false,
+    "bio": "I'm a computer engineering student.",
+    "rememberMe": true
+}
 ```
 
 
