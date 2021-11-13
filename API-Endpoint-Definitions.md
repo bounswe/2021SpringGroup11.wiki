@@ -95,13 +95,13 @@ JWT in `auth` section of the header required. See "Login" for details.
 **Request:**
 ```
 {
-		"username": "Eren"
+    "username": "Eren"
 }
 ```
 **Response:**
 ```
 {
-		"detail": "EMAIL_SENT"
+    "detail": "EMAIL_SENT"
 }
 ```
 
