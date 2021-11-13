@@ -34,14 +34,14 @@
 ## Action Items 
 
 * New updates on #125 subissues:
-    * User registration and update endpoints will include a profile photo as a BASE64-encoded image file. #137
-    * An endpoint for profile details will be implemented. #138
-    * Deleted users' information will be kept in the database because their content will remain and will be labelled as belonging to a deleted user. #139
-    * Search user endpoint will be created.#135
-    * Forgot password endpoint will be implemented.#140
-* API endpoint definitions will be written in [this page](https://github.com/bounswe/2021SpringGroup11/wiki/API-Endpoint-Definitions). #141
-* Other implementation tasks remain the same.
-* Password hash function may be changed to a newer one #144
+    * User registration and update endpoints will include a profile photo as a BASE64-encoded image file. #137 Deadline 15.11.2021
+    * An endpoint for profile details will be implemented. #138 Deadline 15.11.2021
+    * Deleted users' information will be kept in the database because their content will remain and will be labelled as belonging to a deleted user. #139 Deadline 15.11.2021
+    * Search user endpoint will be created.#135 Deadline 15.11.2021
+    * Forgot password endpoint will be implemented.#140 Deadline 15.11.2021
+* API endpoint definitions will be written in [this page](https://github.com/bounswe/2021SpringGroup11/wiki/API-Endpoint-Definitions). #141 Deadline 15.11.2021
+* Other implementation tasks remain the same. Deadline 15.11.2021
+* Password hash function may be changed to a newer one #144 Deadline 15.11.2021
 
 ## Additional Notes
 
