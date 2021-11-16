@@ -14,10 +14,10 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: I attended to the lab meeting. The theoretical part of the lecture is coming to an end. The focus is shifted to the coding and implementation [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB))\
 > Duration: 2 hours of Meeting
 
-> Task: The design for the mobil main page is done by me in Figma. The final version of the main page design is decided for the first milestone.
+> Task: The design for the mobil main page is done by me in Figma. The final version of the main page design is decided for the first milestone.\
 > Duration: 2 hours
 
-> Task: Flutter is studied further. A lecture is done on the Youtube. [The Course](https://youtu.be/x0uinJvhNxI)
+> Task: Flutter is studied further. A lecture is done on the Youtube. [The Course](https://youtu.be/x0uinJvhNxI)\
 > Duration: 5.5 hours
 
 
@@ -32,26 +32,27 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: Attending Customer meeting on 31.10.2021. The direction of the project has changed a lot because of this meeting. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021)\
 > Duration: 2 hours of Meeting
 
-> Task: Installing the coding environment for android development. Flutter-Doctor and Android Studio is installed and an Android Emulator is set for the development. Moreover, I studied flutter for the development.
+> Task: Installing the coding environment for android development. Flutter-Doctor and Android Studio is installed and an Android Emulator is set for the development. Moreover, I studied flutter for the development.\
 > Duration: 4 Hours at least
 
-> Task: The requirements are updated and simplified a lot with the help of Kürşat. A lot of problems were pointed out by the Suzan Hoca. All the flaws about language got ridden of. 
+> Task: The requirements are updated and simplified a lot with the help of Kürşat. A lot of problems were pointed out by the Suzan Hoca. All the flaws about language got ridden of.\
 > Duration: 2.5 hours of work
 
-> Task: The design for the mobil login and register page is decided and started to planned by Kürşat and me. We selected to implement a design within a circular concept.
+> Task: The design for the mobil login and register page is decided and started to planned by Kürşat and me. We selected to implement a design within a circular concept.\
+> Duration: 2 hours
 
 ### Week #2 (19.10.2021 - 26.10.2021)  
 
-> Task: Attended to the lab meeting. Feedbacks did taken from the customer. I was responsible to take the meeting notes. 
+> Task: Attended to the lab meeting. Feedbacks did taken from the customer. I was responsible to take the meeting notes.\ 
 > Duration: 2 hours\
 
-> Task: Upload of the meeting notes. The new introduced structure is followed. [Related Issue](#109)
+> Task: Upload of the meeting notes. The new introduced structure is followed. [Related Issue](#109)\
 > Duration: 1 hour
 
 > Task: I attended to the first android meeting. The technology is decided and group started to learn flutter. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)\
 > Duration: 1 hour Meeting
 
-> Task: Attending design team meeting on 24.10.2021. The general design technology is decided and the color palette is discussed in the meeting. Every member will learn to use Figma. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.design.1)
+> Task: Attending design team meeting on 24.10.2021. The general design technology is decided and the color palette is discussed in the meeting. Every member will learn to use Figma. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.design.1)\
 > Duration : 1 hour Meeting
 
 > Task: Attending team meeting on 24.10.2021. The feedbacks are taken from the other sub groups. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)\
@@ -78,6 +79,6 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: End of the week meeting is set. In this meeting, updates is reviewed by all the group member. I present our updated on requirements to the group. It is decided to update further the requirements[Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3)\ [Related Issue](#103)
 > Duration: 2 hours
 
-> Task: I updated the requirements corresponding to the feedbacks from the meeting.
+> Task: I updated the requirements corresponding to the feedbacks from the meeting.\
 > Duration: 1 hours
 
