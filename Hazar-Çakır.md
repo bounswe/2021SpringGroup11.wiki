@@ -8,6 +8,25 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 ## Weekly Efforts
 
+### Week #3 (26.10.2021 - 02.11.2021)  
+ 
+> Task: I attended to the lab meeting, got feedback from customer. It is decided to set a meeting in the week to take feedback from the customer. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.1---26.10.2021-(LAB))\
+> Duration: 2 hours of Meeting
+
+> Task: Attending team meeting on 29.10.2021. I got the responsibility to update requirements one more time with Kürşat [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.2---29.10.2021)\
+> Duration: 1 hour Meeting
+
+> Task: Attending Customer meeting on 31.10.2021. The direction of the project has changed a lot because of this meeting. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021)\
+> Duration: 2 hours of Meeting
+
+> Task: Installing the coding environment for android development. Flutter-Doctor and Android Studio is installed and an Android Emulator is set for the development. Moreover, I studied flutter for the development.
+> Duration: 4 Hours at least
+
+> Task: The requirements are updated and simplified a lot with the help of Kürşat. A lot of problems were pointed out by the Suzan Hoca. All the flaws about language got ridden of. 
+> Duration: 2.5 hours of work
+
+> Task: The design for the mobil login and register page is decided and started to planned by Kürşat and me. We selected to implement a design within a circular concept.
+
 ### Week #2 (19.10.2021 - 26.10.2021)  
 
 > Task: Attended to the lab meeting. Feedbacks did taken from the customer. I was responsible to take the meeting notes. 
