@@ -56,8 +56,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Duration : 1 hour Meeting
 
 > Task: Attending team meeting on 24.10.2021. The feedbacks are taken from the other sub groups. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)\
-> Duration: 1 hour\
-> Type of work: Meeting
+> Duration: 1 hour of Meeting
 
 > Task: Class diagrams are revised and updated regarding to the feedbacks. The revision is done in the backend group meeting. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1)\
 > Duration: 2 hours Meeting
@@ -76,7 +75,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 > Task: I added my personal wiki page to the github. The required information is put in the link and the last years formation is followed. [Related Issue](#102)
 
-> Task: End of the week meeting is set. In this meeting, updates is reviewed by all the group member. I present our updated on requirements to the group. It is decided to update further the requirements[Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3)\ [Related Issue](#103)
+> Task: End of the week meeting is set. In this meeting, updates is reviewed by all the group member. I present our updated on requirements to the group. It is decided to update further the requirements[Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3) and [Related Issue](#103)\
 > Duration: 2 hours
 
 > Task: I updated the requirements corresponding to the feedbacks from the meeting.\
