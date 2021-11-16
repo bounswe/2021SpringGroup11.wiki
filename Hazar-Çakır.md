@@ -8,6 +8,19 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 ## Weekly Efforts
 
+
+### Week #4 (02.11.2021 - 09.11.2021)  
+
+> Task: I attended to the lab meeting. The theoretical part of the lecture is coming to an end. The focus is shifted to the coding and implementation [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB))\
+> Duration: 2 hours of Meeting
+
+> Task: The design for the mobil main page is done by me in Figma. The final version of the main page design is decided for the first milestone.
+> Duration: 2 hours
+
+> Task: Flutter is studied further. A lecture is done on the Youtube. [The Course](https://youtu.be/x0uinJvhNxI)
+> Duration: 5.5 hours
+
+
 ### Week #3 (26.10.2021 - 02.11.2021)  
  
 > Task: I attended to the lab meeting, got feedback from customer. It is decided to set a meeting in the week to take feedback from the customer. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.1---26.10.2021-(LAB))\
