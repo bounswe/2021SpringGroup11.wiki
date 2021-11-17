@@ -12,11 +12,41 @@
 
 ## CMPE451 Weekly Personal Effort
 
+* Meeting notes of the frontend were added to the wiki: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2
+
+
+### Week 5 (09.11.2021 - 16.11.2021)
+
+* Attended Meetings: 14.1, 14.2, 15.1, and a meeting for preparing customer presentation (with Bekir, Hazar, Fikri Cem)
+* The profile page design was completed. 
+* Sign-up page was implemented according to the design.
+* The Renaissance was deployed to AWS S3 container.
+* Prepared to the presentation customer meeting (including scenario creation). 
+* Related actions can be found here: https://github.com/bounswe/2021SpringGroup11/actions
+
+
+* Related issues: 
+
+> https://github.com/bounswe/2021SpringGroup11/issues/154
+
+> https://github.com/bounswe/2021SpringGroup11/issues/148
+
+> https://github.com/bounswe/2021SpringGroup11/issues/147
+
+> https://github.com/bounswe/2021SpringGroup11/issues/151
+
+* Related Pull-requests: 
+
+> https://github.com/bounswe/2021SpringGroup11/pull/153
+
+> https://github.com/bounswe/2021SpringGroup11/pull/155
+
+
 ### Week 4 (02.11.2021 - 09.11.2021)
 
 * Attended Meetings: LAB(13.1), Frontend Meeting (https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2)
 * VsCode was reinstalled, Git was updated.
-* The homepage design of the application has begun using Figma.
+* The profile design of the application has begun using Figma.
 * Meeting notes of the frontend were added to the wiki: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2
 * First 2 parts of the course: https://fullstackopen.com/en/#course-contents were completed.  
 * Related (open) issues: 
