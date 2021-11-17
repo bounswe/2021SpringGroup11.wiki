@@ -79,12 +79,51 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
     ***Duration:*** 3 hours\
     ***Type:*** Meeting
-* Analyzed feedbacks about diagrams and backend tools we've chosen
+* Analyzed feedbacks about diagrams
 
     ***Duration:*** 2 hours\
     ***Type:*** Research&Meeting
-
+* Research about backend tools we've chosen
+    ***Duration:*** 2 hours\
+    ***Type:*** Research&Meeting
 #### Assigned Issues
 
 
+### Week #4
+* Updated personal wiki
 
+    ***Duration:*** 20 minutes\
+    ***Type:*** Documentation
+* Attended team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Attended backend team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Pair programming sessions
+
+    ***Duration:*** 5 hours\
+    ***Type:*** Meeting&Coding
+* Revised and uploaded the new class diagram
+    ***Duration:*** 1 hour\
+    ***Type:*** Documentation
+* Implemented & Tested Ban User Endpoint
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Implemented authentication middleware with Eren
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Edited & Tested Refresh JWT Token Endpoint
+    ***Duration:*** 15 minutes\
+    ***Type:*** Coding
+* Implemented & Tested Change Password Endpoint with Eren
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Implemented & Tested Forgot Password Endpoint with Eren
+    ***Duration:*** 45 minutes\
+    ***Type:*** Coding
+* Dockerization and Deployment with Backend Team
+    ***Duration:*** 45 minutes\
+    ***Type:*** Coding&Deployment
