@@ -86,7 +86,6 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * Research about backend tools we've chosen
     ***Duration:*** 2 hours\
     ***Type:*** Research&Meeting
-#### Assigned Issues
 
 
 ### Week #4
@@ -107,23 +106,46 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
     ***Duration:*** 5 hours\
     ***Type:*** Meeting&Coding
 * Revised and uploaded the new class diagram
+
     ***Duration:*** 1 hour\
     ***Type:*** Documentation
 * Implemented & Tested Ban User Endpoint
+
     ***Duration:*** 30 minutes\
     ***Type:*** Coding
 * Implemented authentication middleware with Eren
+
     ***Duration:*** 30 minutes\
     ***Type:*** Coding
 * Edited & Tested Refresh JWT Token Endpoint
+
     ***Duration:*** 15 minutes\
     ***Type:*** Coding
 * Implemented & Tested Change Password Endpoint with Eren
+
     ***Duration:*** 30 minutes\
     ***Type:*** Coding
 * Implemented & Tested Forgot Password Endpoint with Eren
+
     ***Duration:*** 45 minutes\
     ***Type:*** Coding
 * Dockerization and Deployment with Backend Team
+
     ***Duration:*** 45 minutes\
     ***Type:*** Coding&Deployment
+* Wrote the API Endpoint documentation
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Documentation
+#### Assigned Issues
+* [Last revision for class diagram](https://github.com/bounswe/2021SpringGroup11/issues/126)
+* [Creating the first version of our API](https://github.com/bounswe/2021SpringGroup11/issues/125)
+* [Implementation of ban user endpoint](https://github.com/bounswe/2021SpringGroup11/issues/128)
+* [Editing Refresh JWT Token Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/131)
+* [Implementation of Authentication Middleware](https://github.com/bounswe/2021SpringGroup11/issues/132)
+* [Implementation of Change Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/145)
+* [Implementation of Forgot Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/140)
+* [Coding API Tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
+* [Discussing password hashing methods](https://github.com/bounswe/2021SpringGroup11/issues/144)
+* [Dockerization of backend API](https://github.com/bounswe/2021SpringGroup11/issues/143)
+* [API endpoint definitions](https://github.com/bounswe/2021SpringGroup11/issues/141)
