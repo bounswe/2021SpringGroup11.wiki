@@ -12,35 +12,101 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 
 ## Weekly Personal Effort
-### Week #1
-* Updated personal wiki
+### Week #6 (16.11.2021 - 23.11.2021)
+* Added dates and edited the order to my weekly personal efforts
 
-    ***Duration:*** 20 minutes\
+    ***Duration:*** 45 minutes\
     ***Type:*** Documentation
-* Added meeting notes 10.2
-
-    ***Duration:*** 25 minutes\
-    ***Type:*** Documentation
-* Updated group wiki page
-
-    ***Duration:*** 25 minutes\
-    ***Type:*** Documentation
-* Checked and fulfilled the tasks in [issues](https://github.com/bounswe/2021SpringGroup11/issues)
+* Prepared my personal Customer Milestone 1 report
     
-    ***Duration:*** 20 minutes\
+    ***Duration:*** 2 hours\
     ***Type:*** Documentation
-* Attended meetings
+
+### Week #5 (09.11.2021 - 16.11.2021)
+* Implemented & Tested Change Password Endpoint with Eren
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Implemented & Tested Forgot Password Endpoint with Eren
+
+    ***Duration:*** 45 minutes\
+    ***Type:*** Coding
+* Dockerization and Deployment with Backend Team(Fixing problems)
 
     ***Duration:*** 2 hours\
+    ***Type:*** Coding&Deployment
+* Wrote the API Endpoint documentation
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Documentation
+#### Assigned Issues
+* [Implementation of Change Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/145)
+* [Implementation of Forgot Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/140)
+* [Coding API Tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
+* [Discussing password hashing methods](https://github.com/bounswe/2021SpringGroup11/issues/144)
+* [Dockerization of backend API](https://github.com/bounswe/2021SpringGroup11/issues/143)
+* [API endpoint definitions](https://github.com/bounswe/2021SpringGroup11/issues/141)
+
+### Week #4 (02.11.2021 - 09.11.2021)
+* Attended team meetings
+
+    ***Duration:*** 3 hours\
     ***Type:*** Meeting
+* Attended backend team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Pair programming sessions
+
+    ***Duration:*** 5 hours\
+    ***Type:*** Meeting&Coding
+* Revised and uploaded the new class diagram
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Documentation
+* Implemented & Tested Ban User Endpoint
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Implemented authentication middleware with Eren
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+* Edited & Tested Refresh JWT Token Endpoint
+
+    ***Duration:*** 15 minutes\
+    ***Type:*** Coding
 
 #### Assigned Issues
-* [Update personal effort pages](https://github.com/bounswe/2021SpringGroup11/issues/89)
-* [Update group wiki](https://github.com/bounswe/2021SpringGroup11/issues/94)
-* [Add Meeting Notes 10.2](https://github.com/bounswe/2021SpringGroup11/issues/96)
-* [Revision for Designs](https://github.com/bounswe/2021SpringGroup11/issues/101)
+* [Last revision for class diagram](https://github.com/bounswe/2021SpringGroup11/issues/126)
+* [Creating the first version of our API](https://github.com/bounswe/2021SpringGroup11/issues/125)
+* [Implementation of ban user endpoint](https://github.com/bounswe/2021SpringGroup11/issues/128)
+* [Editing Refresh JWT Token Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/131)
+* [Implementation of Authentication Middleware](https://github.com/bounswe/2021SpringGroup11/issues/132)
 
-### Week #2
+
+### Week #3 (26.10.2021 - 02.11.2021)
+* Updated personal wiki
+
+    ***Duration:*** 10 minutes\
+    ***Type:*** Documentation
+* Attended team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Attended customer meeting
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Analyzed feedbacks about diagrams
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Research&Meeting
+* Redecision & Research on backend tool with backend team
+    ***Duration:*** 1 hour\
+    ***Type:*** Research&Meeting
+
+### Week #2 (19.10.2021 - 26.10.2021)
 * Updated personal wiki
 
     ***Duration:*** 10 minutes\
@@ -70,82 +136,33 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Edit the sidebar](https://github.com/bounswe/2021SpringGroup11/issues/116)
 * [Upload the newer class diagram](https://github.com/bounswe/2021SpringGroup11/issues/114)
 
-### Week #3
-* Updated personal wiki
-
-    ***Duration:*** 10 minutes\
-    ***Type:*** Documentation
-* Attended team meetings
-
-    ***Duration:*** 3 hours\
-    ***Type:*** Meeting
-* Analyzed feedbacks about diagrams
-
-    ***Duration:*** 2 hours\
-    ***Type:*** Research&Meeting
-* Research about backend tools we've chosen
-    ***Duration:*** 2 hours\
-    ***Type:*** Research&Meeting
 
 
-### Week #4
+### Week #1 (12.10.2021 - 19.10.2021)
 * Updated personal wiki
 
     ***Duration:*** 20 minutes\
     ***Type:*** Documentation
-* Attended team meetings
+* Added meeting notes 10.2
 
-    ***Duration:*** 3 hours\
-    ***Type:*** Meeting
-* Attended backend team meetings
-
-    ***Duration:*** 3 hours\
-    ***Type:*** Meeting
-* Pair programming sessions
-
-    ***Duration:*** 5 hours\
-    ***Type:*** Meeting&Coding
-* Revised and uploaded the new class diagram
-
-    ***Duration:*** 1 hour\
+    ***Duration:*** 25 minutes\
     ***Type:*** Documentation
-* Implemented & Tested Ban User Endpoint
+* Updated group wiki page
 
-    ***Duration:*** 30 minutes\
-    ***Type:*** Coding
-* Implemented authentication middleware with Eren
-
-    ***Duration:*** 30 minutes\
-    ***Type:*** Coding
-* Edited & Tested Refresh JWT Token Endpoint
-
-    ***Duration:*** 15 minutes\
-    ***Type:*** Coding
-* Implemented & Tested Change Password Endpoint with Eren
-
-    ***Duration:*** 30 minutes\
-    ***Type:*** Coding
-* Implemented & Tested Forgot Password Endpoint with Eren
-
-    ***Duration:*** 45 minutes\
-    ***Type:*** Coding
-* Dockerization and Deployment with Backend Team
-
-    ***Duration:*** 45 minutes\
-    ***Type:*** Coding&Deployment
-* Wrote the API Endpoint documentation
-
-    ***Duration:*** 1 hour\
+    ***Duration:*** 25 minutes\
     ***Type:*** Documentation
+* Checked and fulfilled the tasks in [issues](https://github.com/bounswe/2021SpringGroup11/issues)
+    
+    ***Duration:*** 20 minutes\
+    ***Type:*** Documentation
+* Attended meetings
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+
 #### Assigned Issues
-* [Last revision for class diagram](https://github.com/bounswe/2021SpringGroup11/issues/126)
-* [Creating the first version of our API](https://github.com/bounswe/2021SpringGroup11/issues/125)
-* [Implementation of ban user endpoint](https://github.com/bounswe/2021SpringGroup11/issues/128)
-* [Editing Refresh JWT Token Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/131)
-* [Implementation of Authentication Middleware](https://github.com/bounswe/2021SpringGroup11/issues/132)
-* [Implementation of Change Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/145)
-* [Implementation of Forgot Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/140)
-* [Coding API Tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
-* [Discussing password hashing methods](https://github.com/bounswe/2021SpringGroup11/issues/144)
-* [Dockerization of backend API](https://github.com/bounswe/2021SpringGroup11/issues/143)
-* [API endpoint definitions](https://github.com/bounswe/2021SpringGroup11/issues/141)
+* [Update personal effort pages](https://github.com/bounswe/2021SpringGroup11/issues/89)
+* [Update group wiki](https://github.com/bounswe/2021SpringGroup11/issues/94)
+* [Add Meeting Notes 10.2](https://github.com/bounswe/2021SpringGroup11/issues/96)
+* [Revision for Designs](https://github.com/bounswe/2021SpringGroup11/issues/101)
+
