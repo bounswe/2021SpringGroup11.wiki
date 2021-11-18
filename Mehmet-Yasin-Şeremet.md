@@ -23,6 +23,18 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
     ***Type:*** Documentation
 
 ### Week #5 (09.11.2021 - 16.11.2021)
+* Attended team meetings
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Attended backend team meetings
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Pair programming sessions
+
+    ***Duration:*** 5 hours\
+    ***Type:*** Meeting&Coding
 * Implemented & Tested Change Password Endpoint with Eren
 
     ***Duration:*** 30 minutes\
@@ -58,7 +70,7 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
     ***Type:*** Meeting
 * Pair programming sessions
 
-    ***Duration:*** 5 hours\
+    ***Duration:*** 3 hours\
     ***Type:*** Meeting&Coding
 * Revised and uploaded the new class diagram
 
