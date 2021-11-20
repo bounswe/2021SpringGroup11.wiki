@@ -38,7 +38,7 @@
 - [Meeting 12.2 - 29.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.2---29.10.2021)
 - [Meeting 12.3 - 31.10.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021)
 - [Meeting 13.1 - 02.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB))
-- [Meeting 13.2 - 07.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.2---07.11.2021)
+- [Meeting 13.2 - 07.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.2--07.11.2021)
 - [Meeting 14.1 - 09.11.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))
 - [Meeting 14.2 - 13.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.2)
 - [Meeting 15.1 - 15.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.1)
