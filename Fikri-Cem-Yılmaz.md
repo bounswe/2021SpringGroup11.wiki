@@ -120,7 +120,7 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 3 hours\
 > Type of work: Implementation
 
-> Task: Profile Page Connection with Backend.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/171) 
+> Task: Profile Page Connection with Backend.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/171)\
 > Duration: 15 minutes\
 > Type of work: Implementation
 
