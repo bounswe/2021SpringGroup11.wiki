@@ -28,7 +28,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 > Task: The Main-Page and the rest of the mobile application is merged together. Some merge conflicts happened and fixed thereafter. Also some feedbacks are taken and changed the code before merging. [Regarding Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/175)
 
-> Task: The application is connected with the backend. Login, register and profile page informations are fetched from the backend. Some of the bugs and user feedback mechanisms are implemented regarding to the responses of the backend. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/169), Related Commits: [1](09f20a7da367a2483ba0b71411d8eb11b03dd8fd), [2](4e038fc3256a7a61e61ae2aa91872dcc403c7290), [3](2a37f248ba69a9f920bb0663e75e01615dffe6bd)\
+> Task: The application is connected with the backend. Login, register and profile page informations are fetched from the backend. Some of the bugs and user feedback mechanisms are implemented regarding to the responses of the backend. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/169), Related Commits: [1](https://github.com/bounswe/2021SpringGroup11/commit/09f20a7da367a2483ba0b71411d8eb11b03dd8fd), [2](https://github.com/bounswe/2021SpringGroup11/commit/4e038fc3256a7a61e61ae2aa91872dcc403c7290), [3](https://github.com/bounswe/2021SpringGroup11/commit/2a37f248ba69a9f920bb0663e75e01615dffe6bd)\
 > Duration: ~4 hours
 
 > Task: Mobil representation is decided to done by me and Fikri. The regarding scenario is written by Meltem, me and Fikri and we prepared the mobil representation according to that.\
