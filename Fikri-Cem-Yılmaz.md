@@ -108,18 +108,52 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 1 hour\
 > Type of work: Meeting
 
-> Task: .[Related Issue]() | [Related Commit]() \
+> Task: Redesign Android Profile Header.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/161)
+> Duration: 30 minutes\
+> Type of work: Design
+
+> Task: Impelent Profile Header on Android.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/163) | [Related Commit](https://github.com/bounswe/2021SpringGroup11/commit/5ebf48f94b1f76cc9e7c41a52e37336bf20fda8f)) \
 > Duration: 1 hour\
 > Type of work: Implementation
 
-> Task: .[Related Issue]() | [Related Commit]() \
-> Duration: 1 hour\
+> Task: Implement Profile Page Body.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/170) | [Related Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/c8f6d02f8d20c5af85f399b9b1cbc1bdba6d0722)| [Related Commit 2](https://github.com/bounswe/2021SpringGroup11/commit/a2ec77d62cb9a0e7d4ae401255262b02d339ba99) \
+> Duration: 3 hours\
 > Type of work: Implementation
 
-> Task: .[Related Issue]() | [Related Commit]() \
-> Duration: 1 hour\
+> Task: Profile Page Connection with Backend.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/171) 
+> Duration: 15 minutes\
 > Type of work: Implementation
 
-> Task: .[Related Issue]() | [Related Commit]() \
-> Duration: 1 hour\
+> Task: Scrollable Feature on About Me Section.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/172) | [Related Commit](https://github.com/bounswe/2021SpringGroup11/commit/a2ec77d62cb9a0e7d4ae401255262b02d339ba99) \
+> Duration: 20 minutes\
 > Type of work: Implementation
+
+> Task: Register Page's scrollable view when keyboard opens.[Related Commit](https://github.com/bounswe/2021SpringGroup11/commit/0101784fc247c38bdc2fac7d66d502fc488b6dfb) \
+> Duration: 20 minutes\
+> Type of work: Implementation
+
+> Task: Home Page, Path container change.[Related Commit](https://github.com/bounswe/2021SpringGroup11/commit/0190368d0bb7cc5191b2d52c2dfcb85d991bae73) \
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Mock Data Correction.[Related Commit](https://github.com/bounswe/2021SpringGroup11/commit/542a8eaa1aeb908f3137f807eef4c4aa1b696f54) \
+> Duration: 10 minutes\
+> Type of work: Implementation
+
+> Task: Prepare and rehearse the customer demo 1.\
+> Duration: 45 minutes\
+> Type of work: Presentation
+
+### Week #5 (16.11.2021 - 23.11.2021)  
+
+> Task: Customer Demo 1.\
+> Duration: 15 minutes\
+> Type of work: Presentation
+
+> Task: Meeting about Milestone Report 1.\ (Meeting note to be implemented)
+> Duration: 90 minutes\
+> Type of work: Meeting
+
+> Task: Preparing Milestone 1 Indivudial Report.\ 
+> Duration: 1 hour\
+> Type of work: Meeting
