@@ -93,3 +93,33 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 1 hour\
 > Type of work: Implementation
 
+### Week #5 (09.11.2021 - 16.11.2021)  
+##### Efforts  
+
+> Task: Attending lab meeting, get feedback from customer [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Attending team meeting on 13.11.2021 [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.2)\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: Attending team meeting on 15.11.2021 [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.1)\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: .[Related Issue]() | [Related Commit]() \
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: .[Related Issue]() | [Related Commit]() \
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: .[Related Issue]() | [Related Commit]() \
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: .[Related Issue]() | [Related Commit]() \
+> Duration: 1 hour\
+> Type of work: Implementation
