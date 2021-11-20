@@ -108,7 +108,7 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 1 hour\
 > Type of work: Meeting
 
-> Task: Redesign Android Profile Header.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/161)
+> Task: Redesign Android Profile Header.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/161)\
 > Duration: 30 minutes\
 > Type of work: Design
 
