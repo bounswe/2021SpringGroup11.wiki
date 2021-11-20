@@ -41,7 +41,6 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Type of work: Work
 
 > Task: [Meeting 10.3 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3) \
-> Duration: -\
 > Type of work: Meeting
 
 ##### Issues
@@ -56,20 +55,16 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 ### Week 2 (19.10.2021 - 26.10.2021)
 ##### Efforts
 > Task:  [Meeting 11.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.1) \
-> Duration: -\
 > Type of work: Meeting
 
 > Task:  [Meeting 11.2 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2)\
-> Duration: -\
 > Type of work: Meeting
 
 > Task: [Meeting 10.frontend.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.1) \
-> Duration: -\
 > Type of work: Meeting
 
 
 > Task: [Meeting 11.design.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.design.1) \
-> Duration: -\
 > Type of work: Meeting
 
 
@@ -84,11 +79,9 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Type of work: Meeting
 
 > Task: [Meeting 12.2 29.10.2021 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.2---29.10.2021) \
-> Duration: -\
 > Type of work: Meeting
 
 > Task: [Meeting 12.3 31.10.2021 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021) \
-> Duration: -\
 > Type of work: Meeting
 
 
@@ -102,12 +95,10 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Type of work: Meeting
 
 > Task: [Meeting 13.2 07.11.2021 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.2--07.11.2021) \
-> Duration: -\
 > Type of work: Meeting
 
 
 > Task: [Meeting 10.frontend.2 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.frontend.2) \
-> Duration: -\
 > Type of work: Meeting
 
 
@@ -122,11 +113,9 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Type of work: Meeting
 
 > Task: [Meeting 14.2 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.2) \
-> Duration: -\
 > Type of work: Meeting
 
 > Task: Implementation of frontend and bug fixes\
-> Duration: only god knows\
 > Type of work: Implementation
 
 
