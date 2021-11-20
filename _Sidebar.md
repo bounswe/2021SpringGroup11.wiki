@@ -81,6 +81,7 @@
 
 ## Project Plan and RAM
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/2021SpringGroup11/wiki/RAM)
 
 # CMPE352 Materials
  - [CMPE352 - Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
