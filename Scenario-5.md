@@ -1,4 +1,4 @@
-# Scenario 6 - John Jones
+# Scenario 5 - John Jones
 # User Persona
 * **Photo:** ![https://thispersondoesnotexist.com/](https://i.snipboard.io/s0e2wh.jpg)
 
