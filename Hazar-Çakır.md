@@ -9,6 +9,37 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 ## Weekly Efforts
 
 
+### Week #5 (09.11.2021 - 16.11.2021)  
+
+> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Duration: 2 hours of Meeting
+
+> Task: The mobile app development has started and focussed highly. Revised and understood the base code written by Kürşat. A new branch is created for the main page development as "android/feature/mainpage". [Related Issue](#164)\
+> Duration: 2 hours
+
+> Task: Implementation of the search bar and header of the main page. The logo is added to the top left corner and the general design is followed as the previous Figma designs. [Related Issue](#165)\
+> Duration: ~4 hours
+
+> Task: Implementation of the headers and sections of Tags and Paths with the general structure of the page. The the former designs of tags and paths are done according to Sigma designs. [Related Issue](#166)\
+> Duration: ~5 hours
+
+> Task: Implementation of the Tags and Paths. Because those are not in this milestone's goals, mock data is used to fill them. The horizontal scroll feature of tags and the vertical scroll feature of the paths are added [First Related Issue](#167), [Second Related Issue](#168)\
+> Duration: ~8 hours
+
+> Task: The Main-Page and the rest of the mobile application is merged together. Some merge conflicts happened and fixed thereafter. Also some feedbacks are taken and changed the code before merging. [Regarding Pull Request](#175)
+
+> Task: The application is connected with the backend. Login, register and profile page informations are fetched from the backend. Some of the bugs and user feedback mechanisms are implemented regarding to the responses of the backend. [Related Issue](#169), Related Commits: [1](09f20a7da367a2483ba0b71411d8eb11b03dd8fd), [2](4e038fc3256a7a61e61ae2aa91872dcc403c7290), [3](2a37f248ba69a9f920bb0663e75e01615dffe6bd)\
+> Duration: ~4 hours
+
+> Task: Mobil representation is decided to done by me and Fikri. The regarding scenario is written by Meltem, me and Fikri and we prepared the mobil representation according to that.\
+> Duration: 3 hours
+
+> Task: Attended general review meeting for the customer representation. All kinds of feedbacks are taken from the rest of the group and updated the application with respect to those. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.2)\
+> Duration: 2 Hours
+
+> Task: Attended rehearsal presentation meeting. The planned presentation is shown to the group members and took feedbacks. The presentation is done to its final form. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.1)\
+> Duration: 2 Hours
+
 ### Week #4 (02.11.2021 - 09.11.2021)  
 
 > Task: I attended to the lab meeting. The theoretical part of the lecture is coming to an end. The focus is shifted to the coding and implementation [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB))\
