@@ -154,6 +154,6 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Duration: 90 minutes\
 > Type of work: Meeting
 
-> Task: Preparing Milestone 1 Indivudial Report.\ 
+> Task: Preparing Milestone 1 Individual Report.\ 
 > Duration: 1 hour\
 > Type of work: Meeting
