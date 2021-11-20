@@ -1,1 +1,1 @@
-- [RAM pdf file](resources/Milestone1-RAM.pdf)
+- [RAM pdf file](https://github.com/bounswe/2021SpringGroup11/blob/master/resources/Milestone1-RAM.pdf)
