@@ -1,5 +1,39 @@
 [github page](https://github.com/SelmanB)
 
+
+# CMPE 451 Efforts
+
+# Week #1 (12.10.2021 - 19.10.2021) 
+* Attended three meetings: [10.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1), [10.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2), [10.3](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.1) - 5 hours total
+
+
+# Week #2 (19.10.2021 - 26.10.2021)
+* Class diagram updates and discussions with Backend Team during [Meeting 11.BE.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.BE.1) - 3 hours
+* Attended group meetings [11.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.1), [11.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.2) - 3 hours total
+* Create requirement revision system and modify all references to include revision [#92](https://github.com/bounswe/2021SpringGroup11/issues/92) - 1 hours 
+* Resolve ambiguities in requirements [#85](https://github.com/bounswe/2021SpringGroup11/issues/85) - 3 hours
+
+# Week #3 (26.10.2021 - 02.11.2021)
+* Attended group meetings [12.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.1---26.10.2021-(LAB)), [12.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.2---29.10.2021) - 3 hours
+* Attended customer meeting [12.3](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-12.3---31.10.2021) - 2 hours
+
+
+# Week #4 (02.11.2021 - 09.11.2021)
+* Attended group meetings [13.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.1---02.11.2021-(LAB)), [13.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-13.2--07.11.2021) - 3 hours total
+* Introduction to backend endpoints with Eren and Yasin #125](https://github.com/bounswe/2021SpringGroup11/issues/125) (and linked subissues) - 9 hours
+* Updates in the class diagram - 2 hours
+
+
+# Week #5 (09.11.2021 - 16.11.2021)
+* Nonfunctional improvements on the backend [#181](https://github.com/bounswe/2021SpringGroup11/issues/181) (with linked subissues) - 9 hours
+* Team meetings [14.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB)), [14.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.2), [14.3](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.1) - 4 hours total
+
+
+# Week #6 (16.11.2021 - 23.11.2021)
+
+# CMPE 352 Efforts
+
+
 # Week 1
 
 ## Effort 
