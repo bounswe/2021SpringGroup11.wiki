@@ -14,21 +14,21 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
 > Duration: 2 hours of Meeting
 
-> Task: The mobile app development has started and focussed highly. Revised and understood the base code written by Kürşat. A new branch is created for the main page development as "android/feature/mainpage". [Related Issue](#164)\
+> Task: The mobile app development has started and focussed highly. Revised and understood the base code written by Kürşat. A new branch is created for the main page development as "android/feature/mainpage". [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/164)\
 > Duration: 2 hours
 
-> Task: Implementation of the search bar and header of the main page. The logo is added to the top left corner and the general design is followed as the previous Figma designs. [Related Issue](#165)\
+> Task: Implementation of the search bar and header of the main page. The logo is added to the top left corner and the general design is followed as the previous Figma designs. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/165)\
 > Duration: ~4 hours
 
-> Task: Implementation of the headers and sections of Tags and Paths with the general structure of the page. The the former designs of tags and paths are done according to Sigma designs. [Related Issue](#166)\
+> Task: Implementation of the headers and sections of Tags and Paths with the general structure of the page. The the former designs of tags and paths are done according to Sigma designs. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/166)\
 > Duration: ~5 hours
 
-> Task: Implementation of the Tags and Paths. Because those are not in this milestone's goals, mock data is used to fill them. The horizontal scroll feature of tags and the vertical scroll feature of the paths are added [First Related Issue](#167), [Second Related Issue](#168)\
+> Task: Implementation of the Tags and Paths. Because those are not in this milestone's goals, mock data is used to fill them. The horizontal scroll feature of tags and the vertical scroll feature of the paths are added [First Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/167), [Second Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/168)\
 > Duration: ~8 hours
 
-> Task: The Main-Page and the rest of the mobile application is merged together. Some merge conflicts happened and fixed thereafter. Also some feedbacks are taken and changed the code before merging. [Regarding Pull Request](#175)
+> Task: The Main-Page and the rest of the mobile application is merged together. Some merge conflicts happened and fixed thereafter. Also some feedbacks are taken and changed the code before merging. [Regarding Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/175)
 
-> Task: The application is connected with the backend. Login, register and profile page informations are fetched from the backend. Some of the bugs and user feedback mechanisms are implemented regarding to the responses of the backend. [Related Issue](#169), Related Commits: [1](09f20a7da367a2483ba0b71411d8eb11b03dd8fd), [2](4e038fc3256a7a61e61ae2aa91872dcc403c7290), [3](2a37f248ba69a9f920bb0663e75e01615dffe6bd)\
+> Task: The application is connected with the backend. Login, register and profile page informations are fetched from the backend. Some of the bugs and user feedback mechanisms are implemented regarding to the responses of the backend. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/169), Related Commits: [1](09f20a7da367a2483ba0b71411d8eb11b03dd8fd), [2](4e038fc3256a7a61e61ae2aa91872dcc403c7290), [3](2a37f248ba69a9f920bb0663e75e01615dffe6bd)\
 > Duration: ~4 hours
 
 > Task: Mobil representation is decided to done by me and Fikri. The regarding scenario is written by Meltem, me and Fikri and we prepared the mobil representation according to that.\
@@ -77,7 +77,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: Attended to the lab meeting. Feedbacks did taken from the customer. I was responsible to take the meeting notes.\ 
 > Duration: 2 hours\
 
-> Task: Upload of the meeting notes. The new introduced structure is followed. [Related Issue](#109)\
+> Task: Upload of the meeting notes. The new introduced structure is followed. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/109)\
 > Duration: 1 hour
 
 > Task: I attended to the first android meeting. The technology is decided and group started to learn flutter. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)\
@@ -101,12 +101,12 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: The first non-lecture meeting is set at Wednesday afternoon. With this meeting, new members became up to date with the project and review of the project is done (as requirements-mockups-wiki pages-github usage). The task distribution is made to update problems from past year. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.2)\
 > Duration: 2 hours Meeting
 
-> Task: The Requirements are updated with Selman. We passed through all the requirements and updated them accordingly. [Related Issue](#85)
+> Task: The Requirements are updated with Selman. We passed through all the requirements and updated them accordingly. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/85)
 > Duration: 3.5 hours
 
-> Task: I added my personal wiki page to the github. The required information is put in the link and the last years formation is followed. [Related Issue](#102)
+> Task: I added my personal wiki page to the github. The required information is put in the link and the last years formation is followed. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/102)
 
-> Task: End of the week meeting is set. In this meeting, updates is reviewed by all the group member. I present our updated on requirements to the group. It is decided to update further the requirements[Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3) and [Related Issue](#103)\
+> Task: End of the week meeting is set. In this meeting, updates is reviewed by all the group member. I present our updated on requirements to the group. It is decided to update further the requirements[Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-10.3) and [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/103)\
 > Duration: 2 hours
 
 > Task: I updated the requirements corresponding to the feedbacks from the meeting.\
