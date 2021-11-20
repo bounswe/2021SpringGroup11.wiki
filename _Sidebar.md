@@ -3,7 +3,7 @@
 - [Scenario 1-Mohammad Lee](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-1)
 - [Scenario 2-Ramesh Kardashayan](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-2)
 - [Scenario 3-Tom Marvolo Riddle](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-3)
-- [Scenario 4-Yolanda Graver](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-5)
+- [Scenario 4-Yolanda Graver](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-4)
 - [Scenario 5-John Jones](https://github.com/bounswe/2021SpringGroup11/wiki/Scenario-6)
 
 ## Requirements
