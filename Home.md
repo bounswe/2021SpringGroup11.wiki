@@ -9,6 +9,8 @@ This repository is going to host the team project of CmpE451 Fall 2021 at Boğaz
 
 ### The Team
 
+We are all undergraduates of computer engineering at BOUN.
+
 
 <img src="https://user-images.githubusercontent.com/44238703/139694258-f65a4e70-1b58-4f71-9dbd-22c346b85dcc.png">
  
@@ -33,4 +35,4 @@ Back-end: Django, MongoDB, Docker, Google Cloud, Postman, PyCharm, VsCode, Pytho
 Android: Flutter, VSCode(IDE), Android Studio(IDE-Simulation), Dart
 
 
-We are all undergraduates of computer engineering at BOUN.
+
