@@ -12,6 +12,21 @@
 
 ## CMPE451 Weekly Personal Effort
 
+### Week 7 (23.11.2021 - 30.11.2021)
+
+* Path page design has started but has not been completed yet. Current progress on design:
+<img width="556" alt="web-login" src="https://user-images.githubusercontent.com/44238703/144034205-ed11395a-5fbc-42e2-932c-e37123f6ef8b.png">
+
+
+* Related issues: 
+
+> https://github.com/bounswe/2021SpringGroup11/issues/199
+
+### Week 6 (16.11.2021 - 23.11.2021)
+
+* Customer Presentation
+* Break after milestone.
+
 
 ### Week 5 (09.11.2021 - 16.11.2021)
 
