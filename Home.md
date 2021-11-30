@@ -27,7 +27,9 @@ This repository is going to host the team project of CmpE451 Fall 2021 at Boğaz
 ## Technologies & Languages:
 
 Front-end: VSCode, AWS S3, Redux, Javascript, TypeScript
+
 Back-end: Django, MongoDB, Docker, Google Cloud, Postman, PyCharm, VsCode, Python
+
 Android: Flutter, VSCode(IDE), Android Studio(IDE-Simulation), Dart
 
 
