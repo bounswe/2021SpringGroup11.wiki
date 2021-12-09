@@ -45,6 +45,8 @@
 - [Meeting 15.2 - 20.11.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.2)
 - [Meeting 16.1 - 23.11.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.1)
 - [Meeting 17.1 - 30.11.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1)
+- [Meeting 18.1 - 07.12.2021 (LAB)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1)
+
 
 <details>
 <summary> Frontend Team Meetings </summary>
