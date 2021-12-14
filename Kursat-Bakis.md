@@ -76,3 +76,91 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Duration: 4 hours\
 > Type of work: Implementation
 
+### Week 5 (09.11.2021 - 15.11.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Sunday meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Http Service, Login, Register, Ban user, forgot password 
+> Duration: 10 hours\
+> Type of work: Implementation
+
+> Task: Settings page, token, my colors
+> Duration: 5 hours\
+> Type of work: Implementation
+
+> Task: Prepare for presentation and story
+> Duration: 2 hours\
+> Type of work: Customer demo
+
+### Week 6 (16.11.2021 - 22.11.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Sunday meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Write group report together\
+> Duration: 3 hours\
+> Type of work: Meeting
+
+> Task: Write personal report\
+> Duration: 3 hours\
+> Type of work: Report
+
+### Week 7 (23.11.2021 - 29.11.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+### Week 8 (30.11.2021 - 06.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Design Edit profile\
+> Duration: 2 hours\
+> Type of work: Design
+
+### Week 9 (30.11.2021 - 06.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Design Edit profile\
+> Duration: 2 hours\
+> Type of work: Design
+
+
+### Week 10 (07.12.2021 - 13.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Edit profile screen implementation
+> Duration: 4 hours\
+> Type of work: Implementation
+
+> Task: File converter base64
+> Duration: 1 hours\
+> Type of work: Implementation
+
+> Task: User model, http services enhancement, various bug fixes
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: My paths page, follower and followings lists.
+> Duration: 4 hours\
+> Type of work: Implementation
