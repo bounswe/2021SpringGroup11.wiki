@@ -17,8 +17,47 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 ### Week #9 (07.11.2021 - 14.11.2021)
 
 ### Week #8 (30.11.2021 - 07.11.2021)
+* Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1) and focused on endpoint structures requested by front & android teams
+
+    ***Duration:*** 150 minutes\
+    ***Type:*** Meeting&Planning
+* Attended backend [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.BE.1)
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Researched on Wikidata API documentation and tried on examples
+
+    ***Duration:*** 90 minutes\
+    ***Type:*** Research&Coding
+* Pairly coded a basis for upcoming endpoints
+
+    ***Duration:*** 90 minutes\
+    ***Type:*** Coding
+#### Assigned Issues
+* [Wikidata API Request Research](https://github.com/bounswe/2021SpringGroup11/issues/206)
+* [Follow/Unfollow User Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/214)
+* [Get Followed Users Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/215)
 
 ### Week #7 (23.11.2021 - 30.11.2021)
+* Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.1)
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Attended backend [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.BE.1) and did planning
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting&Planning
+* Discussed core models-functionalities, primary issues are created
+
+    ***Duration:*** 1 hour\
+    ***Type:*** Documentation&Planning
+#### Assigned Issues
+* [Create Issues for Milestone 4 Features](https://github.com/bounswe/2021SpringGroup11/issues/202)
+* [Create a model for Path](https://github.com/bounswe/2021SpringGroup11/issues/203)
+* [Create a model for Comment](https://github.com/bounswe/2021SpringGroup11/issues/204)
+* [Create Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/205)
+* [Wikidata API Request Research](https://github.com/bounswe/2021SpringGroup11/issues/206)
+
 
 ### Week #6 (16.11.2021 - 23.11.2021)
 * Added dates and edited the order to my weekly personal efforts
