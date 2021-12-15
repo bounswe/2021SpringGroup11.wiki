@@ -13,8 +13,42 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 ## Weekly Personal Effort
 ### Week #10 (14.11.2021 - 21.11.2021)
-* 
+* Presentation week
+
 ### Week #9 (07.11.2021 - 14.11.2021)
+* Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1) and presentation details is determined
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Attended backend [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.BE.1)
+
+    ***Duration:*** 3 hours\
+    ***Type:*** Meeting
+* Implemented Enroll/Unenroll Path, Get Enrolled Paths, Follow/Unfollow Path, Get Followed Paths, Search Path Endpoints
+ 
+    ***Duration:*** 3 hours\
+    ***Type:*** Coding
+* Reviewed Finish Path, Rate Path, Give an effort for Path Endpoints during implementation via pair programming
+ 
+    ***Duration:*** 2 hours\
+    ***Type:*** Coding
+* Tested all endpoints implemented by me and team mates
+
+    ***Duration:*** 90 minutes\
+    ***Type:*** Testing
+* Created, reviewed, approved, merged pull requests related to issues
+
+    ***Duration:*** 90 minutes\
+    ***Type:*** Coding&Documentation
+#### Assigned Issues
+* [Enroll/Unenroll Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/227)
+* [Get Enrolled Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/228)
+* [Finish Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/229)
+* [Rate Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/230)
+* [Give an effort for Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/231)
+* [Follow/Unfollow Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/258)
+* [Get Followed Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/259)
+* [Search Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/243)
 
 ### Week #8 (30.11.2021 - 07.11.2021)
 * Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1) and focused on endpoint structures requested by front & android teams
