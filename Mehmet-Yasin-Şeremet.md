@@ -12,15 +12,36 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 
 ## Weekly Personal Effort
+### Week #10 (14.11.2021 - 21.11.2021)
+* 
+### Week #9 (07.11.2021 - 14.11.2021)
+
+### Week #8 (30.11.2021 - 07.11.2021)
+
+### Week #7 (23.11.2021 - 30.11.2021)
+
 ### Week #6 (16.11.2021 - 23.11.2021)
 * Added dates and edited the order to my weekly personal efforts
 
     ***Duration:*** 45 minutes\
     ***Type:*** Documentation
-* Prepared my personal Customer Milestone 1 report
+* Prepared my personal Customer Milestone 3 report
     
     ***Duration:*** 2 hours\
     ***Type:*** Documentation
+* Contributed to Group Milestone 3 Report
+    ***Duration:*** 1 hours\
+    ***Type:*** Documentation
+* Updated my parts in RAM
+    ***Duration:*** 20 minutes\
+    ***Type:*** Documentation
+#### Assigned Issues
+* [Update Personal Efforts Page](https://github.com/bounswe/2021SpringGroup11/issues/189)
+* [Preparing Group Milestone 3 Report](https://github.com/bounswe/2021SpringGroup11/issues/190)
+* [Individual Milestone 3 Report](https://github.com/bounswe/2021SpringGroup11/issues/191)
+* [Evaluation of the status of deliverables](https://github.com/bounswe/2021SpringGroup11/issues/195)
+* [Milestone 3 RAM Review & Update](https://github.com/bounswe/2021SpringGroup11/issues/196)
+
 
 ### Week #5 (09.11.2021 - 16.11.2021)
 * Attended team meetings
