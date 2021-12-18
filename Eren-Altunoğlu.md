@@ -175,10 +175,7 @@
 > Type of work: Implementation
 
 ##### Issues
-* [Cors error fix](https://github.com/bounswe/2021SpringGroup11/issues/177)
-* [Dockerize backend](https://github.com/bounswe/2021SpringGroup11/issues/143)
-* [Password hashing algorithm](https://github.com/bounswe/2021SpringGroup11/issues/144)
-* [Change Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/145)
+* [Milestone 1 RAM Review and Update](https://github.com/bounswe/2021SpringGroup11/issues/196)
 
 ### Week 8 (01.12.2021 - 07.12.2021)
 ##### Efforts
@@ -207,10 +204,11 @@
 > Type of work: Implementation
 
 ##### Issues
-* [Cors error fix](https://github.com/bounswe/2021SpringGroup11/issues/177)
-* [Dockerize backend](https://github.com/bounswe/2021SpringGroup11/issues/143)
-* [Password hashing algorithm](https://github.com/bounswe/2021SpringGroup11/issues/144)
-* [Change Password Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/145)
+* [User Verified Mail Response](https://github.com/bounswe/2021SpringGroup11/issues/200)
+* [Create Issues for Milestone 4 Features](https://github.com/bounswe/2021SpringGroup11/issues/202)
+* [Create a model for Path](https://github.com/bounswe/2021SpringGroup11/issues/203)
+* [Create Path](https://github.com/bounswe/2021SpringGroup11/issues/205)
+* [Wikidata API Request Research](https://github.com/bounswe/2021SpringGroup11/issues/206)
 
 ### Week 9 (08.11.2021 - 14.11.2021)
 ##### Efforts
@@ -241,6 +239,9 @@
 * [Get Path](https://github.com/bounswe/2021SpringGroup11/issues/267)
 * [Search Topic](https://github.com/bounswe/2021SpringGroup11/issues/245)
 * [Get Paths of Related Topics](https://github.com/bounswe/2021SpringGroup11/issues/242)
+* [Enroll/Unenroll for Path](https://github.com/bounswe/2021SpringGroup11/issues/227)
+* [Get Followed Users](https://github.com/bounswe/2021SpringGroup11/issues/215)
+* [Follow/Unfollow User](https://github.com/bounswe/2021SpringGroup11/issues/214)
 
 ### Week 10 (15.11.2021 - 21.11.2021)
 ##### Efforts
