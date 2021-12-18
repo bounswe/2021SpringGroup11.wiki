@@ -30,6 +30,28 @@
 
 
 # Week #6 (16.11.2021 - 23.11.2021)
+* Helped with group milestone report - 1 hour
+* Wrote individual milestone report - 2 hours
+* Lecture and Lab hours - 3 hours
+
+
+# Week #7 (23.11.2021 - 01.12.2021)
+* Lab meeting for plan update - 2 hours
+* Group Meeting - 1 hour
+
+# Week #8 (01.12.2021 - 08.12.2021)
+* Lab meeting, API endpoints discussions - 2 hours
+* Backend meeting - 2 hours
+* Research on ways to relate paths and topics - 2 hours
+* Wordcloud libraries - 2 hours
+
+ # Week #9 (08.12.2021 - 15.12.2021)
+* Lab meeting - 2 hours
+* Peer programming APIs with backend team - 8 hours
+* Helping other teams with integration - 2 hours
+* Additional meetings with the team - 2 hours
+
+
 
 # CMPE 352 Efforts
 
