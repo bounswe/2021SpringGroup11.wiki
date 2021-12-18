@@ -128,9 +128,21 @@
 > Duration: 2 hours\
 > Type of work: Meeting&Deployment
 
+> Task: Bugfixes\
+> Duration: 2 hours\
+> Type of work: Implementation
+
 > Task: Group Meeting\
 > Duration: 1 hour\
 > Type of work: Meeting
+
+> Task: Group Report\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Individual Report\
+> Duration: 1 hour\
+> Type of work: Documentation
 
 ##### Issues
 * [Preparing Group Milestone 1(Milestone 3) Report ](https://github.com/bounswe/2021SpringGroup11/issues/190)
@@ -142,25 +154,9 @@
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: After-lab backend meeting\
-> Duration: 1 hour\
-> Type of work: Pair programming
-
-> Task: API documentation\
-> Duration: 2 hours\
-> Type of work: Meeting&Documentation
-
-> Task: Backend deployment\
-> Duration: 2 hours\
-> Type of work: Meeting&Deployment
-
 > Task: Group Meeting\
 > Duration: 1 hour\
 > Type of work: Meeting
-
-> Task: Bugfixes&Minor changes\
-> Duration: 1 hour\
-> Type of work: Implementation
 
 ##### Issues
 * [Milestone 1 RAM Review and Update](https://github.com/bounswe/2021SpringGroup11/issues/196)
@@ -171,21 +167,17 @@
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: API documentation\
+> Task: Backend Meeting\
 > Duration: 2 hours\
-> Type of work: Meeting&Documentation
+> Type of work: Meeting&Research
 
-> Task: Backend deployment\
+> Task: Implementation\
 > Duration: 2 hours\
-> Type of work: Meeting&Deployment
-
-> Task: Group Meeting\
-> Duration: 1 hour\
-> Type of work: Meeting
-
-> Task: Bugfixes&Minor changes\
-> Duration: 1 hour\
 > Type of work: Implementation
+
+> Task: Wikidata Research\
+> Duration: 1 hour\
+> Type of work: Meeting&Research
 
 ##### Issues
 * [User Verified Mail Response](https://github.com/bounswe/2021SpringGroup11/issues/200)
@@ -200,18 +192,21 @@
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: API documentation\
-> Duration: 2 hours\
-> Type of work: Meeting&Documentation
+> Task: Implementation\
+> Duration: 6 hours\
+> Type of work: Implementation
 
 > Task: SubGroup Meeting\
 > Duration: 5 hours\
 > Type of work: Meeting&Implementation
 
-> Task: Last Day Bugfixes\
+> Task: Last Day Updates&Bugfixes\
 > Duration: 2 hours\
 > Type of work: Implementation
 
+> Task: Presentation Preparation\
+> Duration: 1 hour\
+> Type of work: Meeting
 ##### Issues
 * [Edit Path & My Paths/Topics Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/279)
 * [Get-followed-paths & Get-enrolled-paths Response](https://github.com/bounswe/2021SpringGroup11/issues/277)
