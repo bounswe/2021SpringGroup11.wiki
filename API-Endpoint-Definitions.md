@@ -348,8 +348,22 @@ JWT in `auth` section of the header required. See "Login" for details.
 ### Authorization Level: _Logged in User_
 
 
+## User Wordcloud(`user/wordcloud/`) (`POST`)
+
+### Request Data Fields
+* `width`: (_optional_) integer width in pixels of the image requested
+* `height`: (_optional_) integer height in pixels of the image requested
+* `user`: string of the username to generate the wordcloud about
+
+### Response
+A string that contains a BASE64-encoded PNG file.
+
 
 ### Authorization Level: _Logged in User_
+
+
+
+
 
 # Admin (`admin/`)
 
