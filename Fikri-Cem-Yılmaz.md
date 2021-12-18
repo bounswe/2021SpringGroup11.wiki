@@ -157,3 +157,56 @@ Hello, I'm Fikri Cem. I am junior student in Computer Engineering at Boğaziçi 
 > Task: Preparing Milestone 1 Individual Report.\ 
 > Duration: 1 hour\
 > Type of work: Meeting
+
+### Week #6 (23.11.2021 - 30.11.2021)  
+
+> Task: Evaluation about Customer Demo 1.\
+> Duration: 30 minutes\
+> Type of work: Feedback
+
+
+### Week #7 (30.11.2021 - 07.12.2021)  
+
+> Task: Design Ideas About Path Page.\
+> Duration: 30 minutes\
+> Type of work: Design
+
+> Task: Meeting about Android Features for Customer Demo 2.\ 
+> Duration: 90 minutes\
+> Type of work: Meeting
+
+### Week #8 (07.12.2021 - 14.12.2021)  
+
+> Task: Attending lab meeting, get feedback from customer\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Path Page Connection with Backend.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/284)\
+> Duration: 60 minutes\
+> Type of work: Implementation
+
+> Task: Fixing bug about fav/unfav .[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/273) | [Related PR](https://github.com/bounswe/2021SpringGroup11/pull/292) \
+> Duration: 120 minutes\
+> Type of work: Implementation
+
+> Task: Navigating from container to related path page.[Related PR](https://github.com/bounswe/2021SpringGroup11/pull/293) \
+> Duration: 90 minutes\
+> Type of work: Implementation
+
+> Task: Path Page.[Related PR](https://github.com/bounswe/2021SpringGroup11/pull/288) \
+> Duration: 600 minutes\
+> Type of work: Implementation
+
+### Week #9 (14.12.2021 - 21.12.2021)  
+
+> Task: Customer Demo 2.\
+> Duration: 30 minutes\
+> Type of work: Presentation
+
+> Task: Meeting about Milestone Report 2.\ (Meeting note to be implemented)
+> Duration: 90 minutes\
+> Type of work: Meeting
+
+> Task: Preparing Milestone 2 Individual Report.\ 
+> Duration: 1 hour\
+> Type of work: Meeting
