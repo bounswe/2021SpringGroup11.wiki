@@ -200,7 +200,7 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Duration: 4 hour\
 > Type of work: implementation
 
-> Task: Milestone-3 Frontend #224 https://github.com/bounswe/2021SpringGroup11/pull/224\
+> Task: Milestone-3 Frontend #224 https://github.com/bounswe/2021SpringGroup11/pull/224 \
 > Duration: 15 min \
 > Type of work:
 
@@ -208,7 +208,7 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Duration: 2 hour \
 > Type of work: implementation 
 
-> Task: Fe/edit profile #239 https://github.com/bounswe/2021SpringGroup11/pull/239\
+> Task: Fe/edit profile #239 https://github.com/bounswe/2021SpringGroup11/pull/239 \
 > Duration: 2 hour \
 > Type of work: implementation
 
@@ -216,19 +216,15 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Duration: 2 hour \
 > Type of work: code review
 
-> Task: feat(fe): backend connection and searchbox style #300 https://github.com/bounswe/2021SpringGroup11/pull/300\
+> Task: feat(fe): backend connection and searchbox style #300 https://github.com/bounswe/2021SpringGroup11/pull/300 \
 > Duration: 2 hour \
 > Type of work: implementation
 
-> Task: feat(fe): wordcloud images #307 https://github.com/bounswe/2021SpringGroup11/pull/307\
+> Task: feat(fe): wordcloud images #307 https://github.com/bounswe/2021SpringGroup11/pull/307 \
 > Duration: 2 hour \
 > Type of work: implementation
 
-> Task: Frontend/develop - milestone 4 #309 https://github.com/bounswe/2021SpringGroup11/pull/309\
-> Duration: 2 hour \
-> Type of work: implementation
-
-> Task: \
+> Task: Frontend/develop - milestone 4 #309 https://github.com/bounswe/2021SpringGroup11/pull/309 \
 > Duration: 2 hour \
 > Type of work: implementation
 
