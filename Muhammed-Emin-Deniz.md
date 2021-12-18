@@ -155,3 +155,116 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 * [Milestone 1 RAM Review and Update](https://github.com/bounswe/2021SpringGroup11/issues/196)
 * [Preparing Group Milestone 1(Milestone 3) Report](https://github.com/bounswe/2021SpringGroup11/issues/190)
 * 
+
+### Week 8 (23.11.2021 - 30.11.2021)
+##### Efforts
+> Task: [Meeting 16.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.1) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: Figma Web Design\
+> Duration: 1 hour\
+> Type of work: Design
+
+##### Research Links
+* 
+
+##### Issues
+* New Milestone Designs on Figma #199 https://github.com/bounswe/2021SpringGroup11/issues/199
+
+
+### Week 9 (30.11.2021 - 07.12.2021)
+##### Efforts
+> Task: [Meeting 17.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: Figma Design \
+> Duration: 1 hour\
+> Type of work: Design
+
+
+##### Research Links
+* 
+
+##### Issues
+* 
+
+### Week 10 (07.12.2021 - 14.12.2021)
+##### Efforts
+> Task: [Meeting 18.1 · bounswe/2021SpringGroup11 Wiki (github.com)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: feat(fe): add jest for testing #222 https://github.com/bounswe/2021SpringGroup11/pull/222 \
+> Duration: 4 hour\
+> Type of work: implementation
+
+> Task: Milestone-3 Frontend #224 https://github.com/bounswe/2021SpringGroup11/pull/224\
+> Duration: 15 min \
+> Type of work:
+
+> Task: (fe) topic page & path and topic search #234 https://github.com/bounswe/2021SpringGroup11/pull/234 \
+> Duration: 2 hour \
+> Type of work: implementation 
+
+> Task: Fe/edit profile #239 https://github.com/bounswe/2021SpringGroup11/pull/239\
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: 279 -> backend-master edit path & my-paths/topics endpoints added #280 https://github.com/bounswe/2021SpringGroup11/pull/280 \
+> Duration: 2 hour \
+> Type of work: code review
+
+> Task: feat(fe): backend connection and searchbox style #300 https://github.com/bounswe/2021SpringGroup11/pull/300\
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: feat(fe): wordcloud images #307 https://github.com/bounswe/2021SpringGroup11/pull/307\
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: Frontend/develop - milestone 4 #309 https://github.com/bounswe/2021SpringGroup11/pull/309\
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: \
+> Duration: 2 hour \
+> Type of work: implementation
+
+
+
+
+##### Research Links
+* 
+
+##### Issues
+* frontend wordcloud #305 https://github.com/bounswe/2021SpringGroup11/issues/305
+* user profile backend connection #286 https://github.com/bounswe/2021SpringGroup11/issues/286
+* Edit Profile #238 https://github.com/bounswe/2021SpringGroup11/issues/238
+* Merge milestone-3 frontend to master #223 https://github.com/bounswe/2021SpringGroup11/issues/223
+* Add Jest to Frontend for Testing #221 https://github.com/bounswe/2021SpringGroup11/issues/221
+* Topic Page #220 https://github.com/bounswe/2021SpringGroup11/issues/220
+* Path Search #219 https://github.com/bounswe/2021SpringGroup11/issues/219
+* Topic Search #218 https://github.com/bounswe/2021SpringGroup11/issues/218
+* New Milestone Designs on Figma #199
+
+
+
+### Week 11 (14.12.2021 - 21.12.2021)
+##### Efforts
+
+> Task: Individual Report\
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: Group Report \
+> Duration: 2 hour \
+> Type of work: report
+
+
+##### Research Links
+* 
+
+##### Issues
+* 
