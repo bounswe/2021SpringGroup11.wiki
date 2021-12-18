@@ -16,13 +16,26 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 ### Week #8 (30.11.2021 - 07.11.2021)  
 
-> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Task: I attended to the lab meeting. Design issues are discussed in this meeting. "Path" feature, the main focus of the milestone, is analyzed detailed and the design of the path page is discussed. Also the endpoints are discussed. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1)\
+> Duration: 2 hours of Meeting
+
+> Task: The technologies that are used in the application should be added to the wiki, regarding issue is created and process is started. [Related issue](https://github.com/bounswe/2021SpringGroup11/issues/208)\
+> Duration: 2 hours of Meeting
+
+> Task: The endpoints are discussed with the backend group and rest of the team. The decided endpoints are noted and uploaded to the GitHub for the review process. This is a crucial step for the next milestone. [Related issue](https://github.com/bounswe/2021SpringGroup11/issues/209)\
+> Duration: 2 hours of Meeting
+
+> Task: The tasks are distributed among the android group members and I am assigned for the "Create Path" feature. [Related issue](https://github.com/bounswe/2021SpringGroup11/issues/294)\
 > Duration: 2 hours of Meeting
 
 ### Week #7 (23.11.2021 - 30.11.2021)  
 
-> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Task: I attended to the lab meeting. Lab was focussed on the updates on the project plan and next milestone's planned features. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.1)\
 > Duration: 2 hours of Meeting
+
+> Task: For the one of the problems of previous milestone, the reason is argued and a feedback is given to the backend team. [Regarding issue](https://github.com/bounswe/2021SpringGroup11/issues/200)\
+> Duration: 2 hours
+
 
 
 ### Week #6 (16.11.2021 - 23.11.2021)  
@@ -30,7 +43,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: The Milestone 1 presentations are done at the lecture hours. Attended to the all presentation and gave feedbacks for 3 of them. For our presentation, I presented the mobile part of the application. It was a successful presentation.
 > Duration: 4 hours of Meeting
 
-> Task: The milestone report is prepared. I took the preparation of the RAM file for the milestone 1. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.2)\
+> Task: The milestone report is prepared. I took the preparation of the RAM file for the milestone 1. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.2), [Related issue for RAM](https://github.com/bounswe/2021SpringGroup11/issues/196), [Related issue for general preparation](https://github.com/bounswe/2021SpringGroup11/issues/193)\
 > Duration: 6 hours of Preparation.
 
 
