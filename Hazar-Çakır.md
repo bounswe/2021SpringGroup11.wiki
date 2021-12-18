@@ -13,22 +13,22 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1)\
 > Duration: 2 hours of Meeting
 
-> Task: The coding of the "Create Path" feature is started. While it is a crucial feature, a well structure is created and coding is started in its own branch. [Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/294) \
+> Task: The coding of the "Create Path" feature is started. While it is a crucial feature, a well structure is created and coding is started in its own branch. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/294) \
 > Duration: 3 hours
 
-> Task: The connection with backend is important for the "create path" page. So related http service and request is created and implementation is done as regarding to the request structure. [Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/295) \
+> Task: The connection with backend is important for the "create path" page. So related http service and request is created and implementation is done as regarding to the request structure. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/295) \
 > Duration: 5 hours
 
-> Task: The general design of the "Create Path" page is done and coded. It is included input areas of Image, Title, Description, Topics, and Milestones. While this page contains a lot of items, several commits and updates are required to complete the main page design. All process can be seen in the related issue.[Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/296) \
+> Task: The general design of the "Create Path" page is done and coded. It is included input areas of Image, Title, Description, Topics, and Milestones. While this page contains a lot of items, several commits and updates are required to complete the main page design. All process can be seen in the related issue.[Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/296) \
 > Duration: 12 hours
 
-> Task: The input fields of milestones should be dynamic. So this requires a different approach and handled specially. After some series of commits and coding sessions, well designed and working milestone input fields are implemented. [Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/297) \
+> Task: The input fields of milestones should be dynamic. So this requires a different approach and handled specially. After some series of commits and coding sessions, well designed and working milestone input fields are implemented. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/297) \
 > Duration: 7 hours
 
-> Task: The connection with the backend is done. While the initial configuration was relatively similar to the backend API, not a lot of job is required. However corresponding API is updated in development. [Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/298) \
+> Task: The connection with the backend is done. While the initial configuration was relatively similar to the backend API, not a lot of job is required. However corresponding API is updated in development. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/298) \
 > Duration: 4 hours
 
-> Task: A lot of debugging and improvement sessions are done. It is observed several mistakes in the codes and fixed. [Related Issue] (https://github.com/bounswe/2021SpringGroup11/issues/299) \
+> Task: A lot of debugging and improvement sessions are done. It is observed several mistakes in the codes and fixed. [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/299) \
 > Duration: 4 hours
 
 > Task: Mobil representation is decided to done by me and Fikri. The regarding scenario is written by Meltem, me and Fikri and we prepared the mobil representation according to that.\
