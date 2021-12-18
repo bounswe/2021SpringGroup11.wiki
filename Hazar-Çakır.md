@@ -8,6 +8,31 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 ## Weekly Efforts
 
+### Week #9 (07.11.2021 - 14.11.2021)  
+
+> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Duration: 2 hours of Meeting
+
+
+### Week #8 (30.11.2021 - 07.11.2021)  
+
+> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Duration: 2 hours of Meeting
+
+### Week #7 (23.11.2021 - 30.11.2021)  
+
+> Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-14.1-(LAB))\
+> Duration: 2 hours of Meeting
+
+
+### Week #6 (16.11.2021 - 23.11.2021)  
+
+> Task: The Milestone 1 presentations are done at the lecture hours. Attended to the all presentation and gave feedbacks for 3 of them. For our presentation, I presented the mobile part of the application. It was a successful presentation.
+> Duration: 4 hours of Meeting
+
+> Task: The milestone report is prepared. I took the preparation of the RAM file for the milestone 1. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-15.2)\
+> Duration: 6 hours of Preparation.
+
 
 ### Week #5 (09.11.2021 - 16.11.2021)  
 
