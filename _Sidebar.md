@@ -91,6 +91,10 @@
 - [Project Plan](https://github.com/bounswe/2021SpringGroup11/wiki/Project-Plan)
 - [RAM](https://github.com/bounswe/2021SpringGroup11/wiki/RAM)
 
+## API Documentation
+- [API Endpoint Definitions](https://github.com/bounswe/2021SpringGroup11/wiki/API-Endpoint-Definitions) 
+
+
 # CMPE352 Materials
  - [CMPE352 - Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352---Meeting-Notes)
  - [CMPE352 - Personal Effort Pages](https://github.com/bounswe/2021SpringGroup11/wiki/CMPE352----Personal-Efforts-Pages)
