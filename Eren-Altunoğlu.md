@@ -124,14 +124,6 @@
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: After-lab backend meeting\
-> Duration: 1 hour\
-> Type of work: Pair programming
-
-> Task: API documentation\
-> Duration: 2 hours\
-> Type of work: Meeting&Documentation
-
 > Task: Backend deployment\
 > Duration: 2 hours\
 > Type of work: Meeting&Deployment
@@ -139,10 +131,6 @@
 > Task: Group Meeting\
 > Duration: 1 hour\
 > Type of work: Meeting
-
-> Task: Bugfixes&Minor changes\
-> Duration: 1 hour\
-> Type of work: Implementation
 
 ##### Issues
 * [Preparing Group Milestone 1(Milestone 3) Report ](https://github.com/bounswe/2021SpringGroup11/issues/190)
@@ -183,10 +171,6 @@
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: After-lab backend meeting\
-> Duration: 1 hour\
-> Type of work: Pair programming
-
 > Task: API documentation\
 > Duration: 2 hours\
 > Type of work: Meeting&Documentation
@@ -215,10 +199,6 @@
 > Task: Lab meeting\
 > Duration: 2 hours\
 > Type of work: Meeting
-
-> Task: After-lab backend meeting\
-> Duration: 1 hour\
-> Type of work: Pair programming
 
 > Task: API documentation\
 > Duration: 2 hours\
