@@ -12,20 +12,38 @@
 
 ## CMPE451 Weekly Personal Effort
 
-### Week 9 (06.12.2021 - 13.12.2021)
+### Week 10 (14.12.2021 - 21.12.2021)
+
+* Attended Meetings: 
+* Group milestone "the progress of functional requirements" part was completed.
+
+* Related issues: 
+
+> https://github.com/bounswe/2021SpringGroup11/issues/310
+> https://github.com/bounswe/2021SpringGroup11/issues/311
+
+
+### Week 9 (07.12.2021 - 14.12.2021)
 
 * Attended Meetings: 18.1
 
+* Related issues: 
 
-### Week 8 (30.11.2021 - 06.12.2021)
+> https://github.com/bounswe/2021SpringGroup11/issues/265
+
+
+### Week 8 (30.11.2021 - 07.12.2021)
 
 * Attended Meetings: 17.1
+
+* Related issues:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/208
 
 ### Week 7 (23.11.2021 - 30.11.2021)
 
 * Path page design has started but has not been completed yet. Current progress on design:
 <img width="556" alt="web-login" src="https://user-images.githubusercontent.com/44238703/144034205-ed11395a-5fbc-42e2-932c-e37123f6ef8b.png">
-
 
 * Related issues: 
 
