@@ -24,7 +24,7 @@
 
 ## Agenda
 
-- Revise the Milestone 4.
+- Revise Milestone 4.
 - List remaining features described in requirements and prioritize for Milestone 5. 
 
 
