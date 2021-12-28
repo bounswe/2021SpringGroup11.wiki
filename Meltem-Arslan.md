@@ -12,10 +12,18 @@
 
 ## CMPE451 Weekly Personal Effort
 
+### Week 11 (21.12.2021 - 28.12.2021)
+
+* Attended Meetings: 20.1, 20.2
+* Meeting notes were added: https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021
+
+
 ### Week 10 (14.12.2021 - 21.12.2021)
 
-* Attended Meetings: 
+* Attended Meetings: Milestone 4 Presentation
 * Group milestone "the progress of functional requirements" part was completed.
+* Personal report for Milestone 4 was written.
+* Open issues were closed for completed tasks
 
 * Related issues: 
 
