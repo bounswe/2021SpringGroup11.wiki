@@ -72,6 +72,8 @@
 <summary> Android Team Meetings </summary>
 
 - [Meeting-11.Android.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-11.Android.1)
+- [Meeting-20.Android.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.Android.2)
+
 
 </details>
 
