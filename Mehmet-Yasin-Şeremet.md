@@ -12,10 +12,19 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 
 ## Weekly Personal Effort
-### Week #10 (14.11.2021 - 21.11.2021)
+### Week #13 (4.1.2021 - ...)
 * Presentation week
 
-### Week #9 (07.11.2021 - 14.11.2021)
+### Week #12 (28.12.2021 - 4.1.2022)
+*
+
+### Week #11 (21.12.2021 - 28.12.2021)
+* 
+
+### Week #10 (14.12.2021 - 21.12.2021)
+* Presentation week
+
+### Week #9 (07.12.2021 - 14.12.2021)
 * Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1) and presentation details is determined
 
     ***Duration:*** 2 hours\
@@ -50,7 +59,7 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Get Followed Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/259)
 * [Search Path Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/243)
 
-### Week #8 (30.11.2021 - 07.11.2021)
+### Week #8 (30.11.2021 - 07.12.2021)
 * Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1) and focused on endpoint structures requested by front & android teams
 
     ***Duration:*** 150 minutes\
