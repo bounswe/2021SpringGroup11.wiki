@@ -12,17 +12,78 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 
 ## Weekly Personal Effort
-### Week #13 (4.1.2021 - ...)
+### Week #13 (4.1.2021 - ...) (Final Customer Demo)
 * Presentation week
 
 ### Week #12 (28.12.2021 - 4.1.2022)
-*
+* Planned the milestone preparation with backend team
+    
+    ***Duration:*** 1 hour\
+    ***Type:*** Planning
+
+* Researched on activity streams and W3C standards
+    
+    ***Duration:*** 90 minutes\
+    ***Type:*** Research
+
+* Created a task model and implemented it on create path endpoint
+    
+    ***Duration:*** 45 minutes\
+    ***Type:*** Coding&Discussion
+
+* Implemented & Tested Finish-Unfinish Task endpoints
+    
+    ***Duration:*** 30 minutes\
+    ***Type:*** Coding
+
+* Implemented Get Finished Paths endpoint
+    
+    ***Duration:*** 25 minutes\
+    ***Type:*** Coding
+
+* Researched and implemented unit tests
+    
+    ***Duration:*** 2 hours\
+    ***Type:*** Coding&Research
+
+#### Assigned Issues
+* [Planning Milestone 5 Features](https://github.com/bounswe/2021SpringGroup11/issues/319)
+* [Research on Activity Stream](https://github.com/bounswe/2021SpringGroup11/issues/320)
+* [Create a template for our Activity Stream model](https://github.com/bounswe/2021SpringGroup11/issues/321)
+* [Task Model](https://github.com/bounswe/2021SpringGroup11/issues/324)
+* [Update 'create-path' according to task model](https://github.com/bounswe/2021SpringGroup11/issues/325)
+* [Implement Finish-Unfinish Task Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/327)
+* [Get Finished Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/385)
+* [Backend API unit tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
+* [Path specific unit tests](https://github.com/bounswe/2021SpringGroup11/issues/340)
+
 
 ### Week #11 (21.12.2021 - 28.12.2021)
-* 
+* Attended LAB team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021) and discussed path structure
 
-### Week #10 (14.12.2021 - 21.12.2021)
-* Presentation week
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+* Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.2---24.12.2021) and discussed on our activity stream implementation
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Meeting
+
+### Week #10 (14.12.2021 - 21.12.2021) (Customer Demo 2)
+* Updated my weekly personal efforts
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+* Updated [API Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/API-Endpoint-Definitions)
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+* Prepared my Individual Customer Milestone 4 report
+    
+    ***Duration:*** 2 hours\
+    ***Type:*** Documentation
+* Contributed to Group Milestone 4 Report
+    ***Duration:*** 1 hours\
+    ***Type:*** Documentation
 
 ### Week #9 (07.12.2021 - 14.12.2021)
 * Attended team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1) and presentation details is determined
@@ -102,7 +163,7 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Wikidata API Request Research](https://github.com/bounswe/2021SpringGroup11/issues/206)
 
 
-### Week #6 (16.11.2021 - 23.11.2021)
+### Week #6 (16.11.2021 - 23.11.2021) (Customer Demo 1)
 * Added dates and edited the order to my weekly personal efforts
 
     ***Duration:*** 45 minutes\
