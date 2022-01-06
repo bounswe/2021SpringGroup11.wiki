@@ -1,6 +1,6 @@
 
 ## About Me
-Hi, I'm Yasin. I am a third year student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
+Hi, I'm Yasin. I am senior student in Computer Engineering at Boğaziçi University. This personal wiki page is for both introducing me and documenting personal effort weekly.
 
 My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021SpringGroup11/wiki/Mehmet-Yasin-%C5%9Eeremet----CMPE352-Personal-Efforts).
 
