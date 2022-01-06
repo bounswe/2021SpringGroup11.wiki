@@ -164,3 +164,57 @@ Hello, I'm Kürşat. I am a senior computer engineering student at Bogazici Univ
 > Task: My paths page, follower and followings lists.
 > Duration: 4 hours\
 > Type of work: Implementation
+
+### Week 11 (14.12.2021 - 20.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+### Week 12 (21.12.2021 - 27.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+### Week 12 (28.12.2021 - 03.12.2021)
+##### Efforts
+> Task: Tuesday LAB meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Android meeting\
+> Duration: 30 minutes\
+> Type of work: Meeting
+
+> Task: Presentation preparation meeting\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Catch-up meeting\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: Implement resources\
+> Duration: 3 hours\
+> Type of work: Implementation/coding
+
+> Task: Write unit tests\
+> Duration: 2hours\
+> Type of work: Testing
+
+> Task: Home page connection to backend\
+> Duration: 3 hours\
+> Type of work: Implementation/coding
+
+> Task: Profile page stats backend connection\
+> Duration: 2 hours\
+> Type of work: Implementation/coding
+
+> Task: User favorite-enrolled paths list\
+> Duration: 2 hours\
+> Type of work: Implementation/coding
+
+> Task: Solving bugs that I noticed app-wise, Optimization\
+> Duration: 5 hours\
+> Type of work: Debugging, performance
