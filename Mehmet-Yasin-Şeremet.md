@@ -13,7 +13,22 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 
 ## Weekly Personal Effort
 ### Week #13 (4.1.2021 - ...) (Final Customer Demo)
-* Presentation week
+* Updated my weekly personal efforts
+
+    ***Duration:*** 30 minutes\
+    ***Type:*** Documentation
+* Updated [API Documentation](https://github.com/bounswe/2021SpringGroup11/wiki/API-Endpoint-Definitions)
+
+    ***Duration:*** 40 minutes\
+    ***Type:*** Documentation
+* Prepared my Individual Customer Milestone 5 report
+    
+    ***Duration:*** 2 hours\
+    ***Type:*** Documentation
+* Contributed to Group Milestone 5 Report
+
+    ***Duration:*** 2 hours\
+    ***Type:*** Documentation
 
 ### Week #12 (28.12.2021 - 4.1.2022)
 * Planned the milestone preparation with backend team
