@@ -56,6 +56,10 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
     ***Duration:*** 25 minutes\
     ***Type:*** Coding
 
+* Updated the code according to requests from android&frontend teams
+    ***Duration:*** 25 minutes\
+    ***Type:*** Coding
+
 * Researched and implemented unit tests
     
     ***Duration:*** 2 hours\
@@ -71,7 +75,7 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Get Finished Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/385)
 * [Update Search Path endpoint](https://github.com/bounswe/2021SpringGroup11/issues/386)
 * [Backend API unit tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
-* [Path specific unit tests](https://github.com/bounswe/2021SpringGroup11/issues/340)]
+* [Path specific unit tests](https://github.com/bounswe/2021SpringGroup11/issues/340)
 
 ### Week #11 (21.12.2021 - 28.12.2021)
 * Attended LAB team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021) and discussed path structure
