@@ -69,9 +69,9 @@ My CMPE352 personal efforts page is [here](https://github.com/bounswe/2021Spring
 * [Update 'create-path' according to task model](https://github.com/bounswe/2021SpringGroup11/issues/325)
 * [Implement Finish-Unfinish Task Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/327)
 * [Get Finished Paths Endpoint](https://github.com/bounswe/2021SpringGroup11/issues/385)
+* [Update Search Path endpoint](https://github.com/bounswe/2021SpringGroup11/issues/386)
 * [Backend API unit tests](https://github.com/bounswe/2021SpringGroup11/issues/142)
-* [Path specific unit tests](https://github.com/bounswe/2021SpringGroup11/issues/340)
-
+* [Path specific unit tests](https://github.com/bounswe/2021SpringGroup11/issues/340)]
 
 ### Week #11 (21.12.2021 - 28.12.2021)
 * Attended LAB team [meeting](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021) and discussed path structure
