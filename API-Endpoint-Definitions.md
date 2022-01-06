@@ -374,7 +374,7 @@ A string that contains a BASE64-encoded PNG file.
 ### Authorization Level: _Logged in User_
 
 
-##  Activity Streams(`user/global-activity-streams/`) (`POST`)
+##  Activity Streams(`user/activity-streams/`) (`POST`)
 
 ### Request Data Fields
 * `username`: Username of the user
