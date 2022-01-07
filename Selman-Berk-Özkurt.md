@@ -62,6 +62,7 @@
 # Week #12 (29.12.2021 - 05.12.2021)
 * Implemented unit tests for authentication endpoints ([issue](https://github.com/bounswe/2021SpringGroup11/issues/339), [PR](https://github.com/bounswe/2021SpringGroup11/pull/411)) - 4 hours 
 * Updated former endpoints to include activity streams ([main issue](https://github.com/bounswe/2021SpringGroup11/issues/326)) - 7 hours
+* Created endpoints for activity streams ([issue](https://github.com/bounswe/2021SpringGroup11/issues/322), [issue](https://github.com/bounswe/2021SpringGroup11/issues/323)) - 2 hours
 * General Postman tests - 1 hour
 * Live meeting with other teams helping integration - 2 hours
 
