@@ -1,3 +1,4 @@
+
 ## About Me
 Hi, I'm Emin. I am a senior student in Computer Engineering. This personal wiki page is for both introducing me and documenting personal effort weekly.
 
@@ -258,6 +259,94 @@ for CMPE352 Personal Efforts, go to https://github.com/bounswe/2021SpringGroup11
 > Duration: 2 hour \
 > Type of work: report
 
+##### Issues
+* Milestone 4 Group Report Review  #312 https://github.com/bounswe/2021SpringGroup11/issues/312
+* Front-end Milestone 4 progress #310 https://github.com/bounswe/2021SpringGroup11/issues/310
+
+### Week 12 (21.12.2021 - 28.12.2021)
+##### Efforts
+
+> Task: endpoint review  \
+> Duration: 1 hour \
+> Type of work: review
+
+> Task: [Meeting 20.1](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task: [Meeting 20.2](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.2---24.12.2021) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+
+##### Research Links
+* 
+
+##### Issues
+* Get Following Users and Get Followers  #313 https://github.com/bounswe/2021SpringGroup11/issues/313
+
+
+### Week 13 (28.12.2021 - 04.01.2022)
+##### Efforts
+
+> Task: [Meeting 21.1 (Lab)](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-21.1) \
+> Duration: 2 hour\
+> Type of work: Meeting
+
+> Task:  Fix frontend deployment \
+> Duration: 1 hour \
+> Type of work: implementation
+
+> Task:  Un/Follow User and List Followers and Followings \
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: fix Search box results issue \
+> Duration: 1 hour \
+> Type of work: implementation
+
+> Task:  test for utils \
+> Duration: 1 hour \
+> Type of work: implementation
+
+> Task: about and licenses page \
+> Duration: 2 hour \
+> Type of work: implementation
+
+> Task: Homepage - backend connection  \
+> Duration: 3 hour \
+> Type of work: implementation
+
+> Task: Profile page Follow-Unfollow button \
+> Duration: 1.5 hour \
+> Type of work: implementation
+
+
+##### Research Links
+* 
+
+##### Issues
+* Fix frontend deployment #355 https://github.com/bounswe/2021SpringGroup11/issues/355
+* Un/Follow User and List Followers and Followings  #371 https://github.com/bounswe/2021SpringGroup11/issues/371
+* Search box results issue #376 https://github.com/bounswe/2021SpringGroup11/issues/376
+* test for utils #420 https://github.com/bounswe/2021SpringGroup11/issues/420
+* about and licenses page #424 https://github.com/bounswe/2021SpringGroup11/issues/424
+* Homepage - backend connection  #373 https://github.com/bounswe/2021SpringGroup11/issues/373
+* Profile page Follow-Unfollow button #374 https://github.com/bounswe/2021SpringGroup11/issues/374
+
+
+
+
+### Week 14 (04.01.2022 - 11.01.2022)
+##### Efforts
+
+> Task: Individual Report\
+> Duration: 2 hour\
+> Type of work: report
+
+> Task: Final Group Report part A \
+> Duration: 2 hour \
+> Type of work: report
 
 ##### Research Links
 * 
