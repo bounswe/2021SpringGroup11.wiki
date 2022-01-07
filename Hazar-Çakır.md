@@ -8,7 +8,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 ## Weekly Efforts
 
-### Week #9 (07.11.2021 - 14.11.2021)  
+### Week #9 (07.12.2021 - 14.12.2021)  
 
 > Task: I attended to the lab meeting. Lab was mainly focussed on the customer presentation. The task distribution has done and I got the responsibility for android presentation. It is decided that the implementation of all parts for presentation should be done. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-18.1)\
 > Duration: 2 hours of Meeting
@@ -34,7 +34,7 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: Mobil representation is decided to done by me and Fikri. The regarding scenario is written by Meltem, me and Fikri and we prepared the mobil representation according to that.\
 > Duration: 3 hours
 
-### Week #8 (30.11.2021 - 07.11.2021)  
+### Week #8 (30.11.2021 - 07.12.2021)  
 
 > Task: I attended to the lab meeting. Design issues are discussed in this meeting. "Path" feature, the main focus of the milestone, is analyzed detailed and the design of the path page is discussed. Also the endpoints are discussed. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-17.1)\
 > Duration: 2 hours of Meeting
