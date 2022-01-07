@@ -28,11 +28,11 @@ We are all undergraduates of computer engineering at BOUN.
 
 ## Technologies & Languages:
 
-Front-end: VSCode, AWS S3, Redux, Javascript, TypeScript
+Front-end: React, VS Code, AWS S3, Redux, JavaScript, TypeScript
 
-Back-end: Django, MongoDB, Docker, Google Cloud, Postman, PyCharm, VsCode, Python
+Back-end: Django, MongoDB, Docker, Google Cloud, Postman, PyCharm, VS Code, Python
 
-Android: Flutter, VSCode(IDE), Android Studio(IDE-Simulation), Dart
+Android: Flutter, VS Code(IDE), Android Studio(IDE-Simulation), Dart
 
 
 
