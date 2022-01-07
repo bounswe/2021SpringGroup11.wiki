@@ -51,8 +51,24 @@
 * Helping other teams with integration - 2 hours
 * Additional meetings with the team - 2 hours
 
+# Week #10 (15.12.2021 - 22.12.2021)
+* Lab meeting with the team ([notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021)) - 2 hours
 
+# Week #11 (22.12.2021 - 29.12.2021)
+* Research on activity streams - 2 hours
+* Meeting with backend team ([notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-16.BE.1)) - 1 hour
+* Lab meeting with the team ([notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-21.1)) - 2 hours
 
+# Week #12 (29.12.2021 - 05.12.2021)
+* Implemented unit tests for authentication endpoints ([issue](https://github.com/bounswe/2021SpringGroup11/issues/339), [PR](https://github.com/bounswe/2021SpringGroup11/pull/411)) - 4 hours 
+* Updated former endpoints to include activity streams ([main issue](https://github.com/bounswe/2021SpringGroup11/issues/326)) - 7 hours
+* General Postman tests - 1 hour
+* Live meeting with other teams helping integration - 2 hours
+
+# Week #13 (05.12.2021 - )
+* Preparing individual milestone report (this page) - 2 hours
+ 
+ 
 # CMPE 352 Efforts
 
 
