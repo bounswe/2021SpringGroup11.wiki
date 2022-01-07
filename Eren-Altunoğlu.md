@@ -186,7 +186,7 @@
 * [Create Path](https://github.com/bounswe/2021SpringGroup11/issues/205)
 * [Wikidata API Request Research](https://github.com/bounswe/2021SpringGroup11/issues/206)
 
-### Week 9 (08.11.2021 - 14.11.2021)
+### Week 9 (08.12.2021 - 14.12.2021)
 ##### Efforts
 > Task: Lab meeting\
 > Duration: 2 hours\
@@ -218,11 +218,82 @@
 * [Get Followed Users](https://github.com/bounswe/2021SpringGroup11/issues/215)
 * [Follow/Unfollow User](https://github.com/bounswe/2021SpringGroup11/issues/214)
 
-### Week 10 (15.11.2021 - 21.11.2021)
+### Week 10 (15.12.2021 - 21.12.2021)
 ##### Efforts
 > Task: API documentation&Group Milestone report\
 > Duration: 2 hours\
 > Type of work: Documentation
+
+> Task: Individual Report\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+##### Issues
+
+### Week 11 (22.12.2021 - 28.12.2021)
+##### Efforts
+> Task: Group Meeting\
+> Duration: 2 hours\
+> Type of work: Meeting&Communication
+
+> Task: Backend Team Meeting\
+> Duration: 2 hours\
+> Type of work: Meeting&Communication
+
+##### Issues
+
+### Week 12 (28.12.2021 - 04.01.2021)
+##### Efforts
+> Task: Group Meeting\
+> Duration: 2 hours\
+> Type of work: Meeting&Communication
+
+> Task: Group Meeting for Customer Demo\
+> Duration: 2 hours\
+> Type of work: Meeting&Communication
+
+> Task: Backend Team Meeting\
+> Duration: 1 hour\
+> Type of work: Meeting&Communication
+
+> Task: Backend Team Meeting for Activity Streams\
+> Duration: 2 hours\
+> Type of work: Meeting&Communication&Research
+
+> Task: Implementing New Features\
+> Duration: 4 hours\
+> Type of work: Implementation
+
+> Task: Bugfixes\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: Implementing Unit Tests\
+> Duration: 2 hour\
+> Type of work: Implementation&Unit Tests
+
+##### Issues
+* [Bug on favorited topics](https://github.com/bounswe/2021SpringGroup11/issues/392)
+* [Search-Path Endpoint Update Request](https://github.com/bounswe/2021SpringGroup11/issues/386)
+* [Implement Unit Tests for Topic Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/341)
+* [Implement Unit Tests for Path Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/340)
+* [Search Topic Endpoint Bug Report](https://github.com/bounswe/2021SpringGroup11/issues/338)
+* [Add new details to get-profile endpoint](https://github.com/bounswe/2021SpringGroup11/issues/335)
+* [Endpoints for Home Page: Popular, For You, New](https://github.com/bounswe/2021SpringGroup11/issues/334)
+* [Update Get Enrolled Paths and Get Favorite Paths Endpoints](https://github.com/bounswe/2021SpringGroup11/issues/333)
+* [Update get-path endpoint to include "task"s](https://github.com/bounswe/2021SpringGroup11/issues/329)
+* [Create Resource Endpoint & Model](https://github.com/bounswe/2021SpringGroup11/issues/328)
+* [Write a MongoDB model for JSON-LD Actvity Stream](https://github.com/bounswe/2021SpringGroup11/issues/321)
+* [Research on JSON-LD Activity Stream standard and write a template](https://github.com/bounswe/2021SpringGroup11/issues/320)
+* [Create Issues for Milestone 5 features](https://github.com/bounswe/2021SpringGroup11/issues/319)
+* [Create Path Endpoint Update](https://github.com/bounswe/2021SpringGroup11/issues/317)
+* [Get Following Users and Get Followers](https://github.com/bounswe/2021SpringGroup11/issues/313)
+
+### Week 13 (05.01.2021 - 12.01.2021)
+##### Efforts
+> Task: Group Meeting for Group Report\
+> Duration: 2 hours\
+> Type of work: Meeting&Documentation
 
 > Task: Individual Report\
 > Duration: 2 hours\
