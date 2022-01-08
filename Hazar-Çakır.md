@@ -17,15 +17,6 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Duration: 3 hours
 
 
-
-### Week #11 (21.12.2021 - 28.12.2021)  
-
-> Task: I attended to the lab meeting. The meeting was about the review of the milestone 2. We took some feedbacks from our assistant and decided to change our applications designs in some ways. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021)\
-> Duration: 2 hours of Meeting
-
-> Task: I attended to the mobile team meeting and also took the meeting reports. We split remaining work till the last milestone. I am assigned to implement Search feature, Edit Path feature and Create Path feature update. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.Android.2)\
-> Duration: 3 hours
-
 > Task: It is decided to change the general structure of the path in the [Meeting 21.1 - 28.12.2021](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-21.1) . As discussed in the meeting, we decided to implement tasks and milestones in a learning path. Also the Topic addition in the create path should be improved from the last milestone. I started to implement this feature and plan how to proceed furthermore [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/363)\
 > Duration: 2 hours
 
@@ -47,6 +38,13 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: Create path is connected to the backend successively. This is the final step in the implementation of search path page.  Commits :( 4cbdeac5a31232f3b5ffb5a4d23350151c2df570 ). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/398) [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/412)\ 
 > Duration: 2 hours
 
+### Week #11 (21.12.2021 - 28.12.2021)  
+
+> Task: I attended to the lab meeting. The meeting was about the review of the milestone 2. We took some feedbacks from our assistant and decided to change our applications designs in some ways. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021)\
+> Duration: 2 hours of Meeting
+
+> Task: I attended to the mobile team meeting and also took the meeting reports. We split remaining work till the last milestone. I am assigned to implement Search feature, Edit Path feature and Create Path feature update. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.Android.2)\
+> Duration: 3 hours
 
 
 ### Week #10 (14.12.2021 - 21.12.2021)  
