@@ -38,6 +38,24 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 > Task: Create path is connected to the backend successively. This is the final step in the implementation of search path page.  Commits :( [Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/4cbdeac5a31232f3b5ffb5a4d23350151c2df570)). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/398) [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/412) \
 > Duration: 2 hours
 
+> Task: The search feature for the android application is decided to implemented. It is decided to allocate explore page for search feature and all search related operations should be done under there. In this manner, the coding process is planned under related issue: [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/393).\
+> Duration: 2 hours
+
+> Task: In the first designs of the Renaissance, home page included the search bar and related features. Later it is decided that main page should be cleared from search bar features and search future should migrate to the explore page. The changes are done. Commits :( [Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/d8a7605d7611b545cd1937f921b7b767c45c136a),[Commit 2](https://github.com/bounswe/2021SpringGroup11/commit/2158f037437e428a9bd7d2094d3d4a2681a6565c),[Commit 3](https://github.com/bounswe/2021SpringGroup11/commit/bb33cdbb1d3b4d657d682759c03fdb509e8ec193)  ). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/395) [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/410) \
+> Duration: 4 hours
+
+> Task: In the first designs of the Renaissance, home page included the search bar and related features. Later it is decided that main page should be cleared from search bar features and search future should migrate to the explore page. The changes are done. Commits :( [Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/d8a7605d7611b545cd1937f921b7b767c45c136a),[Commit 2](https://github.com/bounswe/2021SpringGroup11/commit/2158f037437e428a9bd7d2094d3d4a2681a6565c),[Commit 3](https://github.com/bounswe/2021SpringGroup11/commit/bb33cdbb1d3b4d657d682759c03fdb509e8ec193)  ). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/395) [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/410) \
+> Duration: 4 hours
+
+> Task: Whilst results of User search and Tag search are implemented as the http request, corresponding widgets are not designed and implemented yet. So corresponding User container and Tag container is implemented. Commits :( [Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/b5f564e7c38ad30e07b0e07af7466eb845e19065),[Commit 2](https://github.com/bounswe/2021SpringGroup11/commit/7a4a081b116b773f647b97bef28b44801618249b) ). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/396) [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/410) \
+> Duration: 4 hours
+
+> Task: Reaching the results is one half of the intended implementation. Users should be able to navigate to the result. In that manner for each type of result, navigation policy had implemented. Commits :( [Commit 1](https://github.com/bounswe/2021SpringGroup11/commit/f079e9f1982d52df116a6c664bc20778c331cbc8)). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/397) \
+> Duration: 3 hours
+
+> Task: Implementation of Unit Tests. For the features that I designed and implemented, it is my responsibility to implement unit tests. In that manner, several tests are implemented. Commits :( There are 16 commits under Pull Request). [Related Issue](https://github.com/bounswe/2021SpringGroup11/issues/428), [Related Pull Request](https://github.com/bounswe/2021SpringGroup11/pull/428) \
+> Duration: 5 hours
+
 ### Week #11 (21.12.2021 - 28.12.2021)  
 
 > Task: I attended to the lab meeting. The meeting was about the review of the milestone 2. We took some feedbacks from our assistant and decided to change our applications designs in some ways. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.1---21.12.2021)\
@@ -45,7 +63,6 @@ Hello, I'm Hazar Çakır. I am a senior Computer Engineering student at Boğazi�
 
 > Task: I attended to the mobile team meeting and also took the meeting reports. We split remaining work till the last milestone. I am assigned to implement Search feature, Edit Path feature and Create Path feature update. [Meeting Notes](https://github.com/bounswe/2021SpringGroup11/wiki/Meeting-20.Android.2)\
 > Duration: 3 hours
-
 
 ### Week #10 (14.12.2021 - 21.12.2021)  
 
