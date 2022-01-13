@@ -12,6 +12,89 @@
 
 ## CMPE451 Weekly Personal Effort
 
+### Week 14 (11.01.2022 - 18.01.2022)
+
+* The “Status of deliverables”, “Status of all requirements”, “Changes description”, “Final project evaluations”, “Web interfaces” parts of the final milestone report were prepared.
+
+### Week 13 (04.01.2022 - 11.01.2022)
+
+* System manual part (for web) was written with the front-end group. issue #432
+* Paths were favorited and enrolled with different users to make the app look like a 
+real app.
+
+Related issue:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/432
+
+### Week 12 (28.12.2021 - 04.01.2022)
+
+* Transferring our app from parcel to create-react-app. issue #330
+* ‘Path’ structure was changed. (e.g., tasks were added) issue #422
+* ‘Resources’ part was added inside the path component. issue #422
+* Unit tests were written but deleted after fail. (https://github.com/bounswe/2021SpringGroup11/runs/4700362413?check_suite_focus=true)
+* Scenario for the presentation was prepared.
+* Web part of the final milestone was presented.
+* A commit causing build error in the master branch was reverted. issue #315
+* Attended Meetings: 21.1, 22.1
+
+* Issues assigned to me: 
+
+> https://github.com/bounswe/2021SpringGroup11/issues/315
+
+> https://github.com/bounswe/2021SpringGroup11/issues/330
+
+> https://github.com/bounswe/2021SpringGroup11/issues/422
+
+* Issues created by me:
+
+> https://github.com/bounswe/2021SpringGroup11/issues/375
+
+> https://github.com/bounswe/2021SpringGroup11/issues/374
+
+> https://github.com/bounswe/2021SpringGroup11/issues/373
+
+* Pull requests created by me:
+
+> https://github.com/bounswe/2021SpringGroup11/pull/331
+
+> https://github.com/bounswe/2021SpringGroup11/pull/430
+
+
+* Pull requests reviewed/commented by me:
+
+> https://github.com/bounswe/2021SpringGroup11/pull/429
+
+> https://github.com/bounswe/2021SpringGroup11/pull/404
+
+> https://github.com/bounswe/2021SpringGroup11/pull/372
+
+> https://github.com/bounswe/2021SpringGroup11/pull/356
+
+* Commits:
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1652324659
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1649539610
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1648768652
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1645654577
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1645641114
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1645638871
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1645632978
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1645602256
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1630747865
+
+> https://github.com/bounswe/2021SpringGroup11/actions/runs/1577106560
+
+
+
+
 ### Week 11 (21.12.2021 - 28.12.2021)
 
 * Attended Meetings: 20.1, 20.2
